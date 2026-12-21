@@ -15,12 +15,13 @@ body{margin:0;background:var(--bg);color:var(--fg);
  font:17px/1.95 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
 a{color:var(--accent)}
 .wrap{max-width:44rem;margin:0 auto;padding:0 1.1rem 4rem}
-.bar{position:sticky;top:0;z-index:9;backdrop-filter:blur(8px);background:color-mix(in srgb,var(--bg) 86%,transparent);
+.bar{position:sticky;top:0;z-index:9;backdrop-filter:blur(8px);background:var(--bg);background:color-mix(in srgb,var(--bg) 86%,transparent);
  border-bottom:1px solid var(--line);padding:.6rem 1.1rem;font-size:.92rem}
 .bar a{text-decoration:none}
 .kicker{color:var(--muted);font-size:.85rem;letter-spacing:.08em}
 h1{font-size:1.5rem;line-height:1.45;margin:1.4rem 0 .5rem;letter-spacing:.01em}
 h2{font-size:1.2rem;margin:2.2rem 0 .7rem;padding-top:.9rem;border-top:1px solid var(--line)}
+h2[id]{scroll-margin-top:4.5rem}
 h3{font-size:1.06rem;margin:1.6rem 0 .5rem;color:var(--accent)}
 h4{font-size:1rem;margin:1.4rem 0 .4rem}
 p{margin:.7rem 0}
@@ -39,17 +40,18 @@ th{background:var(--quote);white-space:nowrap}
 .card .nm{font-size:1.1rem;font-weight:700;margin:.15rem 0 .3rem;color:var(--accent)}
 .card .mt{font-size:.85rem;color:var(--muted)}
 .chips{margin:.6rem 0 1.2rem;display:flex;flex-wrap:wrap;gap:.4rem}
-.chip{font-size:.85rem;border:1px solid var(--line);border-radius:999px;padding:.15rem .65rem;text-decoration:none;color:var(--fg);background:var(--card)}
+.chip{font-size:.85rem;border:1px solid var(--line);border-radius:999px;padding:.45rem .8rem;min-height:2.75rem;display:inline-flex;align-items:center;text-decoration:none;color:var(--fg);background:var(--card)}
 .chip.on{background:var(--accent);color:#fff;border-color:var(--accent)}
 details{border:1px solid var(--line);border-radius:10px;padding:.6rem .9rem;margin:.9rem 0;background:var(--card)}
 summary{cursor:pointer;font-weight:700;color:var(--accent)}
 .foot{color:var(--muted);font-size:.8rem;margin-top:3rem;border-top:1px solid var(--line);padding-top:1rem}
 #upd{position:fixed;left:50%;transform:translateX(-50%);bottom:1rem;background:var(--accent);color:#fff;
  border:0;border-radius:999px;padding:.6rem 1.1rem;font-size:.9rem;box-shadow:0 6px 20px rgba(0,0,0,.2);display:none;z-index:99}
+@media (prefers-color-scheme:dark){.chip.on,#upd{color:#0b1220}}
 </style>
 </head>
 <body>
-<div class='bar'><a href='index.html'>← 全部篇目</a></div>
+<div class='bar'><a href='index.html'>← 全部篇目</a> · <a href='p006.html'>← 神樱大祓</a> · <a href='p008.html'>沙漠书（黄金梦乡 / 旧语新知 / 比勒琪丝的哀歌 / 善恶的赫瓦雷纳） →</a></div>
 <div class="wrap">
 <div class='kicker'>蒙德卷 · 007</div>
 <h1>山中好长日</h1>
@@ -292,6 +294,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>&quot;害怕什么？&quot;</p>
 <p>&quot;害怕待久了，就不想走了。&quot;</p>
 <hr>
+<p><strong>第一天到这里。</strong></p>
 <p>这一天讲的事其实很小：一个女孩上山，给姐姐上坟，被一个自称&quot;守望者&quot;的东西带上天。她没有见到姐姐，只见到姐姐待过的地方，和一群被&quot;保存&quot;起来的人。</p>
 <p>但这座殿的规矩，已经露出来了：<strong>它不杀人，它只是把一切&quot;变化&quot;都停下来。</strong> 写小说的压成纸片，画画的封进画里，盖房子的化成沙——不疼，也不死，只是<strong>不再往前走</strong>。</p>
 <p>第二天，他们会走进这座殿的三个区域：书、沙、画。</p>
@@ -495,6 +498,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>&quot;我……&quot;他说，&quot;我出生就叫<strong>埃舍尔</strong>。&quot;</p>
 <hr>
 <h3>这一天的小结</h3>
+<p><strong>《山中好长日》的第二天，走完了&quot;天堂&quot;的三个区。第一个区是「大方广之间」，书的地方：三个被压成纸片的人——稻妻百鬼时代的兴邦、雷穆利亚的卡塞留斯、归离集之前的虞黄衣——因为写小说被判为&quot;污染&quot;，理由是&quot;混淆了真实虚构&quot;。解开他们之后，彩特琳德在书页里翻到姐姐的家书：她写疗养院要拆了，她必须走出过去的阴影，然后有一天忽然说&quot;我要去很远的地方，让我不要担心&quot;。她说起自己本不想再认识新的人——&quot;本来不打算再有什么新的相遇，因为我不想再多几场新的告别了&quot;；而虞黄衣告诉她，姐姐来的时候曾坐在纸片人旁边聊天，说她最喜欢五夜叉里的腾蛇。最后一块「复原核心」藏在一本书里——卡塞留斯改写的《骑士故事埃黎尼》，被梅兰塔篡改成满是恶意的版本，必须被改成好结局，而唯一能改的人，是那个说&quot;我是个什么都做不好的人&quot;的彩特琳德。第二处是「沙上楼阁」：满厅的人形沙雕不是艺术品，是&quot;被惩罚而化成沙的人&quot;；砖工维尼皮修了一辈子这里，维特鲁威跪着写自己的墓志铭，念到&quot;请把我的爱转交给帕特拉卫城的——&quot;就散了，碑上只剩半行。第三处是「麓阳书院」，画的地方：满地墨渍是被封进画里的人，画师道子说&quot;画是真的，那所取之景自然也真&quot;，小右把画折开，画里的庭院当真长了出来。最后博斯交给彩特琳德一幅画——姐姐画的、画的是她妹妹，右下角三个字：「生命万岁」。而在走廊尽头，一个自称&quot;莫基&quot;的人拿着写着&quot;你是莫基&quot;的纸条，被道子一句话拆穿；他想了很久，说：&quot;我出生就叫埃舍尔。&quot;</strong></p>
 <hr>
 <blockquote><p><strong>第 3 天预告</strong>：三个区都亮了，失物也差不多齐了。可伊斯托利亚要说的那句话还没说——通天之路要花什么当建材。而梅兰塔已经开始往下看：他要看看，是谁在把这座殿里的东西，一件一件地&quot;变&quot;回来。</p></blockquote>
 <hr>
@@ -517,6 +521,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>&quot;那好吧。&quot;派蒙认命地叹了口气，&quot;但是睡觉是我的基本权利。就算不困，我也要趴在旅行者头上睡！&quot;</p>
 <p>那天——如果这里还有&quot;天&quot;的话——他们真的&quot;休息&quot;了。</p>
 <p>旅行者靠在柱子上闭着眼，派蒙趴在他头发里，打了一整晚的呼噜。远处有人在低声说话：一个雷穆利亚人跟一个璃月人争论&quot;灵露化算不算石头&quot;，争论到半夜也没结论；几个画师在墙上比划着画什么；一个须弥打扮的人盘腿坐着，嘴里念念有词，念的不是经，是&quot;我一定要出去，我一定要出去&quot;。</p>
+<p><strong>一座不饿、不困、不会死的殿，一屋子睡不着的人。</strong></p>
 <h3>二、&quot;什么叫最后&quot;</h3>
 <p>彩特琳德在廊下找到他们的时候，手里还拿着那幅《生命万岁》。</p>
 <p>&quot;旅行者、派蒙，谢谢你们。&quot;她说，&quot;在最后认识你们，真幸运。&quot;</p>
@@ -614,6 +619,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>然后，所有的声音都被按住了。</p>
 <hr>
 <h3>这一天的小结</h3>
+<p><strong>《山中好长日》的第三天，讲的是&quot;这座殿到底想要什么&quot;。三个区解放之后，柱殿亮了起来，被保存的人一批批被送到中央区，坐在一起说话，像一间刚开门的候车厅。派蒙去问伊斯托利亚&quot;上去的方法和代价&quot;，老人却先让他们休息——因为这里&quot;欲望是止息的&quot;，不饿、不困、不会死；于是一整座不饿不困的殿里，坐着一屋子睡不着的人。彩特琳德说了一句&quot;在最后认识你们真幸运&quot;，被派蒙抓住了那个&quot;最后&quot;。随后伊斯托利亚把两件事一起说了：第一，</strong>通天之路要用人自己的记忆和知识当建材<strong>，修完就什么都不记得，回人间也会清掉——派蒙说这不是代价，这是&quot;拿自己当砖&quot;；第二，</strong>她的姐姐应该没有死<strong>——因为墓碑下面可能是空的，因为希尔妲的理想是&quot;在老去之前环游世界一次&quot;。彩特琳德用&quot;最冷血的方式&quot;算了一笔账：如果她的离开会让三四个人伤心，那份沉重或许会赢过她的哀愁；可现在只剩她一个，而姐姐知道她理解她、会原谅她。她还说了未婚夫的事——一个短寿的好人，说要去&quot;拯救世界&quot;，然后就走了，只让姐姐受伤更深。她还说，是那个人让姐姐住进了山里这座&quot;萦绕着诅咒&quot;的疗养院。老人听完，只说了一句：&quot;因为她在这里，做了一件事情。因为我的怯懦，她不得不活下去。&quot;话音未落，殿里的光就冷了：梅兰塔的声音浮在柱顶——&quot;此处仅为保存，任何革新与进化皆是不被许可之物&quot;——地面塌下去，所有人一起坠进&quot;无想之间&quot;。坠落的最后，他们听见一个须弥口音的男人在喊：&quot;名为天堂，实为地狱啊！&quot;</strong></p>
 <hr>
 <blockquote><p><strong>第 4 天预告</strong>：无想之间不是牢房，是一间&quot;要你放弃一切渴望&quot;的房间。放弃得了的，永远留下；放弃不了的，永远出不去。而小右手里，还攥着几片别人留下的东西。</p></blockquote>
 <hr>
@@ -707,6 +713,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>&quot;别看了。&quot;彩特琳德说。她的声音已经开始发飘。</p>
 <p>&quot;我们不看。&quot;派蒙立刻转过头。</p>
 <p>砖一片一片往上叠，砌成一截台阶。台阶升到一半，忽然接到另一截——旧的、断口的、边缘已经磨圆的台阶。</p>
+<p><strong>那是她姐姐留下的。</strong></p>
 <p>两截阶拼在一起，接口处没有缝隙，像本来就长在一起。</p>
 <p>&quot;记忆会混合。&quot;伊斯托利亚在旁边说，&quot;你可能会看见她的东西。&quot;</p>
 <p>彩特琳德没有说话。</p>
@@ -726,6 +733,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>&quot;无所有廊。&quot;伊斯托利亚在下面说，&quot;走上去，别回头。&quot;</p>
 <p>旅行者走上去。</p>
 <p>每走一步，脚下的砖就暗一片，像被踩灭了。走到一半的时候，两侧忽然不再是空的了——</p>
+<p><strong>是画面。</strong></p>
 <p>一个女人坐在疗养院的长椅上，看着远处的海；一个女人蹲在墓园里，一个一个读墓碑上的名字；一个女人背着包，站在荆夫港的码头上，风把她的头发吹乱，她回头笑了一下。</p>
 <p>&quot;姐姐。&quot;派蒙小声说。</p>
 <p>画面停了。</p>
@@ -810,6 +818,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>&quot;不知道。&quot;她拍拍手上的土，&quot;就是觉得，这句话挺好的。&quot;</p>
 <hr>
 <h3>这一天的小结</h3>
+<p><strong>《山中好长日》的第四天，是这条线的正面：无想之间不是牢房，是一间&quot;要你放弃一切渴望&quot;的房间——放弃得了的，永远留下；放弃不了的，永远出不去。旅行者在这里看见一个&quot;很像派蒙&quot;的东西、一个在灰里喊&quot;名为天堂，实为地狱&quot;的须弥男人，还有一个举着手说&quot;我什么都不要了&quot;的女人。最后是伊斯托利亚说出了真相：从这里到最高处，中间隔着「无所有廊」，而路要用记忆当建材；上一个修路的人，正是彩特琳德的姐姐劳姆希尔妲——她当年用自己的记忆修了半截登天之阶，去见梅兰塔，谈崩之后被斩断了路。这一次，老人说&quot;我来献出自己的记忆&quot;，因为&quot;上一次我看着希尔妲走上去，我犹豫了，这一点被她看了出来&quot;；彩特琳德把他按了回去——&quot;如果姐姐是自己走上去的，那就没有人欠我什么；如果她是被你的犹豫推上去的，那也不该由你来还。由我。我是她妹妹。&quot;于是她坐在廊下，把自己的记忆一片一片交出去，砖一样往上砌，砌到一半，接上了姐姐那半截断阶。走上去的时候，旅行者在无所有廊两侧看见了画面：一个女人在疗养院看海，一个女人在墓园读墓碑，一个女人在码头回头笑，说&quot;告诉她，我在很多地方看过日出，每一处都很好看&quot;。最高处，梅兰塔先叫旅行者&quot;人子&quot;，又改口&quot;不，你是&quot;——它认出的是造主，可它也说&quot;你不是人之子&quot;；它讲规则、讲&quot;人子终将遗忘一切&quot;，然后被打败，从内部裂开，露出一个很小的、蜷着的形状，用孩子一样的声音说：&quot;我在嫉妒。嫉妒变化，嫉妒自由，嫉妒生命。&quot;它消散之后，彩特琳德回到地面，记忆清零；派蒙重新自我介绍：&quot;我叫派蒙，这是旅行者，我们是……朋友。&quot;她在墓园坐了一上午，问自己是谁、住哪、为什么在山上，临走前在碑脚下压了一张纸条，上面写着「未完待续」。</strong></p>
 <hr>
 <blockquote><p><strong>第 5 天预告</strong>：故事讲完了，但这座殿还在。空之神是谁、它到底在保存什么、&quot;被保存&quot;和&quot;活着&quot;差在哪一步，还有那笔从五百年前就一直挂着的账——最后一天，不推进剧情，只把这些摊开来看。</p></blockquote>
 <hr>
@@ -823,22 +832,34 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>被提上来的人，从稻妻的百鬼时代、雷穆利亚、归离集之前的璃月，一直到赤王的神躯仍在的须弥、大慈树王的时代——<strong>他们被从各自的时间里切下来，切成薄片，泡进这座不会坏的殿里。</strong></p>
 <p>代价是什么？这一篇里，一共付了六笔：</p>
 <div class='tw'><table><thead><tr><th>谁</th><th>付了什么</th><th>换回了什么</th></tr></thead><tbody><tr><td><strong>劳姆希尔妲</strong></td><td>全部记忆，用来修半截登天之阶</td><td>一次面对梅兰塔的机会（谈崩了）</td></tr><tr><td><strong>彩特琳德</strong></td><td>全部记忆，用来补全那条阶</td><td>一次走上最高处的机会（赢了）</td></tr><tr><td><strong>维特鲁威</strong></td><td>一句没写完的墓志铭</td><td>无</td></tr><tr><td><strong>伊斯托利亚</strong></td><td>时间，和&quot;再也不敢坚持什么&quot;</td><td>活着，记得所有人</td></tr><tr><td><strong>尼西里塔</strong></td><td>守望的位子（堕天）</td><td>把一个外人请上了天</td></tr><tr><td><strong>梅兰塔</strong></td><td>自己</td><td>一个&quot;什么都没变&quot;的殿，和一场空等</td></tr></tbody></table></div>
+<p><strong>这座殿不杀人。</strong>它只是把人、把事、把一个时代，钉在&quot;最正确的那一刻&quot;，然后让它们永远不要再动。</p>
+<p><strong>它保存的是&quot;物&quot;，代价是&quot;活&quot;。</strong></p>
 <h3>二、那四个人，其实都在等</h3>
 <p>这一篇里最动人的，不是打斗，是&quot;等&quot;。</p>
 <ul><li><strong>伊斯托利亚</strong>等的是&quot;有人来&quot;。他在殿里活了不知道多少世，第一次出去花了几百年；他说自己&quot;责任太重、寻死都没勇气&quot;。他等的其实是<strong>一个能替他把话说出口的人</strong>——所以最后那句话，是他说给彩特琳德的：&quot;因为我的怯懦，她不得不活下去。&quot;</li><li><strong>梅兰塔</strong>等的是造主。它把规则倒回最开始，把一切&quot;变化&quot;清掉，因为它相信：<strong>只要这里什么都不变，造主回来的时候，就还是他走时的样子。</strong>它最后说的那句&quot;我在嫉妒&quot;，是这一篇的判词——它嫉妒的不是人，是<strong>&quot;还会变&quot;这件事本身</strong>。</li><li><strong>尼西里塔</strong>等的是&quot;有人能上去&quot;。它堕了天，把风神像当门扉，就为了请一个外人上来。</li><li><strong>彩特琳德</strong>等的是姐姐。她每年来一次，给一座空坟除草、擦碑、说话。她嘴上说&quot;人生后半就是告别&quot;，可她每年都来——<strong>她不是不肯接受，她是不肯把&quot;没消息&quot;当成&quot;结局&quot;。</strong></li></ul>
 <p>四个&quot;等&quot;，凑成了这一篇。</p>
+<p><strong>而这座殿的问题，恰恰是它不许人等——它只许人&quot;存着&quot;。</strong></p>
 <h3>三、这笔账要往前算（延申）</h3>
 <p>现在把这条线，接回前面几篇。</p>
+<p><strong>第一笔，接 001。</strong></p>
 <p>伊斯托利亚在殿里提过一个人：<strong>阿布拉克</strong>——也就是渊下宫那位造出&quot;大日御舆&quot;的贤人<strong>阿倍良久</strong>。他&quot;是伊斯托利亚的学生&quot;，后来去了&quot;德尔斐·皮托&quot;。</p>
+<p><strong>德尔斐·皮托，就是白夜国。</strong> 就是 001 里那个掉进深渊、造人造太阳、把七个孩子烧进太阳里的国家。</p>
 <p>也就是说：<strong>一个在这座殿里&quot;被保存&quot;的人，教出过一个学生；那个学生下到地上，造了一个太阳，害死了七个孩子。</strong></p>
 <p>这条线在两个故事之间，隔着一整部历史。</p>
 <p>还有一笔更轻的：过场提示说，大阿卡狄亚的遗民曾同时供奉两座殿——<strong>供奉&quot;时之主&quot;的圣殿留在大地上成了遗迹，供奉&quot;空之主&quot;的圣殿留在了天上</strong>。</p>
 <p>001 里，渊下宫人管&quot;时间之执政&quot;叫<strong>卡伊洛斯</strong>，真名倒着写是<strong>伊斯塔露</strong>。</p>
+<p><strong>&quot;时之主&quot;是不是她？官方没有点名。</strong> 我不敢写死，只能说：如果真是她，那 001 和 007 讲的就是同一对&quot;姐妹&quot;的两座殿——一座塌了，一座还悬在天上。</p>
+<p><strong>第二笔，接 004。</strong></p>
 <p>梅兰塔说过一段话，讲它怎么称呼旅行者：</p>
 <blockquote><p>众生之统领所造之始祖、始祖之后代，皆属人子。<strong>胎海假人，特蒙恩赦，亦算此类。但，你不是。</strong></p></blockquote>
 <p>&quot;胎海假人&quot;四个字，004《水仙十字》里出现过一整套：<strong>枫丹人是&quot;不完全的人类&quot;</strong>——厄歌莉娅从原始胎海偷来力量，用纯水精灵的血管包住海水，造出来的人。</p>
+<p><strong>同一个词，隔了两个国家、两个版本，在这里被一只&quot;造物&quot;拿来当分类标准用。</strong></p>
+<p><strong>第三笔，接 006 与 003。</strong></p>
 <ul><li><strong>006《神樱大祓》</strong>：污秽会积累，所以要有人定期&quot;祓&quot;；花散里是&quot;记忆凝成的污秽&quot;。</li><li><strong>003《森林书》</strong>：兰那罗<strong>以记忆为力量</strong>，用一次少一块。</li><li><strong>007</strong>：通天之路<strong>以记忆为建材</strong>，修多高，忘多少。</li></ul>
+<p><strong>三个国家，三种说法，讲的是同一件事：在这个世界里，记忆是可以拿来烧的东西。</strong> 烧了能办事，但烧了就没了。</p>
+<p><strong>第四笔，接世界本身。</strong></p>
 <p>这一篇真正补上的世界观，是&quot;四执政&quot;那一层：空之神殿属于&quot;空之主&quot;，而死随念棺属于&quot;另一位执政权能&quot;；殿里的&quot;姐妹们&quot;还往这儿丢东西。</p>
+<p><strong>神不止一个，而且祂们之间会互相&quot;存东西&quot;。</strong></p>
 <p>这句话，比任何打斗都重要。</p>
 <h3>四、还没讲完的（留白）</h3>
 <p>有几件事，我不打算编：</p>
@@ -848,23 +869,32 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>这一篇的最后一句，是彩特琳德压在碑脚下的一张纸条：<strong>&quot;未完待续。&quot;</strong></p>
 <p>两句放在一起，其实是一个意思的两个方向：</p>
 <ul><li>前一句是<strong>姐姐</strong>说的：我不甘心只活一次，所以我要走。</li><li>后一句是<strong>妹妹</strong>写的：你不算完，所以我等你。</li></ul>
+<p><strong>中间那座殿，恰恰是这两句话的反面——它不许人走，也不许人等，它只许人&quot;存着&quot;。</strong></p>
 <p>所以这一篇讲的，其实不是&quot;神有多可怕&quot;，是<strong>&quot;保存&quot;和&quot;记得&quot;差在哪一步</strong>：</p>
+<p><strong>保存，是把东西放在那儿不动；记得，是有人愿意为了它，一直往前走。</strong></p>
 <p>殿里的东西都在，可它们不会老、不会饿、不会哭、不会写新的字。</p>
+<p><strong>所以它们其实已经不在&quot;时间&quot;里了。</strong></p>
 <p>而彩特琳德交出了全部记忆，换来的那条路，一级一级从天上铺到人间——<strong>那条路本身，就是这一篇留下的东西</strong>：它不是&quot;保存&quot;，是<strong>有人用自己，把上下两界接了起来</strong>。</p>
 <p>风息山的樱花（如果那里有樱花的话）明年还会开。山风照样很大，因为它进不了那座殿。</p>
+<p><strong>可殿已经空了。</strong></p>
 <hr>
 <h3>这一篇的总结</h3>
+<p><strong>《山中好长日》五天讲完，讲的是一个&quot;保存&quot;的故事：蒙德的风息山上，有一座废弃疗养院、一片墓园，和一年到头的风；风那么大，是因为风进不了悬在它上方的空之神殿。一个叫彩特琳德的女孩上山给姐姐上坟，墓碑上刻着&quot;只活一次不算数&quot;，坟是空的；她被一个堕天的守望者带上天，落进一座把人和物切成&quot;最小切片&quot;、永远保存的殿里。这座殿本来是空之神的玉殿，造主失踪后，留守的&quot;忧郁&quot;守望者梅兰塔把规则倒回最开始，开始清算一切&quot;变化&quot;：写小说的被压成纸片，盖房的化成沙，画画的封进画里，谁想把它们变回活的，谁就是&quot;不敬&quot;。彩特琳德在三个区里救回了三个时代的书、沙、画，也翻到了姐姐的家书和姐姐画的《生命万岁》；她知道了姐姐当年也走过同一条路——献出全部记忆去修登天之阶，去见梅兰塔，谈崩了，阶梯被斩断一半，人却没死，只是下山去环游世界了。最后，彩特琳德用同样的办法补全了那条路，走上最高处，听梅兰塔说&quot;你不是人子&quot;、听它承认&quot;我在嫉妒——嫉妒变化、嫉妒自由、嫉妒生命&quot;，然后把它从&quot;保存&quot;里放了出来。她回到地面，记忆清零，与派蒙重新认识，在自己姐姐的碑脚下压了一张纸，上面写着「未完待续」。</strong> 这个故事真正讲的，是<strong>&quot;保存&quot;和&quot;记得&quot;的差别</strong>：保存是把东西放在那儿不动，记得是有人愿意为了它往前走。所以这座殿什么都保存了，却什么都没记得；而一个交出了全部记忆的女孩，反倒把这座殿从&quot;永远&quot;里救了出来——<strong>她忘了自己做过什么，可她走过的路还在，一级一级，从天上铺到人间。</strong></p>
 <hr>
 <details><summary>考据与出处</summary><ul><li><strong>曼恩（拆除监工兼看门人、偷偷写小说）、莉普哈特、霍夫曼的委托</strong>：《风停了》对白。</li><li><strong>疗养院的三张留言纸（鲍耶／科赫／托腾格拉博）</strong>：《风停了》场景物，<strong>原文照录</strong>，只做了排版。</li><li><strong>彩特琳德、姐姐劳姆希尔妲、墓碑「只活一次不算数」、空墓</strong>：《风停了》《生命万岁》。</li><li><strong>尼西里塔的自述（「虚无之守望，开眼者」「救往昔『永恒众生』之倒悬」）、&quot;风神像是前往天空的门扉&quot;、&quot;把彩特琳德折起来保护&quot;</strong>：《风停了》。</li><li><strong>「切片辖域·陶」「天上之治所」「空之神殿」</strong>：尼西里塔，《风停了》。</li><li><strong>小右（派蒙起名）、&quot;守望者不解释，守望者只是沉默地守望&quot;</strong>：《风停了》。</li><li><strong>伊斯托利亚（&quot;漆黑的龙王撕开天幕那个时代的人&quot;&quot;我那个年代地上还没有众神呢&quot;）、乔瑟夫斯（&quot;反自杀大师&quot;）、&quot;空之神殿死不了人&quot;</strong>：《风停了》。</li><li><strong>手提箱被当作&quot;这个时代的文物&quot;收存</strong>：《风停了》。</li><li><strong>梅兰塔&quot;因为思念造主，把一切规则倒回了最开始&quot;</strong>：《风停了》《最后的审判》。</li></ul>
 <ul><li><strong>大方广之间的三位纸片人（兴邦／卡塞留斯／虞黄衣）、被罚理由（梅兰塔判其污染，混淆真实虚构）、灵露化、卡塞留斯改写《伊黎耶》、伊斯托利亚的评语从唯实论到唯名论的瞬间</strong>：《赝作古典》。</li><li><strong>复原核心的命名过程、其数千亿之书（可折的书页空间）、小右的空间折叠</strong>：《赝作古典》。</li><li><strong>五夜叉（姐姐喜欢腾蛇、彩特琳德说金鹏）、姐姐来时坐在纸片人旁边聊天</strong>：《赝作古典》。</li><li><strong>姐姐的家书内容、人生后半就是告别本来不打算再有什么新的相遇、我是个什么都做不好的人、派蒙我们相信你、虞黄衣这不是生活，这是冒险</strong>：《赝作古典》。</li><li><strong>维尼皮（赤王陵砖工）、人形沙雕 = 被化成沙的人、维特鲁威的半句墓志铭、柯莎玛、「蛾摩拉的处罚者」〈阿法尔之鸟〉</strong>：《「沙上楼阁」稗记》。</li><li><strong>道子（画是真的，那所取之景自然也真）、墨渍人（写意）、博斯与《生命万岁》、莫基的纸条与我出生就叫埃舍尔</strong>：《生命万岁》。</li></ul>
 <ul><li><strong>殿中&quot;欲望止息&quot;（不饿不困）、&quot;先休息，明天解释&quot;、彩特琳德&quot;在最后认识你们真幸运&quot;与派蒙追问&quot;什么叫最后&quot;</strong>：《圣殿的一日春秋》。</li><li><strong>伊斯托利亚&quot;你的姐姐应该没有死&quot;、空墓的推测、希尔妲&quot;老去之前环游世界一次&quot;的理想</strong>：《圣殿的一日春秋》。</li><li><strong>彩特琳德的&quot;冷血算术&quot;、未婚夫（短寿遗传、自嘲&quot;风神把蒙德规划得太好&quot;、&quot;去拯救世界&quot;）、&quot;短暂的生命就是不配去爱的&quot;、&quot;因为我的怯懦，她不得不活下去&quot;</strong>：《圣殿的一日春秋》。</li><li><strong>通天之路&quot;只有用自己的记忆和知识作为建材&quot;、回人间也会清掉记忆</strong>：伊斯托利亚（C 线原文＋《最后的审判》）。</li><li><strong>梅兰塔&quot;此处仅为保存。任何革新与进化皆是不被许可之物&quot;</strong>：《狮子奋迅》《最后的审判》。</li><li><strong>无想之间的规则（放弃一切渴望才出得去）、&quot;此处非天非狱，非有非无&quot;、阿罗逻&quot;名为天堂，实为地狱啊&quot;、枫丹女性&quot;我已放弃一切渴望&quot;</strong>：《狮子奋迅》。</li><li><strong>「念亡碎片」来自碎掉的&quot;死随念棺&quot;（另一位执政权能的造物）</strong>：《狮子奋迅》。</li><li><strong>「无所有廊」是&quot;离去的规则&quot;，守望者是&quot;维持的规则&quot;</strong>：《最后的审判》。</li><li><strong>彩特琳德献记忆、造阶接上姐姐那半截、&quot;等你失去记忆回到地上时，还需要你们告诉我：我是谁&quot;、黄玫瑰那句</strong>：《最后的审判》。</li><li><strong>梅兰塔&quot;人子……不，你是！&quot;&quot;我的造主啊……为何你要选择她/他抛弃了我&quot;&quot;胎海假人，特蒙恩赦，亦算此类。但，你不是&quot;&quot;人子终将遗忘一切&quot;</strong>：《最后的审判》。</li><li><strong>梅兰塔的自灭与&quot;我在嫉妒……嫉妒变化、嫉妒自由、嫉妒生命&quot;</strong>：《最后的审判》。</li><li><strong>记忆清零后与派蒙重新认识、墓志铭「未完待续」</strong>：《最后的审判》。</li></ul>
+<p><strong>我的推断</strong>：①&quot;很像派蒙的东西&quot;&quot;灰里举手的女人&quot;&quot;无想天里哭不出来&quot;——原文是气泡文字与飘浮文字组成的场景，具体的舞台呈现（假派蒙、灰、哭）是我写的；②<strong>无所有廊两侧的画面与&quot;姐姐开口说话&quot;整段是我写的</strong>，原文只有伊斯托利亚转述她环游世界，没有这段对白；③彩特琳德把「未完待续」写在纸上压在碑脚，是小说化处理（原文是她说&quot;我的墓志铭是「未完待续」&quot;）；④&quot;两截阶拼在一起没有缝隙&quot;是画面化的写法，机制上原文只说&quot;应该还留有一半&quot;；⑤&quot;黄玫瑰&quot;那句是原文引文（彩特琳德念出），我没有加注释，因为它本身像是从别处引来的一句诗。</p>
+<p><strong>我的推断</strong>：①酒馆名&quot;暗夜之酿&quot;、曼恩&quot;拿工资发誓&quot;的细节、芦苇&quot;整片倒下去又整片立起来&quot;这类景物，是我为小说化补的，原文没有；②&quot;他们不是不怕死，是把死放在桌上围着它喝茶&quot;是评论；③&quot;晚上八点多&quot;是按任务里&quot;等到晚上（20-21 点）&quot;写的；④&quot;彩特琳德的恐惧——待久了就不想走&quot;这段内心，是我按她的处境推的，原文只有&quot;害怕&quot;的意思。</p>
+<p><strong>查不到 / 有争议</strong>：①<strong>&quot;空之神 = 阿斯莫代&quot;是推断</strong>（任务内只到&quot;空之主&quot;&quot;我之造主&quot;这一层，BWIKI 搜&quot;阿斯莫德&quot;0 条）；②尼西里塔、梅兰塔、劳姆希尔妲在 BWIKI <strong>没有独立页</strong>（raw 404），只能依任务页考据；③版本写作&quot;月之六&quot;，具体是第几个小版本，资料里只有&quot;月之六&quot;这一层。</p>
+<p><strong>资料源</strong>：BWIKI（<code>_资料\007-山中好长日\</code> 的 <code>A-*</code> 15 页 / <code>B-*</code> 19 页 / <code>C-*</code> 4 页 + <code>资料卡.md</code>）。</p>
 <hr></details>
 <details><summary>名字与彩蛋</summary><ul><li><strong>切片辖域·陶</strong>：&quot;陶&quot;既是陶土，也是&quot;陶铸&quot;——<strong>一个把人和物烧制成器、永久保存的地方</strong>。名字起得很冷。</li><li><strong>伊斯托利亚</strong>（Istoria）：和 history／story 同源。<strong>一个记得所有消亡文明的人，叫&quot;历史&quot;</strong>。</li><li><strong>德克斯特</strong>（Dexter）：拉丁语&quot;右的、灵巧的&quot;。它被叫&quot;小右&quot;，是因为派蒙随手起的——<strong>名字是别人给的</strong>，这一点到后面会变重。</li><li><strong>劳姆希尔妲</strong>（Rumhilda）：古德语里&quot;名声&quot;＋&quot;战斗&quot;。她的碑上却写着&quot;只活一次不算数&quot;——<strong>一个被起了战士名字的人，最后选了去活</strong>。</li><li><strong>一个我没有写进正文的呼应</strong>：过场提示说，大阿卡狄亚的遗民同时供奉&quot;<strong>千风之母</strong>&quot;和两座殿——供奉<strong>时之主</strong>的圣殿留在地上成了遗迹，供奉<strong>空之主</strong>的圣殿留在了天上。001 里提过，渊下宫人管&quot;时间之执政&quot;叫<strong>卡伊洛斯</strong>，真名倒写是<strong>伊斯塔露</strong>。<strong>&quot;时之主&quot;是不是她，官方没点名</strong>——这是我的联想，别当结论。</li></ul>
 <hr></details>
 <details><summary>现实对照</summary><p>这一篇最扎人的一句话，是那块碑上的：<strong>&quot;只活一次不算数。&quot;</strong></p>
 <p>现实里也有这种人：他们不肯把一生只过成一份履历。辞职去走一段路，换一座城市重新开始，四十岁去学一门没用的手艺——旁人看着像&quot;折腾&quot;，他们自己知道，那是在<strong>给&quot;只活一次&quot;这件事讨价还价</strong>。</p>
 <p>而彩特琳德做的事更安静：她每年来一次，给一座空坟除草、擦碑、说几句话。<strong>她不是不肯接受，她是不肯把&quot;没消息&quot;当成&quot;结局&quot;。</strong></p>
-<p>还有那三张纸。三个住在疗养院里的病人，把一块墓地当成一件&quot;晦气玩意儿&quot;转手了两次，还附赠刻字服务。<strong>那种对死亡的玩笑，不是不敬，是活人给自己找的台阶。</strong> 现实里的临终病房、老兵聚会、病友群，都有这种黑色幽默——<strong>笑着谈死，是因为还活着。</strong></p></details>
+<p>还有那三张纸。三个住在疗养院里的病人，把一块墓地当成一件&quot;晦气玩意儿&quot;转手了两次，还附赠刻字服务。<strong>那种对死亡的玩笑，不是不敬，是活人给自己找的台阶。</strong> 现实里的临终病房、老兵聚会、病友群，都有这种黑色幽默——<strong>笑着谈死，是因为还活着。</strong></p></details><p style='margin-top:2rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.9rem'><a href='index.html'>← 全部篇目</a> · <a href='p006.html'>← 神樱大祓</a> · <a href='p008.html'>沙漠书（黄金梦乡 / 旧语新知 / 比勒琪丝的哀歌 / 善恶的赫瓦雷纳） →</a></p>
 <div class="foot">提瓦特志 · 夜话</div>
 </div>
 <button id="upd">有新内容，点我刷新</button>
@@ -872,7 +902,8 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 (function(){
   var base = null;
   function poll(){
-    fetch('/version',{cache:'no-store'}).then(function(r){return r.text()}).then(function(v){
+    if(document.visibilityState && document.visibilityState !== 'visible') return;
+    fetch('version.txt',{cache:'no-store'}).then(function(r){return r.text()}).then(function(v){
       v = (v||'').trim();
       if(!v) return;
       if(base === null){ base = v; return; }   // 首次只记基线，不弹
@@ -884,6 +915,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
   }
   setTimeout(poll, 1500);
   setInterval(poll, 20000);
+  document.addEventListener('visibilitychange', function(){ if(!document.hidden) poll(); });
   var b = document.getElementById('upd');
   if(b){ b.onclick = function(){ location.reload(); }; }
 })();
