@@ -15,12 +15,13 @@ body{margin:0;background:var(--bg);color:var(--fg);
  font:17px/1.95 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
 a{color:var(--accent)}
 .wrap{max-width:44rem;margin:0 auto;padding:0 1.1rem 4rem}
-.bar{position:sticky;top:0;z-index:9;backdrop-filter:blur(8px);background:color-mix(in srgb,var(--bg) 86%,transparent);
+.bar{position:sticky;top:0;z-index:9;backdrop-filter:blur(8px);background:var(--bg);background:color-mix(in srgb,var(--bg) 86%,transparent);
  border-bottom:1px solid var(--line);padding:.6rem 1.1rem;font-size:.92rem}
 .bar a{text-decoration:none}
 .kicker{color:var(--muted);font-size:.85rem;letter-spacing:.08em}
 h1{font-size:1.5rem;line-height:1.45;margin:1.4rem 0 .5rem;letter-spacing:.01em}
 h2{font-size:1.2rem;margin:2.2rem 0 .7rem;padding-top:.9rem;border-top:1px solid var(--line)}
+h2[id]{scroll-margin-top:4.5rem}
 h3{font-size:1.06rem;margin:1.6rem 0 .5rem;color:var(--accent)}
 h4{font-size:1rem;margin:1.4rem 0 .4rem}
 p{margin:.7rem 0}
@@ -39,17 +40,18 @@ th{background:var(--quote);white-space:nowrap}
 .card .nm{font-size:1.1rem;font-weight:700;margin:.15rem 0 .3rem;color:var(--accent)}
 .card .mt{font-size:.85rem;color:var(--muted)}
 .chips{margin:.6rem 0 1.2rem;display:flex;flex-wrap:wrap;gap:.4rem}
-.chip{font-size:.85rem;border:1px solid var(--line);border-radius:999px;padding:.15rem .65rem;text-decoration:none;color:var(--fg);background:var(--card)}
+.chip{font-size:.85rem;border:1px solid var(--line);border-radius:999px;padding:.45rem .8rem;min-height:2.75rem;display:inline-flex;align-items:center;text-decoration:none;color:var(--fg);background:var(--card)}
 .chip.on{background:var(--accent);color:#fff;border-color:var(--accent)}
 details{border:1px solid var(--line);border-radius:10px;padding:.6rem .9rem;margin:.9rem 0;background:var(--card)}
 summary{cursor:pointer;font-weight:700;color:var(--accent)}
 .foot{color:var(--muted);font-size:.8rem;margin-top:3rem;border-top:1px solid var(--line);padding-top:1rem}
 #upd{position:fixed;left:50%;transform:translateX(-50%);bottom:1rem;background:var(--accent);color:#fff;
  border:0;border-radius:999px;padding:.6rem 1.1rem;font-size:.9rem;box-shadow:0 6px 20px rgba(0,0,0,.2);display:none;z-index:99}
+@media (prefers-color-scheme:dark){.chip.on,#upd{color:#0b1220}}
 </style>
 </head>
 <body>
-<div class='bar'><a href='index.html'>← 全部篇目</a></div>
+<div class='bar'><a href='index.html'>← 全部篇目</a> · <a href='p005.html'>← 鹤观（雾海纪行）</a> · <a href='p007.html'>山中好长日 →</a></div>
 <div class="wrap">
 <div class='kicker'>稻妻卷 · 006</div>
 <h1>神樱大祓</h1>
@@ -68,10 +70,12 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>大社顶上有一棵树，叫<strong>神樱</strong>。</p>
 <p>官方对它的介绍是这样的：</p>
 <blockquote><p>矗立在鸣神大社的顶端，眷顾着稻妻的神木，有着遍布稻妻的诸多的旁枝……稻妻人相信神樱会通过雷樱净化土地中的瘴晦，保护水土安定。</p></blockquote>
+<p><strong>&quot;净化土地中的瘴晦&quot;</strong>——这句话是整条故事线的地基。</p>
 <p>因为它意味着：<strong>这个世界是会脏的，而且脏东西需要有人处理。</strong></p>
 <p>处理的方式很特别。神樱不是自己去吸，它靠的是遍布全岛的<strong>雷樱</strong>——树的分枝。而《神樱大祓要略》里有一句话，把这件事说得很清楚：</p>
 <blockquote><p>雷樱之木，<strong>神樱之移枝</strong>。盖<strong>鸣神总灵之分灵</strong>，通大社之从社别龛。</p></blockquote>
 <p>&quot;移枝&quot;就是从主干上取下来、插到别处去活的枝条。</p>
+<p><strong>所以雷樱不是&quot;另一种树&quot;，它是神樱插在全岛各处的分身。</strong></p>
 <p>而&quot;鸣神总灵之分灵&quot;这五个字更重：<strong>雷樱里流着雷神的灵。</strong> 换句话说，这套系统不是自然长出来的——<strong>它是被设计出来的，设计者是神。</strong></p>
 <hr>
 <h3>二、污秽是什么</h3>
@@ -79,10 +83,12 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>花散里后来解释过：</p>
 <blockquote><p>在这片大地上总有伤病、苦痛、恶念……战争会带来更多的伤病、苦痛与恶念。而这些事物带来的<strong>污秽就会积累，对大地造成伤害</strong>。</p></blockquote>
 <p>注意，它不是单纯的&quot;脏&quot;。</p>
+<p><strong>它是情绪的沉淀</strong>：人受的苦、做过的恶、打过的仗，会留在地上，一层一层积起来，积到土地承受不了。</p>
 <p>还有一个细节，我觉得是整条线里最妙的设定——</p>
 <blockquote><p>这些妖物的形态，通常都会由<strong>时代的思念、记忆</strong>左右。</p></blockquote>
 <p>也就是说：<strong>污秽凝成的怪物，长什么样，取决于那个时代的人在怕什么。</strong></p>
 <p>所以今天被打出来的，全是<strong>落武者</strong>——战败的武士。因为稻妻在打仗，满岛的恐惧都是&quot;兵败而死的人&quot;。</p>
+<p><strong>这片土地的病，长得像它自己的记忆。</strong></p>
 <hr>
 <h3>三、树根与总库</h3>
 <p>雷樱的根把这些污秽吸走。吸进去之后，它叫<strong>瘴晦</strong>。</p>
@@ -90,7 +96,9 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>《要略》里的办法是&quot;<strong>垣瘴晦于界内，藏根瘤以避乡里</strong>&quot;：把瘴晦圈进结界里，把&quot;根瘤&quot;埋起来，别让乡里的人碰到。</p>
 <p>而五条最大的树根，会把大部分污秽往一个地方送：</p>
 <blockquote><p>它们所吸收的污秽，其实有很大一部分都传到了<strong>影向山深处的神樱</strong>当中。</p></blockquote>
+<p><strong>五处树根是支流，影向山底下的神樱是总库。</strong></p>
 <p>污秽在总库里越积越多，最后结成的东西，叫<strong>瘴晦瘤</strong>。</p>
+<p><strong>那是整片土地的病，结出的一个肿块。</strong></p>
 <hr>
 <h3>四、两套仪式</h3>
 <p>对付它有两套流程，名字很像，作用完全不同。</p>
@@ -101,16 +109,19 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <h3>五、这套系统要什么代价</h3>
 <p>《要略》里有一句话，看着很平常，其实是整篇的钥匙：</p>
 <blockquote><p><strong>须有祓祝，以息乱扰。</strong></p></blockquote>
+<p><strong>&quot;祓祝&quot;是人。</strong> 意思很直白：这套系统不能自动运转，<strong>必须一直有人来执行仪式</strong>。</p>
 <p>所以神樱的&quot;永恒&quot;不是它自己永恒——</p>
 <ul><li>它吸收污秽，代价是<strong>瘴晦积聚在根枝当中</strong>；</li><li>五百年前那场大灾之后，它<strong>几乎枯死</strong>；</li><li>但它仍然活着，因为<strong>&quot;仍然有人执行了大祓&quot;</strong>（花散里甚至不知道是谁）。</li></ul>
 <p>还有一句我特别喜欢的文案，说的是这座山的样子：</p>
 <blockquote><p><strong>影向山樱常盛，一如鸣神永恒。</strong></p></blockquote>
 <p>樱花本来是开几天就落的东西。<strong>这里说它&quot;常盛&quot;——不是因为它不会落，是因为每年都有人让它再开一次。</strong></p>
+<p><strong>这就是稻妻的&quot;永恒&quot;：不是不老，是有人在定期打扫。</strong></p>
 <hr>
 <h3>六、串世界观：这一段补上了哪几块砖</h3>
 <div class='tw'><table><thead><tr><th>锚点</th><th>为什么重要</th></tr></thead><tbody><tr><td><strong>土地会&quot;生病&quot;，而且病会积累</strong></td><td>伤病、苦痛、恶念沉淀成污秽——这是稻妻这套系统的前提</td></tr><tr><td><strong>神樱是&quot;基础设施&quot;</strong></td><td>主干在大社，枝插五处，根须向下吸、向上汇；它替全岛承担</td></tr><tr><td><strong>雷樱 = 移枝 = 鸣神总灵的分灵</strong></td><td>所以&quot;净化&quot;不是自然现象，是神设计的一套装置</td></tr><tr><td><strong>治标与治本</strong></td><td>小祓圈、 大祓清；前者保几年太平，后者要有人下到最深处</td></tr><tr><td><strong>永恒需要维护</strong></td><td>「须有祓祝，以息乱扰」——没有人，系统就停</td></tr></tbody></table></div>
 <hr>
 <h3>这一天的总结</h3>
+<p><strong>《神樱大祓》的第一天，讲的是这套系统的构造：鸣神大社顶上有一棵神樱，稻妻人相信它会通过遍布全岛的雷樱净化土地里的瘴晦；而《神樱大祓要略》把话说得更硬——「雷樱之木，神樱之移枝，盖鸣神总灵之分灵」，也就是说雷樱不是另一种树，它是神樱插在全岛的分身，里面流着雷神的灵。污秽是什么？是伤病、苦痛、恶念沉淀下来的东西，战争会让它成倍增加；它凝成的妖物，形态还由那个时代的记忆决定——所以今天全是落武者，因为稻妻在打仗。雷樱的根把污秽吸进来，圈进结界叫瘴晦，埋起来叫根瘤；而五条最大的根会把大部分污秽送到影向山深处的神樱，那里是总库，积多了就结成一个叫瘴晦瘤的东西。对付它有两套流程：小祓六十年一轮，把瘴晦圈进界内、埋起根瘤，换几年太平；大祓则要依&quot;眼口鼻舌足&quot;取五件镇物，破掉小祓的结界，再用大神咒除秽——一个是把垃圾扫进桶里盖上盖，一个是把垃圾运走。可这套系统有个前提，《要略》只用了七个字：「须有祓祝，以息乱扰」——必须一直有人来执行。所以神樱的永恒不是它自己永恒：它吸秽，代价是瘴晦积在根枝里；五百年前那场大灾之后它几乎枯死，却还是活着，因为仍然有人执行了大祓。影向山的樱花&quot;常盛一如鸣神永恒&quot;，不是因为它不会落，是因为每年都有人让它再开一次。</strong></p>
 <hr>
 <h2 id='d2'>第 2 天：一头白狐，留在岛上没走</h2>
 <h3>一、海变黑的那一年</h3>
@@ -118,23 +129,29 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>稻妻的记载只用了两句：</p>
 <blockquote><p>魔物肆虐。<strong>连大海也变成了黑色。</strong></p></blockquote>
 <p>这叫<strong>漆黑灾厄</strong>。</p>
+<p><strong>雷电将军去了坎瑞亚</strong>——那一趟里，她的姐姐<strong>真</strong>死了。回来之后，她造了&quot;将军&quot;，把自己关进一心净土。</p>
+<p><strong>神明退场了，鸣神岛得自己撑住。</strong></p>
 <hr>
 <h3>二、一头白狐留了下来</h3>
 <p>撑住它的是一头白狐。</p>
 <p>她叫<strong>狐斋宫</strong>：白辰血脉的女儿、雷神麾下的白狐、自称&quot;斋宫&quot;，过去在一些地方被当作<strong>祭神</strong>供奉；她记得<strong>一千一百一十一首短歌</strong>。</p>
 <p>大灾来的时候，她做了一个选择。这个选择她自己写过：</p>
 <blockquote><p>天变地异之浩劫将至。此身须尽到<strong>御侧之人、生灵护主</strong>的义务……</p></blockquote>
+<p><strong>&quot;御侧之人&quot;是雷神，&quot;生灵&quot;是岛上的人。</strong> 她把自己安排在中间。</p>
 <p>她做了三件事：</p>
 <ol><li><strong>布下结界</strong>，护住鸣神岛；</li><li>把绀田村那处结界的<strong>钥匙交给绀田一族</strong>，并把&quot;看守&quot;这件事变成他们家的职责；</li><li><strong>把五百藏骗去躲起来。</strong></li></ol>
 <p>第三件事最像她。五百藏是妖狸之王，脾气大、爱斗法，真打起来必死。于是她编了一个谎：</p>
 <blockquote><p>无论发生什么事，<strong>都是我引诱你的法术</strong>。千万不要被骗、不要现身。</p></blockquote>
+<p><strong>用一个&quot;骗&quot;字，把一个人留在安全的地方等自己回来。</strong></p>
 <p>临别之前，她还给雷神留了一句话：</p>
 <blockquote><p><strong>不被蒙蔽、不受动摇，一直走在您所坚信的道路上。</strong></p></blockquote>
 <hr>
 <h3>三、她被吞没了</h3>
 <p>后来的事，记载里没有&quot;牺牲&quot;这种词。</p>
+<p><strong>她被灾厄吞没了。</strong></p>
 <p>留下的是她自己的话——那是《白辰之环》里的第一人称：</p>
 <blockquote><p><strong>我的白辰之血就任您挥洒吧。</strong></p><p>就请您将我<strong>永远明亮的记忆</strong>，归还给我热爱的这片土地吧。</p></blockquote>
+<p><strong>注意：这是&quot;请求&quot;，不是&quot;自愿献身&quot;。</strong> 她是被吞掉的；她只是在最后，请求把记忆还回去。</p>
 <p>（这两者的区别，后面会变得非常要紧。）</p>
 <hr>
 <h3>四、灾厄被斩落之后</h3>
@@ -144,39 +161,47 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>说话的这个人叫<strong>花散里</strong>。</p>
 <p>她是谁？</p>
 <blockquote><p>我…我「花散里」，是「<strong>狐斋宫</strong>」大人的记忆，<strong>凝聚而成的污秽</strong>。</p></blockquote>
+<p><strong>吞下狐斋宫的那场灾厄，把她的记忆吐了出来，混着污秽，长成了一个&quot;人&quot;。</strong></p>
 <p>而且她特别说明了一句：</p>
 <blockquote><p>我并不是她的眷属，<strong>倒不如说与此相反</strong>。</p></blockquote>
-<p>她的种族栏上写的，就是两个字：<strong>污秽</strong>。</p>
+<p><strong>不是转世，不是分身，不是眷属。</strong> 她的种族栏上写的，就是两个字：<strong>污秽</strong>。</p>
 <hr>
 <h3>五、这件事有多讽刺</h3>
 <p>想一想这个结构：</p>
 <ul><li>一头白狐为了护住这座岛，被黑暗吞掉；</li><li>黑暗被打散，成了地上的污秽；</li><li><strong>而她的记忆，成了那团污秽的一部分</strong>。</li></ul>
 <p>于是世上多了一个存在：<strong>她记得狐斋宫记得的一切，包括那一千一百一十一首短歌；但她自己，就是这座岛要清理的那种东西。</strong></p>
+<p><strong>负责打扫的人，是用垃圾做的。</strong></p>
 <hr>
 <h3>六、串世界观：这一段补上了哪几块砖</h3>
 <div class='tw'><table><thead><tr><th>锚点</th><th>为什么重要</th></tr></thead><tbody><tr><td><strong>神会退场，岛要自己撑</strong></td><td>雷神去了坎瑞亚、姐姐死了、她把自己关起来——留下的人只能自己做主</td></tr><tr><td><strong>&quot;守护&quot;可以是一件很具体的事</strong></td><td>布结界、交钥匙、骗一个人去躲着——不是喊口号</td></tr><tr><td><strong>灾厄不会消失，只会变成别的东西</strong></td><td>被斩落后成为&quot;炽烈的污秽&quot;，流进大地</td></tr><tr><td><strong>记忆可以是一种残留物</strong></td><td>花散里 = 狐斋宫的记忆＋污秽，这两样东西在同一团里</td></tr><tr><td><strong>&quot;请求&quot;不等于&quot;自愿&quot;</strong></td><td>她请求归还记忆，不等于她主动去死——这个区别决定了读者怎么看她</td></tr></tbody></table></div>
 <hr>
 <h3>这一天的总结</h3>
+<p><strong>《神樱大祓》的第二天，讲的是五百年前那场把海都染黑的漆黑灾厄：雷神去了坎瑞亚，姐姐真死在那里，她回来造了将军、把自己关进一心净土——神明退场，鸣神岛得自己撑住。撑住它的是一头白狐，狐斋宫，白辰血脉的女儿、雷神麾下的白狐，记得一千一百一十一首短歌。她布下结界护住全岛，把绀田村结界的钥匙交给绀田一族，还把妖狸之王五百藏骗去躲起来——「无论发生什么事，都是我引诱你的法术，千万不要被骗、不要现身」，用一个谎把一个人留在安全的地方等她回来；临别她给雷神留了一句「不被蒙蔽、不受动摇，一直走在您所坚信的道路上」。后来她被灾厄吞没了——记载里没有&quot;牺牲&quot;这个词，她只是在最后请求把记忆还给这片土地：「我的白辰之血就任您挥洒吧」「就请您将我永远明亮的记忆，归还给我热爱的这片土地吧」。灾厄被斩落，却没有被消化完：它作为炽烈的污秽流入大地，把她的记忆也一起带了回来，于是诞生了花散里——她说「我是「狐斋宫」大人的记忆，凝聚而成的污秽」，还特意说明「我并不是她的眷属，倒不如说与此相反」。于是世上多了一个存在：她记得狐斋宫记得的一切，却正是这座岛要清理的那种东西。</strong></p>
 <hr>
 <h2 id='d3'>第 3 天：第一处结界，在一个村子的井底</h2>
 <h3>一、绀田村</h3>
 <p>第一处结界在<strong>绀田村</strong>。</p>
 <p>这个村子有个体面的出身：</p>
 <blockquote><p>自古便是幕府的御用染料产地……因锁国令与战争<strong>过早衰老</strong>。</p></blockquote>
+<p><strong>它老得比它该有的年纪早。</strong></p>
 <p>村里有一个秘密。</p>
 <p>村长<strong>绀田传助</strong>，把一件事瞒了几十年：<strong>&quot;绀田一揆&quot;</strong>——当年的劫车案。他把货袋、钱袋藏起来，把枯井锁上，把认罪的笔记扔到房顶上。</p>
+<p><strong>一个村子为了活下去，选择把一件事忘掉。</strong></p>
 <p>村里的其他人各有各的活法：</p>
 <ul><li><strong>双叶</strong>：村长捡来的女儿，小猛的&quot;阿姨&quot;。她说得很坦然——「其实我是被捡来的孩子。爸爸收养了我，所以我就是他的女儿了。」</li><li><strong>小猛</strong>：想当英雄的小孩，自称&quot;绀田猛&quot;，说雷雨天见过&quot;诡异的大姐姐幽灵&quot;。</li><li><strong>柴门惠理</strong>：讲古的婆婆，等当兵的儿子二郎的消息，把村里所有&quot;不正常&quot;一件件报给你听——消失的狐大人、狸猫、阴阳师的斗法。</li></ul>
 <hr>
 <h3>二、井底</h3>
 <p>跟村长把话说开之后，他终于说出了他家真正的差事：</p>
 <blockquote><p>守护它与它的结界，就是「<strong>狐斋宫大人</strong>」交给我们绀田一族的职责。</p></blockquote>
+<p><strong>几百年过去了，村子忘了当初为什么，只记得&quot;这是我们家的事&quot;。</strong></p>
 <p>井底有结界。破了它，出来的是<strong>落武者</strong>——污秽被镇物逼出来之后凝成的东西。</p>
+<p><strong>第一次交手，你就明白了这套系统的形状：树根吸秽、结界圈秽、镇物镇秽。</strong></p>
 <hr>
 <h3>三、她出现了</h3>
 <p>就在这个时候，那个戴白狐面具的女人出现了。</p>
 <p>她自称巫女，名字叫<strong>花散里</strong>。</p>
 <p>她告诉你：要清掉这些，得做一场<strong>神樱大祓</strong>——五处结界全破，最后下到影向山底。</p>
+<p><strong>但她不能跟你一起去。</strong></p>
 <p>不是客套，是硬规矩：<strong>她是污秽，污秽净化不了别的污秽。</strong> 她只能指路、给线索、在外面等。</p>
 <p>（这句话现在听起来像是设定；到第 5 天它就不再是设定了。）</p>
 <hr>
@@ -184,25 +209,30 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>第二处结界在<strong>荒废神社</strong>。</p>
 <p>那里有三个&quot;人影&quot;，还有一本《<strong>神樱大祓要略</strong>》——整条线的说明书。</p>
 <p>问题是：<strong>结界要怎么破，已经失传了。</strong> 稻妻的记载给的理由很朴素——<strong>受潮、虫蛀</strong>。</p>
+<p><strong>一场救命的仪式，败给了天气和虫子。</strong></p>
 <p>所以得靠别的东西：</p>
 <ul><li>鸣神大社的巫女<strong>稻城萤美</strong>交给你一面「<strong>留念镜</strong>」。那是八重神子留下的安排——她原本让人做了别的准备，后来改了主意，只交代一句：<strong>把镜子交给金发的异乡人</strong>。</li><li>用留念镜照<strong>地狐石像</strong>，能看见<strong>过去的影像</strong>。</li><li>影像里站着一个人——阴阳师<strong>惟神晴之介</strong>，当年设下这些结界的人。他把<strong>言灵</strong>教给了地狐。</li></ul>
 <p>于是你照着念出那三句：</p>
 <blockquote><p><strong>鸣神敕使。</strong></p><p><strong>白辰血脉。</strong></p><p><strong>油豆腐，速速来。</strong></p></blockquote>
 <p>三句话，一句给鸣神，一句给白狐的血脉，一句给狐狸的供品。</p>
+<p><strong>一场已经失传的仪式，靠一块石头记着的三句话，重新做成了。</strong></p>
 <hr>
 <h3>五、串世界观：这一段补上了哪几块砖</h3>
 <div class='tw'><table><thead><tr><th>锚点</th><th>为什么重要</th></tr></thead><tbody><tr><td><strong>制度会被人忘记</strong></td><td>绀田一族守着结界，但已经不知道&quot;为什么&quot;——只剩下&quot;这是我家的事&quot;</td></tr><tr><td><strong>仪式的寿命比人短</strong></td><td>大祓的做法被虫蛀、受潮毁掉；救命的东西最容易失传</td></tr><tr><td><strong>记忆可以存在物件里</strong></td><td>留念镜 + 地狐石像，就是一台&quot;录音机&quot;</td></tr><tr><td><strong>污秽不能净化污秽</strong></td><td>花散里不能同行，这是规则，不是谦让</td></tr><tr><td><strong>八重神子在幕后</strong></td><td>她没出场，但&quot;把镜子交给金发异乡人&quot;这句安排，说明她一直在看</td></tr></tbody></table></div>
 <hr>
 <h3>这一天的总结</h3>
+<p><strong>《神樱大祓》的第三天，讲的是前两处结界：第一处在绀田村的井底——这个村子自古是幕府的御用染料产地，因为锁国和战争&quot;过早衰老&quot;；村长绀田传助把几十年前的&quot;绀田一揆&quot;瞒了下来，藏货袋钱袋、锁枯井、把认罪笔记扔上房顶，直到把话说开，他才说出祖上真正的差事：「守护它与它的结界，就是「狐斋宫大人」交给我们绀田一族的职责」——几百年过去，村子忘了当初为什么，只记得&quot;这是我家的事&quot;。井底破开，出来的是落武者，第一次交手就让人看懂了这套系统的形状：树根吸秽、结界圈秽、镇物镇秽。也是在此时，戴白狐面具的花散里现身，她说要做一场神樱大祓，五处结界全破、最后下到影向山底——可她不能同行，因为她是污秽，污秽净化不了别的污秽。第二处结界在荒废神社，那里有《神樱大祓要略》，可具体怎么破已经失传，理由朴素得可笑：受潮、虫蛀；一场救命的仪式，败给了天气和虫子。于是靠稻城萤美交出的留念镜、靠地狐石像记着的影像、靠惟神晴之介当年留下的三句言灵——「鸣神敕使」「白辰血脉」「油豆腐，速速来」——把这场仪式重新做了出来。</strong></p>
 <hr>
 <h2 id='d4'>第 4 天：那个被骗的人，等了五百年</h2>
 <h3>一、镇守之森</h3>
 <p>第三处结界在<strong>镇守之森</strong>。</p>
 <p>官方对这里的描写很短：</p>
 <blockquote><p>位于影向山下，静谧幽玄……狸猫石像、错落鸟居、遗落神龛。</p></blockquote>
+<p><strong>狸猫石像。</strong> 那些石像本来不是石像。</p>
 <p>守着这片林子的是<strong>五百藏</strong>——妖狸之王，将军御封&quot;<strong>隐神保生司正</strong>&quot;。</p>
 <p>大灾那年，狐斋宫把他骗去躲起来：</p>
 <blockquote><p>无论发生什么事，都是我引诱你的法术。千万不要被骗、不要现身。</p></blockquote>
+<p><strong>他信了。他躲了起来。</strong></p>
 <p>可是等了很多年，她一直没回来。于是他做了一件很符合他性格的事：<strong>偷走镇物（一把梳子），到处大闹，非要把她逼出来不可。</strong></p>
 <p>结果来的是<strong>惟神晴之介</strong>——带着阴阳术，把五百藏连同他全族一起，<strong>封进了石像</strong>。</p>
 <hr>
@@ -210,22 +240,28 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>你跟他说话的时候，他说的不是&quot;放我出去&quot;，是：</p>
 <blockquote><p><strong>快回来跟吾辈斗法，我们之间的胜负还没分清呢！</strong></p></blockquote>
 <p>这句话，他大概说了五百年。</p>
-<p>他以为这还是一场没分胜负的斗法，以为对方只是躲得太久。</p>
+<p><strong>他不知道自己等的人已经不会回来了。</strong> 他以为这还是一场没分胜负的斗法，以为对方只是躲得太久。</p>
 <p>所以这一处结界的解法，不是打败他，是<strong>陪他的三个小的玩、把他们哄好</strong>——证城、刑部小判、吉法师，三只小狸子，一只比一只难缠。</p>
+<p><strong>它们是这场五百年封印里，唯一还在长大的东西。</strong></p>
 <hr>
 <h3>三、荒海与神里屋敷</h3>
 <p>第四、第五处在别的地方。</p>
+<p><strong>荒海</strong>：地下遗迹里有四块<strong>雷方碑</strong>，要照着解开；中间隔着&quot;若雷结界&quot;，得带着<strong>雷种子</strong>才穿得过去。</p>
+<p><strong>神里屋敷</strong>：神社奉行神里家的宅邸。结界不在宅子里，在<strong>院子外东北的滩涂</strong>——取钥形镇物，<strong>乘船到小岛</strong>，照地狐、跳进洞里，才能到那个地穴。</p>
 <p>这两处有一个共同点：<strong>它们都需要&quot;照地狐、念言灵、取镇物&quot;——一模一样的流程。</strong></p>
 <p>第四遍做同样的事，你会发现这套仪式其实很笨：它不聪明，不好看，也不需要天才。<strong>它只需要一个人愿意一遍一遍地做。</strong></p>
+<p><strong>这就是&quot;须有祓祝&quot;的意思。</strong></p>
 <hr>
 <h3>四、还有一件事</h3>
 <p>写到这里可以插一句：<strong>连官方自己都承认，这套东西的记录没了。</strong></p>
 <p>大社的史料失传，八重神子和神里家都为此头疼——<strong>一个奉行着&quot;永恒&quot;的国家，连自己最重要的仪式的说明书都留不住。</strong></p>
+<p><strong>永恒不是靠记得，是靠有人还在做。</strong></p>
 <hr>
 <h3>五、串世界观：这一段补上了哪几块砖</h3>
 <div class='tw'><table><thead><tr><th>锚点</th><th>为什么重要</th></tr></thead><tbody><tr><td><strong>封印可以是&quot;善意的&quot;</strong></td><td>惟神晴之介封五百藏，是为了让他别再闹、别送死</td></tr><tr><td><strong>&quot;约定&quot;能变成刑期</strong></td><td>一句谎言让他躲了五百年——他守的是约，不是封印</td></tr><tr><td><strong>仪式是重复劳动</strong></td><td>五处结界，同一套流程做五遍</td></tr><tr><td><strong>连国家也会忘</strong></td><td>大社史料失传，神里与八重都头疼——记录保不住&quot;永恒&quot;</td></tr><tr><td><strong>石像是个残忍的意象</strong></td><td>活着、听得见、动不了，还在一遍遍数日子</td></tr></tbody></table></div>
 <hr>
 <h3>这一天的总结</h3>
+<p><strong>《神樱大祓》的第四天，讲的是后两处结界，和那个被骗了五百年的人：镇守之森里封着妖狸之王五百藏——将军御封的&quot;隐神保生司正&quot;，本来守着这片林子；大灾那年，狐斋宫用一句「无论发生什么事，都是我引诱你的法术，千万不要被骗、不要现身」把他骗去躲起来，于是他躲了，等了很多年没等到人，就偷走镇物、到处大闹，非要把她逼出来；来的却是阴阳师惟神晴之介，把他连同全族一起封进了石像。你跟他说话，他说的不是&quot;放我出去&quot;，是「快回来跟吾辈斗法，我们之间的胜负还没分清呢」——他不知道等的人已经不会回来了。这一处结界的解法不是打赢他，是哄好他那三个小的：证城、刑部小判、吉法师，它们是这场封印里唯一还在长大的东西。剩下两处在荒海和神里屋敷外滩涂：一个要解四块雷方碑、靠雷种子穿过若雷结界，一个要取钥形镇物、乘船到小岛、照地狐跳进洞里。四处走下来，你会发现这套仪式其实很笨——不聪明、不好看，也不需要天才，只需要有人愿意一遍一遍地做；而连大社的史料都失传了，八重和神里都为这事头疼：一个奉行&quot;永恒&quot;的国家，连自己最重要仪式的说明书都留不住。</strong></p>
 <hr>
 <h2 id='d5'>第 5 天：主祭也是祭品</h2>
 <h3>一、最后一处</h3>
@@ -234,20 +270,26 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>她念的是《要略》上的祝词：</p>
 <blockquote><p>东至鲸渊，西达烬海。南至炎光，北达弱水。</p><p>……<strong>千枝万脉，请除祸灾。</strong></p></blockquote>
 <p>封印开了。底下是一个很深的裂口。</p>
+<p><strong>你得跳下去。</strong></p>
 <hr>
 <h3>二、瘴晦瘤</h3>
 <p>最底下那东西，叫<strong>瘴晦瘤</strong>。</p>
+<p><strong>整片土地的病，五条树根一千年往上送的污秽，结成的那个肿块。</strong></p>
 <p>打掉它，大祓就成了。</p>
 <p>可是在这一战里，花散里说了那句话——那句话让前面四天全部反过来：</p>
 <blockquote><p><strong>消灭这个词，或许稍微有些过分了吧？但从结果而言，确实是这样呢。</strong></p></blockquote>
+<p><strong>因为最后要清掉的东西里，有她自己。</strong></p>
 <p>她是污秽。瘤是污秽的集合。<strong>清掉瘤，就清掉了她。</strong></p>
 <p>所以这四天里她为什么不能同行、为什么只能远远看着、为什么每次都要&quot;你去做&quot;——</p>
+<p><strong>不是因为她弱，是因为她本来就是被清理的那一部分。</strong></p>
+<p><strong>主祭也是祭品。</strong></p>
 <hr>
 <h3>三、告别</h3>
 <p>她走之前，念了一首和歌：</p>
 <blockquote><p><strong>与君相别离，不知何日是归期，我如朝露转瞬晞。</strong></p></blockquote>
 <p>然后她念了最后一句祝词：</p>
 <blockquote><p>千枝万脉，请除祸灾……<strong>于此，宣其祓却。</strong></p></blockquote>
+<p><strong>&quot;宣其祓却&quot;——宣告祓除完成。</strong></p>
 <p>她把自己也算了进去。</p>
 <hr>
 <h3>四、她留下了什么</h3>
@@ -255,6 +297,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>官方对它的说明是：附有记忆的面具，内侧有深色的污渍——<strong>那上面还留着她的一部分</strong>。后来这张面具可以拿去锻一把刀，叫「<strong>白辰之环</strong>」，就是狐斋宫留下的那把。</p>
 <p>而那句话，传了三个人：</p>
 <ul><li>五百年前，狐斋宫对雷神说：<strong>「不被蒙蔽、不受动摇，一直走在您所坚信的道路上。」</strong></li><li>五百年后，花散里对旅行者说了同样的话。</li></ul>
+<p><strong>一句话，从神传到狐，从狐传到一个由污秽凝成的人，再传到一个外乡人。</strong></p>
 <hr>
 <h3>五、代价结算</h3>
 <div class='tw'><table><thead><tr><th>谁</th><th>付了什么</th></tr></thead><tbody><tr><td><strong>狐斋宫</strong></td><td>命。被灾厄吞没</td></tr><tr><td><strong>花散里</strong></td><td>存在。大祓之后消失，只留面具</td></tr><tr><td><strong>五百藏与全族</strong></td><td>五百年封印，还在等一场不会来的斗法</td></tr><tr><td><strong>绀田一族</strong></td><td>守结界的职责被忘光，村子随锁国衰落</td></tr><tr><td><strong>神樱</strong></td><td>近乎枯死，但活着</td></tr><tr><td><strong>稻妻</strong></td><td>得到了&quot;永恒&quot;——<strong>一份需要不断有人来续的合同</strong></td></tr></tbody></table></div>
@@ -263,15 +306,19 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <div class='tw'><table><thead><tr><th>锚点</th><th>为什么重要</th></tr></thead><tbody><tr><td><strong>清理者与被清理物是同一个</strong></td><td>花散里是污秽，最后清的也是她——这套系统的代价落在谁身上，很明确</td></tr><tr><td><strong>&quot;完成&quot;可以是一种自我删除</strong></td><td>「于此，宣其祓却」既是仪式收尾，也是她的遗言</td></tr><tr><td><strong>记忆可以离开身体</strong></td><td>面具里留着她的部分；白辰之环就是狐斋宫的那把</td></tr><tr><td><strong>一句话能传五百年</strong></td><td>箴言从神到狐到污秽到外乡人——<strong>传承靠的不是血缘，是有人愿意重复</strong></td></tr><tr><td><strong>永恒是一份要续的合同</strong></td><td>神樱、仪式、看守者，缺一环就断</td></tr></tbody></table></div>
 <hr>
 <h3>这一篇的总结</h3>
+<p><strong>《神樱大祓》五天讲完，讲的是一个&quot;维护&quot;的故事：稻妻的永恒不是不老，是一套需要人定期打扫的系统——神樱在鸣神大社顶上，雷樱是它插在全岛的分身，树根把土地里的伤病、苦痛、恶念吸上来，圈进结界叫瘴晦，埋起来叫根瘤，五条大根再把大部分送到影向山深处的总库，积成瘴晦瘤；小祓六十年一轮把脏东西圈起来，大祓则要取五件镇物、破掉结界、下到最深处把它清掉。可这套系统有个前提，《要略》只用七个字写着：「须有祓祝，以息乱扰」——必须一直有人来做。五百年前那场漆黑灾厄里，做这件事的是狐斋宫：她布结界、把绀田村的钥匙交给绀田一族、用一句谎把五百藏骗去躲起来，然后被灾厄吞没，临终只请求把记忆还给这片土地。灾厄被斩落，残渣成了污秽，连她的记忆一起流回大地，长成了花散里——一个记得狐斋宫一切、自己却是污秽的存在。她要清掉神樱的瘤，可她本身就是那种东西，所以她不能同行、只能指路；五处结界走完，最后那一战，她清的是包括她自己在内的东西。她留下一张面具，念了一句「与君相别离，不知何日是归期，我如朝露转瞬晞」，然后念「千枝万脉，请除祸灾……于此，宣其祓却」，消失。</strong> 这个故事最重的一处，是它把&quot;代价&quot;算得很清楚：<strong>狐斋宫付了命，花散里付了存在，五百藏付了五百年，绀田一族付了记忆，神樱付了几乎枯死——而稻妻得到的&quot;永恒&quot;，本质是一份需要不断有人来续的合同。</strong> 那句箴言从神传到狐、从狐传到污秽、再传到外乡人，传的其实不是一句话，是<strong>&quot;这件事总得有人接着做&quot;</strong>。所以影向山的樱花&quot;常盛一如鸣神永恒&quot;，不是因为它不会落——<strong>是因为每年都有人让它再开一次。</strong></p>
 <hr>
 <details><summary>考据与出处</summary><ul><li><strong>神樱的定义、&quot;通过雷樱净化土地中的瘴晦&quot;</strong>：神樱·供奉原文。</li><li><strong>「雷樱之木，神樱之移枝。盖鸣神总灵之分灵，通大社之从社别龛」</strong>：《神樱大祓要略》。</li><li><strong>污秽的定义、&quot;形态由时代的思念与记忆左右&quot;</strong>：花散里对白（影向祓行）。</li><li><strong>「垣瘴晦于界内，藏根瘤以避乡里」、小祓与大祓的条文、「须有祓祝，以息乱扰」</strong>：《神樱大祓要略》。</li><li><strong>污秽传播到影向山深处的神樱、&quot;瘴晦会积聚在根枝当中&quot;</strong>：影向祓行对白。</li><li><strong>「影向山樱常盛，一如鸣神永恒」</strong>：卡牌·鸣神大社（<strong>文案，不是任务原文</strong>）。</li><li><strong>神樱五百年前近乎枯死、&quot;仍然有人执行了大祓&quot;</strong>：影向祓行花散里的叙述。</li></ul>
 <ul><li><strong>漆黑灾厄「魔物肆虐，连大海也变成了黑色」、影赴坎瑞亚、真之死、造将军入一心净土</strong>：过场提示与《稻妻·地理》。</li><li><strong>狐斋宫身份（白辰血脉的女儿、祭神、1111 首短歌）、留守宣言、箴言、骗五百藏躲藏的原话</strong>：《新六狐传》与影向祓行对白。</li><li><strong>「我的白辰之血就任您挥洒吧」「就请您将我永远明亮的记忆，归还给我热爱的这片土地吧」</strong>：《白辰之环》武器故事（第一人称）。</li><li><strong>「灾厄被击败后，它本身作为炽烈的污秽，流入了大地。于是，我诞生了」「我是「狐斋宫」大人的记忆，凝聚而成的污秽」「我并不是她的眷属，倒不如说与此相反」</strong>：影向祓行；NPC 页种族栏「污秽」。</li><li><strong>绀田村「御用染料产地…过早衰老」、绀田一揆、双叶／小猛／柴门惠理、祖上职责</strong>：《绀田事话》与《稻妻·地理》。</li><li><strong>留念镜、三句言灵、惟神晴之介、八重神子的安排、大祓做法失传（受潮虫蛀）</strong>：《祭神奏上》。</li><li><strong>五百藏（隐神保生司正）、偷梳子、被封石像、三小狸（证城／刑部小判／吉法师）</strong>：《深林狸囃子》与柴门惠理。</li><li><strong>荒海四雷方碑与若雷结界、神里屋敷外滩涂地穴</strong>：《祓行》。</li><li><strong>解神樱结界祝词、瘴晦瘤、「与君相别离…」、自灭与面具</strong>：《影向祓行》《附有记忆的面具》。</li></ul>
+<p><strong>我的推断</strong>：①&quot;小祓 = 把垃圾扫进桶、大祓 = 把垃圾运走&quot;这个比方是我的，条文本身没有比喻；②&quot;这套系统是被设计出来的&quot;——雷樱是移枝、分灵是原文，&quot;设计&quot;是我的概括；③“永恒 = 定期打扫”是我对稻妻这套机制的读法；④“主祭也是祭品”“清理者与被清理物是同一个”是我的概括；⑤“永恒是一份要续的合同”是修辞。</p>
+<p><strong>查不到 / 有争议</strong>：①&quot;神樱是雷电影亲手种的&quot;只见于 BWIKI 稻妻页且注释为空，未取到任务原文（2.5 传说里有&quot;种子回到五百年前发芽&quot;的说法，引用需标注）；②甲子具体怎么算、是否严格六十年一轮，原文只写&quot;甲子为期&quot;；③小祓的&quot;畏伎&quot;之句完整内容未取到。</p>
+<p><strong>资料源</strong>：BWIKI（<code>_资料\006-神樱大祓\A-*</code> 5 任务全文 + 《要略》 + 《新六狐传》；<code>B-*</code> 26 页；<code>C-*</code> 26 页）+ <code>资料卡.md</code>。</p>
 <hr></details>
 <details><summary>名字与彩蛋</summary><ul><li><strong>神樱 / 雷樱</strong>：现实里的樱花靠&quot;嫁接／扦插&quot;繁殖，插枝长成的新树与母树同基因——<strong>&quot;移枝&quot;这个词是有植物学依据的</strong>，不是随便写的。</li><li><strong>甲子</strong>：干支纪年里六十年一个循环，&quot;甲子为期&quot;就是六十年一轮。</li><li><strong>畏伎（いぎ）</strong>：神道祝词里的词，有&quot;敬畏、镇服&quot;的意思；《要略》用它给结界的咒句起头。</li><li><strong>落武者</strong>：战败逃亡的武士。稻妻在打仗，所以污秽凝成的怪物全是这个形态——<strong>设定和时代背景是扣上的</strong>。</li><li><strong>神樱的根在影向山底、&quot;与大社有着相当的距离&quot;</strong>：树在山上，根在山里——<strong>这套系统的&quot;总库&quot;藏在地底下</strong>，这个空间设计本身就有讲究。</li></ul>
 <hr></details>
 <details><summary>现实对照</summary><p>这一篇最像现实的地方，是它把&quot;永恒&quot;讲成了一件<strong>需要人干活</strong>的事。</p>
 <p>任何能长期运转的系统——供水、垃圾清运、污水处理、电网检修——都有一批人在做&quot;没人看见的打扫&quot;。系统越是想显得&quot;永远正常&quot;，背后越要有人定期钻进最脏的地方。</p>
-<p>还有一层更细的：<strong>这套系统的&quot;脏&quot;，是人自己生产的。</strong> 伤病、苦痛、恶念、战争——污秽不是外敌，是这片土地上的人活出来的东西。<strong>所以清理它的人，清的是自己人的账。</strong></p></details>
+<p>还有一层更细的：<strong>这套系统的&quot;脏&quot;，是人自己生产的。</strong> 伤病、苦痛、恶念、战争——污秽不是外敌，是这片土地上的人活出来的东西。<strong>所以清理它的人，清的是自己人的账。</strong></p></details><p style='margin-top:2rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.9rem'><a href='index.html'>← 全部篇目</a> · <a href='p005.html'>← 鹤观（雾海纪行）</a> · <a href='p007.html'>山中好长日 →</a></p>
 <div class="foot">提瓦特志 · 夜话</div>
 </div>
 <button id="upd">有新内容，点我刷新</button>
@@ -279,7 +326,8 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 (function(){
   var base = null;
   function poll(){
-    fetch('/version',{cache:'no-store'}).then(function(r){return r.text()}).then(function(v){
+    if(document.visibilityState && document.visibilityState !== 'visible') return;
+    fetch('version.txt',{cache:'no-store'}).then(function(r){return r.text()}).then(function(v){
       v = (v||'').trim();
       if(!v) return;
       if(base === null){ base = v; return; }   // 首次只记基线，不弹
@@ -291,6 +339,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
   }
   setTimeout(poll, 1500);
   setInterval(poll, 20000);
+  document.addEventListener('visibilitychange', function(){ if(!document.hidden) poll(); });
   var b = document.getElementById('upd');
   if(b){ b.onclick = function(){ location.reload(); }; }
 })();
