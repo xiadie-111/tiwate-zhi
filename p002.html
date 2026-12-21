@@ -4,6 +4,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#1f4e79">
 <title>层岩巨渊</title>
+<script>try{var t=localStorage.getItem('twz_theme');if(t&&t!=='auto')document.documentElement.setAttribute('data-theme',t);var f=localStorage.getItem('twz_fs');if(f)document.documentElement.setAttribute('data-fs',f);}catch(e){}</script>
 <style>
 :root{--fg:#222;--muted:#6b7280;--bg:#fbfaf7;--card:#fff;--line:#e6e2da;--accent:#1f4e79;--quote:#f2f4f8}
 @media (prefers-color-scheme:dark){
@@ -48,18 +49,45 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 #upd{position:fixed;left:50%;transform:translateX(-50%);bottom:1rem;background:var(--accent);color:#fff;
  border:0;border-radius:999px;padding:.6rem 1.1rem;font-size:.9rem;box-shadow:0 6px 20px rgba(0,0,0,.2);display:none;z-index:99}
 @media (prefers-color-scheme:dark){.chip.on,#upd{color:#0b1220}}
+.daydate{color:var(--muted);font-size:.8rem;margin:.3rem 0 0}
+.day-actions{margin:.8rem 0 1.6rem}
+.related{margin:.6rem 0;font-size:.85rem;color:var(--muted)}
+.related .rk{font-weight:700;color:var(--accent)}
+.btn{display:inline-block;font-size:.88rem;line-height:1.4;padding:.5rem .9rem;border-radius:999px;border:1px solid var(--accent);background:transparent;color:var(--accent);cursor:pointer;text-decoration:none}
+.btn:hover{background:var(--accent);color:#fff}
+.done{color:var(--muted);font-size:.85rem;margin-right:.4rem}
+.muted{color:var(--muted)}
+.chip.todo{opacity:.55}
+.chip.read{background:var(--quote);border-color:var(--accent)}
+.tools{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem;padding:.35rem 1.1rem;font-size:.8rem;border-bottom:1px solid var(--line);color:var(--muted)}
+.tools button{font:inherit;padding:.3rem .55rem;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--fg);cursor:pointer}
+.tools .tl{margin-left:.3rem}
+.onlybar{padding:.5rem 1rem;font-size:.85rem;background:var(--quote);border-bottom:1px solid var(--line);text-align:center}
+.only-day section.day{display:none}
+.only-day section.day.show{display:block}
+html[data-fs="s"] body{font-size:15.5px}
+html[data-fs="l"] body{font-size:19px}
+:root[data-theme="dark"]{--fg:#e8e6e1;--muted:#9aa3ad;--bg:#16181c;--card:#1d2026;--line:#2c313a;--accent:#8fb8e0;--quote:#20242b}
+:root[data-theme="light"]{--fg:#222;--muted:#6b7280;--bg:#fbfaf7;--card:#fff;--line:#e6e2da;--accent:#1f4e79;--quote:#f2f4f8}
+:root[data-theme="dark"] .chip.on,:root[data-theme="dark"] #upd{color:#0b1220}
+.card.main{border-color:var(--accent)}
+.card.main .nm a{text-decoration:none}
+.searchbar{margin:.8rem 0 .2rem}
+#q{width:100%;font:inherit;font-size:.95rem;padding:.6rem .8rem;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg)}
+#filters button{font:inherit;cursor:pointer}
 </style>
 </head>
 <body>
 <div class='bar'><a href='index.html'>← 全部篇目</a> · <a href='p001.html'>← 法厄同们全跳舞</a> · <a href='p003.html'>森林书 →</a></div>
 <div class="wrap">
-<div class='kicker'>璃月卷 · 002</div>
+<div class='tools'><span class='tl'>字号</span><button type='button' data-fs='s'>小</button><button type='button' data-fs='m'>中</button><button type='button' data-fs='l'>大</button><span class='tl'>主题</span><button type='button' data-theme='auto'>跟随系统</button><button type='button' data-theme='light'>纸白</button><button type='button' data-theme='dark'>夜话</button><span class='tl'><button type='button' data-only='1'>只看这一天</button></span></div><div class='kicker'>璃月卷 · 002</div>
 <h1>层岩巨渊</h1>
-<div class='mt' style='color:var(--muted);font-size:.86rem'>璃月 · 层岩巨渊（2.6 版本） | 全篇已写完（分 2 天）</div>
+<div class='mt' style='color:var(--muted);font-size:.86rem'>璃月 · 层岩巨渊（2.6 版本） | 全篇已写完（分 2 天）<span id='read-stat'></span></div>
 <blockquote><p>区域：璃月 · 层岩巨渊（2.6 版本） · 建议分 <strong>2 天</strong>读 · 写作日期：2026-10-15</p></blockquote>
-<div class='chips'><a class='chip' href='#d1'>第 1 天</a><a class='chip' href='#d2'>第 2 天</a></div>
+<div class='chips'><a class='chip' data-day='1' href='#d1'>第 1 天</a><a class='chip' data-day='2' href='#d2'>第 2 天</a></div>
 <hr>
-<h2 id='d1'>第 1 天：矿工挖出来的那块「许愿石」</h2>
+<section class='day' data-n='1' id='d1'>
+<h2>第 1 天：矿工挖出来的那块「许愿石」</h2>
 <h3>为什么讲这一段</h3>
 <p>001 讲的是地底下的一个民族，怎么想办法回到地面。</p>
 <p>这一篇是反方向的：一群人往地底走，然后在地底下遇到了东西。而在层岩巨渊，&quot;往地底走&quot;这件事有一个非常璃月的理由——<strong>开工吃饭</strong>。</p>
@@ -127,7 +155,12 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <h3>这一天的总结</h3>
 <p><strong>层岩巨渊不是一个单纯的矿：它是一处被七星亲手封过、又被人重新挖开的地方。底下立着一根从天上掉下来的「寒天之钉」——它是来判罚的，判的就是它旁边那座倒过来的城；城里的人用了不该用的知识，于是整座城被埋进地下，连方向都是反的。到现在，深渊还在用黑泥一点一点啃那根钉子。矿工只看见石头，管它叫许愿石，围着它许愿，然后一个接一个地失踪。而这一篇真正要讲的人，是一个从矿上出来的女孩——她没有神之眼，也不打算拯救谁，她只是想把没人画过的路画成一张地图，让后人记得她来过。地底给她的回礼，是胸闷、咳嗽，和三个她说不清楚的画面。</strong></p>
 <hr>
-<h2 id='d2'>第 2 天：一个走掉了，一个回来了</h2>
+<div class='daydate'>写于 2026-10-15</div>
+
+<div class='day-actions' data-day='1'></div>
+</section>
+<section class='day' data-n='2' id='d2'>
+<h2>第 2 天：一个走掉了，一个回来了</h2>
 <h3>一、她病着，而且她说漏过一句话</h3>
 <p>志琼的身体是一步一步垮下去的：先是胸闷，然后咳嗽，最后<strong>咳出血</strong>。</p>
 <p>队里让她休息。她休息了两天，又下矿了。</p>
@@ -201,6 +234,10 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <h3>这一天的总结</h3>
 <p><strong>这两桩事放在一起看，一个往上走，一个往下走，都没走成。志琼是自愿往里走的：她咳着血画地图，退出了勘探队，留下一封信，问神明视线之外的凡人算不算数，然后消失在层岩巨渊更深处——官方至今只写她&quot;失踪&quot;，搜救队还在找。戚定是被那块石头勾着往里走的：他想炸掉那根害他几年没活干的钉子，好继续给女儿挣钱，结果在矿下哭着找一只几年前就丢掉的娃娃；而地底回应他的方式，是让一个自称戚楠的小女孩替他领路——那个女孩被流血狗扑不中、拿到娃娃就消失，而他真正的女儿，早就是总务司里一个忙得不可开交的大姑娘了。</strong> 一件事被记进了信里，一件事被一句&quot;就当什么也没看见&quot;盖了过去。层岩巨渊底下那根钉子，还在那儿插着。</p>
 <hr>
+<div class='daydate'>写于 2026-10-15</div>
+
+<div class='day-actions' data-day='2'></div>
+</section>
 <details><summary>考据与出处</summary><ul><li><strong>封矿经过与两种传言</strong>（许愿石 / 老龙王的尾巴）：岚姐、阿旭、铁弘对白（《层岩巨渊寻访记》）；磐键 = 七星布的阵法。</li><li><strong>「寒天之钉」之名，与&quot;夜兰击落、又升起&quot;</strong>：《灵石何故堕此间》过场记录；派蒙那句&quot;和龙脊雪山那个大家伙很像&quot;同出一处。</li><li><strong>天钉三处位置与&quot;对文明降下判罚&quot;</strong>：北陆图书馆「天钉」节，引游戏内文本。</li><li><strong>倒转古城、巨柱岩宫、伏鳌谷</strong>：观景点地理志与过场提示。</li><li><strong>志琼全部引文与那封信；瑾武 / 海迪夫 / 沐宁 / 克里托夫对白</strong>：《九霄之石悬残片》《灵石何故堕此间》《勇气的余晖》《志琼的信》。</li><li><strong>戚定、戚楠的台词与那张纸条</strong>：《巨渊的馈赠》。</li></ul>
 <p><strong>我的推断</strong>：①矿下&quot;戚楠&quot;是什么，官方没点名，而且&quot;她就是已故戚楠&quot;与原文冲突（真戚楠已成年、在总务司）；②志琼与戚定的幻视是否同源，官方没连；③志琼生死，官方只写&quot;失踪&quot;；④&quot;沉玉谷先民来自层岩&quot;有文本旁证（&quot;世居矿山&quot;&quot;举族北迁&quot;&quot;南方天坑&quot;）但官方没点名；⑤天钉来源、是否与雪山同一枚 = 社区推断。</p>
 <p><strong>查不到 / 有争议</strong>：《勇气的余晖》版本（wiki 标 2.6，网传的&quot;2.8 后续&quot;查不到依据）；《踏破层岩》这个任务名不存在；黑岩厂设定被官方改过（本篇用现行文本）。</p></details>
@@ -210,30 +247,168 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>而她真正做的事，其实更接近另一种人：<strong>测绘员、勘探员、矿上的制图工。</strong> 现实里也有这样一群人，他们给没名字的地方起名字，把走过的地方画下来，然后那些地名会被后来的人用上几十年——只是很少有人知道是谁画的。</p>
 <p>她那封信里问的问题，翻译到今天大概是这样：<strong>没被选中的人，认真活一遍，算不算数。</strong></p>
 <hr>
-<blockquote><p>下一篇：003《森林书》——须弥的雨林里，一群只有孩子看得见的小家伙，用记忆当钱花。</p></blockquote></details><p style='margin-top:2rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.9rem'><a href='index.html'>← 全部篇目</a> · <a href='p001.html'>← 法厄同们全跳舞</a> · <a href='p003.html'>森林书 →</a></p>
+<blockquote><p>下一篇：003《森林书》——须弥的雨林里，一群只有孩子看得见的小家伙，用记忆当钱花。</p></blockquote></details><script>window.__TWZ_STORY__ = {"no": "002", "name": "层岩巨渊", "written": 2};</script><p style='margin-top:2rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.9rem'><a href='index.html'>← 全部篇目</a> · <a href='p001.html'>← 法厄同们全跳舞</a> · <a href='p003.html'>森林书 →</a></p>
 <div class="foot">提瓦特志 · 夜话</div>
 </div>
 <button id="upd">有新内容，点我刷新</button>
 <script>
 (function(){
+  var doc = document, root = doc.documentElement;
+  var ls = null;
+  try { ls = window.localStorage; } catch(e) { ls = null; }
+  function lsGet(k){ try { return ls ? ls.getItem(k) : null; } catch(e) { return null; } }
+  function lsSet(k, v){ try { if(ls) ls.setItem(k, v); } catch(e) {} }
+  function loadProg(){ try { return JSON.parse(lsGet('twz_progress') || '{}') || {}; } catch(e) { return {}; } }
+  function saveProg(p){ lsSet('twz_progress', JSON.stringify(p)); }
+  function pad(n){ return (n < 10 ? '0' : '') + n; }
+  function todayStr(){ var d = new Date(); return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()); }
+  var prog = loadProg();
+
+  function setTheme(v){ if(v === 'auto') root.removeAttribute('data-theme'); else root.setAttribute('data-theme', v); lsSet('twz_theme', v); }
+  function setFs(v){ root.setAttribute('data-fs', v); lsSet('twz_fs', v); }
+
+  function daySections(){ return doc.querySelectorAll('section.day'); }
+  function applyOnly(n){
+    var secs = daySections(), found = false;
+    if(!secs.length) return;
+    for(var i = 0; i < secs.length; i++){
+      var ok = secs[i].getAttribute('data-n') === String(n);
+      if(ok) found = true;
+      if(ok) secs[i].classList.add('show'); else secs[i].classList.remove('show');
+    }
+    if(!found) return;
+    doc.body.classList.add('only-day');
+    var bar = doc.getElementById('onlybar');
+    if(!bar){ bar = doc.createElement('div'); bar.id = 'onlybar'; bar.className = 'onlybar'; doc.body.insertBefore(bar, doc.body.firstChild); }
+    var h = '正在只看：第 ' + n + ' 天 · <a href="?">查看整篇</a>';
+    if(doc.getElementById('d' + (n - 1))) h += ' · <a href="?day=' + (n - 1) + '#d' + (n - 1) + '">← 第 ' + (n - 1) + ' 天</a>';
+    if(doc.getElementById('d' + (n + 1))) h += ' · <a href="?day=' + (n + 1) + '#d' + (n + 1) + '">第 ' + (n + 1) + ' 天 →</a>';
+    bar.innerHTML = h;
+  }
+  var qm = /[?&]day=(\d+)/.exec(location.search);
+  if(qm) applyOnly(parseInt(qm[1], 10));
+
+  function paint(){
+    if(!window.__TWZ_STORY__) return;
+    var st = window.__TWZ_STORY__, mine = prog[st.no] || {};
+    var chips = doc.querySelectorAll('.chips .chip[data-day]');
+    for(var i = 0; i < chips.length; i++){
+      var c = chips[i], cn = c.getAttribute('data-day');
+      if(mine[cn]){ c.classList.add('read'); if(c.innerHTML.indexOf('✓') < 0) c.innerHTML += ' ✓'; }
+      else { c.classList.remove('read'); c.innerHTML = c.innerHTML.replace(' ✓', ''); }
+    }
+    var cnt = 0; for(var k in mine) if(mine.hasOwnProperty(k)) cnt++;
+    var rs = doc.getElementById('read-stat');
+    if(rs) rs.textContent = ' · 你已读 ' + cnt + ' / ' + st.written + ' 天';
+    var boxes = doc.querySelectorAll('.day-actions');
+    for(var j = 0; j < boxes.length; j++){
+      var box = boxes[j], n = box.getAttribute('data-day'), done = mine[n];
+      if(done){
+        var nxt = parseInt(n, 10) + 1;
+        var h = '<span class="done">已记录：' + done.slice(5) + ' 读完</span>';
+        if(doc.getElementById('d' + nxt)) h += '<a class="btn" href="#d' + nxt + '">去第 ' + nxt + ' 天 →</a>';
+        else h += '<span class="muted">这是本篇已写完的最后一天。</span>';
+        box.innerHTML = h;
+      } else {
+        box.innerHTML = '<button type="button" class="btn" data-read="' + n + '">读完第 ' + n + ' 天</button>';
+      }
+    }
+  }
+
+  doc.addEventListener('click', function(e){
+    var t = e.target;
+    while(t && t !== doc && !t.getAttribute) t = t.parentNode;
+    if(!t || !t.getAttribute) return;
+    if(t.getAttribute('data-theme')) setTheme(t.getAttribute('data-theme'));
+    if(t.getAttribute('data-fs')) setFs(t.getAttribute('data-fs'));
+    if(t.getAttribute('data-only')){
+      var n = null, mm = /^#d(\d+)$/.exec(location.hash);
+      if(mm) n = mm[1];
+      if(!n){
+        var secs = daySections();
+        for(var i = 0; i < secs.length; i++){
+          var r = secs[i].getBoundingClientRect();
+          if(r.bottom > 90){ n = secs[i].getAttribute('data-n'); break; }
+        }
+      }
+      if(n) location.href = '?day=' + n + '#d' + n;
+      return;
+    }
+    if(t.getAttribute('data-read') && window.__TWZ_STORY__){
+      var st = window.__TWZ_STORY__, mine = prog[st.no] || {}, dn = t.getAttribute('data-read');
+      mine[dn] = todayStr(); prog[st.no] = mine; prog.last = st.no + ':' + dn; saveProg(prog);
+      paint();
+    }
+  });
+  paint();
+
+  if(window.__TWZ_STORIES__){
+    var stories = window.__TWZ_STORIES__;
+    function esc(s){ return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
+    var card = doc.getElementById('continue-card');
+    if(card && prog.last){
+      var pp = String(prog.last).split(':'), cno = pp[0], cn = parseInt(pp[1], 10), cs = null;
+      for(var si = 0; si < stories.length; si++) if(stories[si].no === cno) cs = stories[si];
+      if(cs){
+        var nd = null, dj = cs.days || [];
+        for(var j = 0; j < dj.length; j++) if(dj[j].n === cn + 1) nd = dj[j];
+        var hh = '<div class="no">上次读到</div><div class="nm">《' + esc(cs.name) + '》· 第 ' + cn + ' 天</div>';
+        if(nd) hh += '<div class="mt"><a class="btn" href="' + cs.page + '#d' + nd.n + '">继续读第 ' + nd.n + ' 天 →</a> <a href="' + cs.page + '#d' + cn + '">回到第 ' + cn + ' 天</a></div>';
+        else hh += '<div class="mt">这一篇已读到已写完的最后一天。<a href="index.html">回到目录</a></div>';
+        card.innerHTML = hh;
+      }
+    }
+    var q = doc.getElementById('q'), state = { f: 'all', r: 'all', q: '' };
+    var filters = doc.querySelectorAll('[data-filter]');
+    var rfs = doc.querySelectorAll('[data-region-filter]');
+    function shows(){
+      var cards = doc.querySelectorAll('#cards .card[data-no]'), n = 0;
+      for(var i = 0; i < cards.length; i++){
+        var c = cards[i], show = true;
+        if(state.f !== 'all'){
+          var sno = c.getAttribute('data-no'), sp = prog[sno] || {}, rd = 0;
+          for(var k in sp) if(sp.hasOwnProperty(k)) rd++;
+          var wr = parseInt(c.getAttribute('data-written'), 10) || 0;
+          var pl = parseInt(c.getAttribute('data-plan'), 10) || 0;
+          if(state.f === 'unread' && rd > 0) show = false;
+          if(state.f === 'reading' && !(rd > 0 && (!pl || rd < pl))) show = false;
+          if(state.f === 'done' && !(pl && wr >= pl)) show = false;
+        }
+        if(show && state.r !== 'all' && c.getAttribute('data-region') !== state.r) show = false;
+        if(show && state.q && c.getAttribute('data-text').indexOf(state.q) < 0) show = false;
+        c.style.display = show ? '' : 'none';
+        if(show) n++;
+      }
+      var none = doc.getElementById('no-result');
+      if(none) none.style.display = n ? 'none' : 'block';
+    }
+    if(q) q.addEventListener('input', function(){ state.q = (q.value || '').trim().toLowerCase(); shows(); });
+    for(var fi = 0; fi < filters.length; fi++) filters[fi].addEventListener('click', function(){
+      state.f = this.getAttribute('data-filter');
+      for(var i = 0; i < filters.length; i++) filters[i].classList.toggle('on', filters[i] === this);
+      shows();
+    });
+    for(var ri = 0; ri < rfs.length; ri++) rfs[ri].addEventListener('click', function(){
+      state.r = this.getAttribute('data-region-filter');
+      for(var i = 0; i < rfs.length; i++) rfs[i].classList.toggle('on', rfs[i] === this);
+      shows();
+    });
+  }
+
   var base = null;
   function poll(){
-    if(document.visibilityState && document.visibilityState !== 'visible') return;
-    fetch('version.txt',{cache:'no-store'}).then(function(r){return r.text()}).then(function(v){
-      v = (v||'').trim();
-      if(!v) return;
-      if(base === null){ base = v; return; }   // 首次只记基线，不弹
-      if(v !== base){
-        var b = document.getElementById('upd');
-        if(b) b.style.display = 'block';
-      }
+    if(doc.visibilityState && doc.visibilityState !== 'visible') return;
+    fetch('version.txt', {cache: 'no-store'}).then(function(r){ return r.text(); }).then(function(v){
+      v = (v || '').trim(); if(!v) return;
+      if(base === null){ base = v; return; }
+      if(v !== base){ var b = doc.getElementById('upd'); if(b) b.style.display = 'block'; }
     }).catch(function(){});
   }
   setTimeout(poll, 1500);
   setInterval(poll, 20000);
-  document.addEventListener('visibilitychange', function(){ if(!document.hidden) poll(); });
-  var b = document.getElementById('upd');
-  if(b){ b.onclick = function(){ location.reload(); }; }
+  doc.addEventListener('visibilitychange', function(){ if(!doc.hidden) poll(); });
+  var ub = doc.getElementById('upd');
+  if(ub) ub.onclick = function(){ location.reload(); };
 })();
 </script>
 </body></html>
