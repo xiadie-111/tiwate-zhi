@@ -15,12 +15,13 @@ body{margin:0;background:var(--bg);color:var(--fg);
  font:17px/1.95 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
 a{color:var(--accent)}
 .wrap{max-width:44rem;margin:0 auto;padding:0 1.1rem 4rem}
-.bar{position:sticky;top:0;z-index:9;backdrop-filter:blur(8px);background:color-mix(in srgb,var(--bg) 86%,transparent);
+.bar{position:sticky;top:0;z-index:9;backdrop-filter:blur(8px);background:var(--bg);background:color-mix(in srgb,var(--bg) 86%,transparent);
  border-bottom:1px solid var(--line);padding:.6rem 1.1rem;font-size:.92rem}
 .bar a{text-decoration:none}
 .kicker{color:var(--muted);font-size:.85rem;letter-spacing:.08em}
 h1{font-size:1.5rem;line-height:1.45;margin:1.4rem 0 .5rem;letter-spacing:.01em}
 h2{font-size:1.2rem;margin:2.2rem 0 .7rem;padding-top:.9rem;border-top:1px solid var(--line)}
+h2[id]{scroll-margin-top:4.5rem}
 h3{font-size:1.06rem;margin:1.6rem 0 .5rem;color:var(--accent)}
 h4{font-size:1rem;margin:1.4rem 0 .4rem}
 p{margin:.7rem 0}
@@ -39,13 +40,14 @@ th{background:var(--quote);white-space:nowrap}
 .card .nm{font-size:1.1rem;font-weight:700;margin:.15rem 0 .3rem;color:var(--accent)}
 .card .mt{font-size:.85rem;color:var(--muted)}
 .chips{margin:.6rem 0 1.2rem;display:flex;flex-wrap:wrap;gap:.4rem}
-.chip{font-size:.85rem;border:1px solid var(--line);border-radius:999px;padding:.15rem .65rem;text-decoration:none;color:var(--fg);background:var(--card)}
+.chip{font-size:.85rem;border:1px solid var(--line);border-radius:999px;padding:.45rem .8rem;min-height:2.75rem;display:inline-flex;align-items:center;text-decoration:none;color:var(--fg);background:var(--card)}
 .chip.on{background:var(--accent);color:#fff;border-color:var(--accent)}
 details{border:1px solid var(--line);border-radius:10px;padding:.6rem .9rem;margin:.9rem 0;background:var(--card)}
 summary{cursor:pointer;font-weight:700;color:var(--accent)}
 .foot{color:var(--muted);font-size:.8rem;margin-top:3rem;border-top:1px solid var(--line);padding-top:1rem}
 #upd{position:fixed;left:50%;transform:translateX(-50%);bottom:1rem;background:var(--accent);color:#fff;
  border:0;border-radius:999px;padding:.6rem 1.1rem;font-size:.9rem;box-shadow:0 6px 20px rgba(0,0,0,.2);display:none;z-index:99}
+@media (prefers-color-scheme:dark){.chip.on,#upd{color:#0b1220}}
 </style>
 </head>
 <body>
@@ -70,14 +72,17 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <h1>法厄同们全跳舞</h1>
 <div class='mt' style='color:var(--muted);font-size:.86rem'>稻妻 · 渊下宫（2.4–2.5 版本） | 全篇已写完（分 2 天）</div>
 <blockquote><p>区域：稻妻 · 渊下宫（2.4–2.5 版本） · 建议分 <strong>2 天</strong>读 · 写作日期：2026-10-20（全文重写，改用新讲法）</p></blockquote>
-<div class='chips'><a class='chip' href='#d1'>第 1 天</a><a class='chip' href='#d2'>第 2 天</a></div>
+<div class='chips'><a class='chip' href='#p001-d1'>第 1 天</a><a class='chip' href='#p001-d2'>第 2 天</a></div>
 <hr>
-<h2 id='d1'>第 1 天：一个国家掉进了地底</h2>
+<h2 id='p001-d1'>第 1 天：一个国家掉进了地底</h2>
 <h3>为什么第一篇选它</h3>
 <p>因为它是「一个支线能装多少世界观」的标准答案。</p>
 <p>原神大部分支线是<strong>补完一个地方</strong>。这一条补的是<strong>一整段被抹掉的历史</strong>，而且这段历史和主线是同一个级别的设定——做完它，你对&quot;提瓦特是什么&quot;的理解会换一层地基。</p>
 <hr>
 <h3>一、先看名字</h3>
+<p><strong>法厄同（Phaethon）</strong>——希腊神话里太阳神赫利俄斯的儿子。他求父亲让他驾一天太阳车，结果驾驭不住，车偏离轨道，把大地烧焦，最后被宙斯一道雷劈死。</p>
+<p><strong>一个想驾驶太阳、结果把自己烧死的少年。</strong></p>
+<p><strong>许伯利翁（Hyperion）</strong>——法厄同的祖父，上一代太阳神。</p>
 <p>记住这两个名字。<strong>这个故事讲的是一个国家的太阳。</strong></p>
 <hr>
 <h3>二、它原本叫德尔斐·皮托</h3>
@@ -91,12 +96,16 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <hr>
 <h3>三、第一个太阳，是人造的</h3>
 <p>转机来自一个贤人。</p>
+<p><strong>目盲之年</strong>：贤人<strong>阿倍良久</strong>（白夜国的书里写作&quot;阿布拉克&quot;）被开启了神智，他展示了&quot;从手中发出光&quot;的奇迹。人们以他为首领，开始造一样东西。</p>
+<p><strong>目明之年</strong>：它落成了。白夜到来，常夜消散。这个国家的纪年从这一天开始——<strong>日月的元年</strong>。</p>
 <p>那样东西，就是<strong>大日御舆</strong>。</p>
 <p>阿倍良久私下给它的名字是<strong>赫利俄斯</strong>。他自己的解释是：</p>
 <blockquote><p>赫利俄斯即大日御舆，运载「许伯利翁（白夜之光）」的<strong>太阳之车</strong>。</p></blockquote>
 <p>于是这几个名字排一排，就成了希腊神话的一整段家谱：</p>
 <div class='tw'><table><thead><tr><th>名字</th><th>在这里是什么</th></tr></thead><tbody><tr><td><strong>许伯利翁</strong>（Hyperion）</td><td>白夜之光——被车运载的东西</td></tr><tr><td><strong>赫利俄斯</strong>（Helios）</td><td>大日御舆——太阳之车本身</td></tr><tr><td><strong>法厄同</strong>（Phaethon）</td><td><strong>太阳之子</strong>——坐在车上、最后被烧死的孩子</td></tr></tbody></table></div>
 <p>太阳一出，龙嗣立刻溃败——它们亲近黑暗、忌惮光明。白夜之民终于喘上气，也终于有了&quot;白夜国&quot;这个名字：</p>
+<p><strong>自大日御舆建成之后，虽此地只有常世之夜，亦可因分黑白。</strong></p>
+<p><strong>这是整篇最重要的世界观锚点：提瓦特的&quot;太阳&quot;，是可以被造出来的。</strong> 造出来之后，它真的改写了一个族群的命运。</p>
 <hr>
 <h3>四、然后，人心比龙嗣更难对付</h3>
 <p>阿倍良久后来复盘这件事，说得很清楚：一旦安定下来，谁也不知道旁人会生出什么念头。</p>
@@ -107,17 +116,20 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>他们需要一个永远的傀儡。所以到了一定的岁数，孩子就要走一个叫<strong>归日之祭</strong>的仪式——诞辰那天，盛装打扮，兴高采烈地，走进大日御舆的内部。</p>
 <p>久利由卖后来解释这个仪式，说得很平静，也很难听：</p>
 <blockquote><p>太阳之子从大日御舆而出，在被凡尘浊世侵染之前，回归太阳御座。</p><p>…大日御舆温度之高可炽照白夜之国。</p><p>太阳之子中，最后回到引魂之处的，都已经是<strong>残缺魂魄</strong>。</p></blockquote>
+<p><strong>国家用自己造的太阳，把孩子们烧掉了。</strong></p>
 <p>太阳之子一共有<strong>七位</strong>。所以白夜国各处，有<strong>七座御陵墓石</strong>。墓石下面压着他们的<strong>遗服</strong>——因为人已经没有形状可以埋了。</p>
 <hr>
 <h3>五、那七块石头上写了什么</h3>
 <p>那七块石头的第二行是通用文字，写的是这个孩子是什么样的人：</p>
 <div class='tw'><table><thead><tr><th>名字</th><th>石头上写着他/她是个什么样的孩子</th></tr></thead><tbody><tr><td>里栖太御须命</td><td>喜欢照着匠人的样子用黏土塑型，捏宫里的女官像，五官精巧，栩栩如生</td></tr><tr><td>栖令比御命</td><td>小时候生过一场恶疾。病好之后，对医者的事很有心得</td></tr><tr><td>御琉部栖命</td><td>通音律，擅长弦琴，歌喉婉转，唱起颂曲来&quot;声动梁尘&quot;</td></tr><tr><td>伊恩命</td><td>学着做占卜、符箓的事，屡试屡错——<strong>唯独算自己的寿数，分毫不差</strong></td></tr><tr><td>比螺梦门命</td><td>常说这个天之外还有别的世界。当然，被当成妄诞之语</td></tr><tr><td>离可琉命</td><td>喜欢工造，在院子里盖过一座六尺高的小日舆，惟妙惟肖</td></tr><tr><td>依栖目那须命</td><td>一到休沐日就划小船出去，一处处校勘白夜国的舆图</td></tr></tbody></table></div>
+<p><strong>这七条里，没有一条写他们&quot;统治&quot;过什么。</strong></p>
 <p>写的全是他们本来会长成什么样的人——捏泥人的、想当医生的、爱唱歌的、算命的、说天外有天的小孩、造模型的、画地图的。</p>
 <p>而这七个人，最后被这个国家当成了罪人。民怨起来，过错都推给他们。久利由卖说得更不客气：</p>
 <blockquote><p>与其说是不喜欢…不如说是<strong>痛恨</strong>。</p><p>…对于白夜国民而言，他们、太阳之子的无知就是最大的过错。</p><p>人因无知而犯下的罪，确实伤害到了他人，这人真的能被称为是无辜的吗…</p></blockquote>
 <p>这是整个故事里最不安的一段话。<strong>它替加害者说了话，也没有放过受害者</strong>——那些被操纵的孩子，确实做过残忍的事。</p>
 <p>所以七座墓&quot;久未祭拜&quot;。本国人不肯来。久利由卖只能去求一个<strong>外来者</strong>：一个跟这个国家的恩怨毫无关系的旅行者，替她上香。</p>
 <p>还有一件事，回头想会很难受：放在那七座墓前的<strong>珊瑚真珠</strong>，在设定里是<strong>&quot;大御神为了海祇人流的血&quot;</strong>。传说里，大御神正是用这种皓月般的珍珠照亮了渊下宫、把人们领到了地表。</p>
+<p><strong>那个没能赶上救这七个孩子的神，最后是拿自己的血，给这七个孩子上的香。</strong></p>
 <hr>
 <h3>六、久利由卖：一个被禁止开口的人</h3>
 <p>久利由卖是<strong>大日御舆里的女官</strong>，专门照顾太阳之子的起居。</p>
@@ -131,16 +143,19 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <div class='tw'><table><thead><tr><th>锚点</th><th>为什么重要</th></tr></thead><tbody><tr><td><strong>提瓦特的地底埋着一整层被删掉的历史</strong></td><td>白夜国不是特例。层岩巨渊、赤王陵……地底下埋的是同一层逻辑</td></tr><tr><td><strong>&quot;太阳&quot;是可以被制造的</strong></td><td>大日御舆是人造太阳。人造的光、人造的权柄、人造的神——后面很多剧情都从这里长出来</td></tr><tr><td><strong>被删掉的历史，连神名都要倒着写</strong></td><td>时间之执政的真名只能倒写（露塔斯伊）。&quot;不敢直呼其名&quot;在这个世界里是有分量的</td></tr><tr><td><strong>一个民族可以把自己的罪推给孩子</strong></td><td>七个一出生就被选中的孩子，替整个国家背了罪名</td></tr><tr><td><strong>记忆可以当工具用</strong></td><td>御辔上存的是记忆，补全残魂靠的也是记忆（第 2 天讲）</td></tr></tbody></table></div>
 <hr>
 <h3>这一天的总结</h3>
+<p><strong>白夜国的故事，是一个&quot;下沉&quot;的故事：它原本叫德尔斐·皮托，在一场把天地打碎的大战里掉进了无底深渊，没有太阳、没有归路，连祈祷都没人听见；后来一个贤人从手里造出了太阳——大日御舆，也就是&quot;赫利俄斯&quot;，人叫它太阳之车，它载着的东西叫&quot;白夜之光&quot;。太阳让龙嗣溃败，也让这个国家有了名字；可太阳稳定下来之后，一批人开始把人心寄托在这块死物上，推出了&quot;太阳之子&quot;：一出生就被选中的孩子，坐在太阳的座位上，替背后的大人当傀儡。为了让他们永远长不大，国家定了一个仪式叫&quot;归日之祭&quot;——诞辰那天，孩子盛装打扮、兴高采烈地走进大日御舆的内部。那样的孩子一共有七位，所以白夜国各处有七座御陵墓石，墓石下面压着他们的遗服，因为人已经没有形状可以埋了。</strong></p>
 <hr>
 <blockquote><p><strong>第 2 天预告</strong>：这七座墓为什么久无人祭拜、那位女官为什么只能求外乡人来上香，以及——一条从外面掉进来的蛇，为什么要花整整一条命，把整个民族背出这片黑暗。</p></blockquote>
 <hr>
-<h2 id='d2'>第 2 天：那条把整个民族背出黑暗的蛇</h2>
+<h2 id='p001-d2'>第 2 天：那条把整个民族背出黑暗的蛇</h2>
 <h3>一、它来的时候，谁都没有了</h3>
+<p><strong>奥罗巴斯</strong>是魔神战争的失败者。它失去了一切，逃向<strong>暗之外海</strong>，最后落进了这个连天理都懒得看的地方。</p>
 <p>它和渊下宫的第一个照面，记录在《常世国龙蛇传》里：一个小孩跟伙伴打了赌，一个人潜到三隅之外去采龙骨花，在洞里遇到了一条从没见过的大蛇。孩子看着那条庞大诡异的蛇，竟然不觉得怕，反而觉得亲近。</p>
 <p>蛇先开的口：</p>
 <blockquote><p>我乃渎身渎名之蛇神，虽有眷属百千，但所荫蔽之众已无一人。今日落入此界，与你相见，也算有缘。你虽非我民，但终是人子。有何愿望，但说无妨。</p></blockquote>
 <p>孩子回答：</p>
 <blockquote><p>试问，你能做我们渊下之民的神吗？</p></blockquote>
+<p><strong>一个失去了所有子民的神，遇到了一群被世界忘掉的弃民。</strong> 它答应了。</p>
 <blockquote><p>顺便一个细节：白夜国的人<strong>原本就在崇拜一条蛇</strong>——那是他们自己想象出来的神，叫<strong>奥罗巴洛斯</strong>（衔尾蛇）。古早的绘画里，没有珊瑚的蛇叫&quot;奥罗巴洛斯&quot;，有珊瑚的蛇才叫&quot;远吕羽氏&quot;。</p><p><strong>他们先拜了一条不存在的蛇，然后真的有一条蛇掉了下来，还答应了他们。</strong></p></blockquote>
 <hr>
 <h3>二、它做的第一件事，是把自己拆了给孩子们当灯</h3>
@@ -151,6 +166,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>它做的实事还有一长串：用第二眷属&quot;珊瑚虫&quot;转化无序的元素力、遏制渊下宫的圣土化；让人从它身上采集&quot;血枝珊瑚&quot;，植入深海龙蜥，最终选育出能稳定产出珊瑚的龙蜥；组织起对深海龙蜥的全面反击。</p>
 <p>还有最关键的一件：<strong>奥罗巴斯的到来，终结了太阳之子制度。</strong></p>
 <p>请注意这里的时间差，这是整个故事最难受的地方——</p>
+<p><strong>它来得太晚了。</strong> 太阳之子&quot;一共有七位&quot;，而这七位最后都进了御陵墓石。它结束的是制度；那七个已经在太阳里烧完的孩子，它救不到。</p>
 <hr>
 <h3>三、它为什么非要把整个民族带出地面</h3>
 <p>表面上答案很简单：它成了他们的神，它要他们有光。</p>
@@ -164,6 +180,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>把这件事说得最直白的不是书，是一段任务原文：</p>
 <blockquote><p>海祇大御神因为它的厄运，落入了「天之秩序」管辖之外的此处……</p><p>也因为接触了我们，触碰了甚至在它诞生之前的真相。</p><p>于是它被<strong>天京敕令，必须舍身成仁</strong>。此番献头，必须做到<strong>无人怀疑</strong>。</p><p><strong>唯有此法，白夜之民才能被允许活在新的「七之秩序」之下。</strong></p></blockquote>
 <p>&quot;<strong>唯有此法</strong>&quot;——这四个字就是全部答案。</p>
+<p><strong>所以&quot;带他们出去&quot;和&quot;它去死&quot;，不是两件事，是同一件事的两面：它先被判了死刑，然后用自己的这场死，买下了族人回到地面的资格。</strong></p>
 <hr>
 <h3>四、它选定的死法：一场假装的侵略</h3>
 <p>在稻妻的史书《珊瑚宫记》里，这件事只有冷冰冰的一句话：</p>
@@ -184,11 +201,14 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>「神舆之辔」是从<strong>阿倍良久</strong>那里拿到的。他交代得很清楚：这是<strong>证明太阳之子正身的御辔</strong>，他当年把它藏在大日御舆之上，本想着有朝一日递出去、让世人警醒。只是到了今天，已经毫无意义。</p>
 <p>这里有个细节，让这根缰绳更耐人寻味。道具自己的说明写着：</p>
 <blockquote><p>仿造御辔之型所制，为白夜国「太阳之子」权位之象征。<strong>本身不具备特殊的力量。</strong></p></blockquote>
+<p><strong>它不是神器，是一件礼器。</strong> 有人按着传说里那根御辔的样子做了它，让它成为&quot;太阳之子&quot;这个身份的象征物。它本身不带任何力量——<strong>它唯一的力量，来自它被哪七双手摸过。</strong></p>
 <p>它为什么能&quot;安魂&quot;？久利由卖的解释是整段剧情里最精巧的一处：</p>
 <blockquote><p>这御辔经由每位太阳之子之手，其上承载的记忆足以补全残缺魂魄。</p><p>…记忆分为两类，一类是自身之记忆，一类是他人对自身的记忆。</p><p>补全他们存在的，既有御辔之上，太阳之子自身的记忆…也有御辔作为<strong>被白夜国怪罪的孩童们的象征</strong>，承载的<strong>身为罪孽之子的记忆</strong>。</p></blockquote>
 <p>翻译成人话：</p>
 <ul><li>那七个孩子的魂魄被烧残了，光靠久利由卖一个人的记忆补不回来；</li><li>那根缰绳经过每一位太阳之子的手，上面存着<strong>他们自己的记忆</strong>；</li><li>它又是全国人眼里的&quot;罪孽之子的象征&quot;，所以上面也存着<strong>白夜国人对他们的记忆</strong>；</li><li>把缰绳投进引魂之池，等于<strong>把全国的记忆交还给这七个孩子</strong>。魂魄补全了，他们才能走上往生之路。</li></ul>
+<p><strong>所以&quot;投水&quot;不是丢弃，是归还。</strong></p>
 <p>这里有一个很重的对称：当初把这七个孩子做成傀儡、又把罪名推给他们的，是全国人的沉默和推诿；最后让他们能够离开的，也是全国人的记忆。</p>
+<p><strong>同一件东西，先杀了人，后超度了人。</strong></p>
 <hr>
 <h3>七、串世界观：这一篇补上了哪几块砖</h3>
 <div class='tw'><table><thead><tr><th>锚点</th><th>为什么重要</th></tr></thead><tbody><tr><td><strong>天理处理&quot;知情者&quot;的方式是删除，不是辩论</strong></td><td>《日月前事》被封禁，读过它的人被判死刑。这是后面很多故事的母题</td></tr><tr><td><strong>神会为了让自己的人活下去，去设计自己的死</strong></td><td>这是&quot;神与人的契约&quot;的第一课，也是理解后面所有&quot;神为什么退场&quot;的模板</td></tr><tr><td><strong>信仰可以整体替换</strong></td><td>奥罗巴斯推广鸣神文化，换掉了渊下宫的原生文化。今天海祇岛的信仰，本身就是&quot;新&quot;的</td></tr><tr><td><strong>一个国家可以把恩人记成恶神、把受害者记成罪人</strong></td><td>稻妻史书写它&quot;忽横生歹意&quot;；白夜国的史书把七个孩子写成&quot;罪孽之子&quot;</td></tr><tr><td><strong>怨念会留在尸体里</strong></td><td>祟神、御影炉心——神的死不是终点，而是下一场灾难的起点</td></tr></tbody></table></div>
@@ -197,8 +217,11 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>被替换掉的信仰、被封禁的书、七座久不祭拜的墓、那些只能当秘密带回海渊的答案——<strong>全都是这个&quot;遗忘工程&quot;的一部分。</strong></p>
 <hr>
 <h3>这一篇的总结</h3>
+<p><strong>《法厄同们全跳舞》看起来是&quot;替一位女官给七个孩子上香&quot;，实际讲的是白夜国这一整段历史：一个国家掉进深渊，靠人造的太阳活了下来，然后把七个孩子放进那个太阳里烧掉，把罪名也留给他们；一条从外面逃进来的蛇读了一本不该读的书，被判了死刑，于是用一场假装的侵略换来了族人回到地面的资格——它把整个民族背出了黑暗，代价是自己死在八酝岛，被劈成一道裂谷。</strong> 七个孩子和一条蛇，是这个故事的两个正面：<strong>前者被自己人烧掉，后者为自己人烧掉自己。</strong> 而那根穿过七双手的缰绳最后被投进水里，不是因为车不要了，是因为那七个魂魄被烧得太碎，只有靠全国人的记忆才能补回来——<strong>这个国家先是用记忆杀了他们，最后也是用记忆送走了他们。</strong></p>
 <hr>
-<details><summary>考据与出处</summary><ul><li><strong>白夜国的来历</strong>（德尔斐·皮托、天倾地覆、龙嗣、千灯、禁令）：《白夜国馆藏》五卷，主据《日月前事》《常世国龙蛇传》。</li><li><strong>卡伊洛斯 / 露塔斯伊（倒写）</strong>：《日月前事》&quot;黑暗的第三年&quot;，原文即用倒写。</li><li><strong>日月的元年、赫利俄斯 = 太阳之车</strong>：《日月前事》&quot;目盲之年&quot;&quot;目明之年&quot; ＋ 阿倍良久对白。</li><li><strong>太阳之子、归日之祭、七位</strong>：久利由卖与阿倍良久的对白（《法厄同们全跳舞》《许伯利翁哀歌》）。</li><li><strong>七座御陵墓石的铭文</strong>：任务中逐座显示的第二行文字，逐字过录。</li><li><strong>久利由卖的身份与规矩、珊瑚真珠 = 大御神的血</strong>：她的对白 + 道具说明。</li><li><strong>奥罗巴斯的身世、小童相遇、折珊瑚枝</strong>：《常世国龙蛇传》与道具《远海夷地的琼枝》。</li><li><strong>&quot;天京敕令…唯有此法&quot;</strong>：《三隅道大演武》原文。</li><li><strong>&quot;忽横生歹意&quot;与四个人的死</strong>：《珊瑚宫记》与相关任务、武器故事。</li><li><strong>祟神 / 五伤岩 / 御影炉心 / 珊瑚宫 / 现人神巫女</strong>：稻妻任务与道具说明。</li></ul></details>
+<details><summary>考据与出处</summary><ul><li><strong>白夜国的来历</strong>（德尔斐·皮托、天倾地覆、龙嗣、千灯、禁令）：《白夜国馆藏》五卷，主据《日月前事》《常世国龙蛇传》。</li><li><strong>卡伊洛斯 / 露塔斯伊（倒写）</strong>：《日月前事》&quot;黑暗的第三年&quot;，原文即用倒写。</li><li><strong>日月的元年、赫利俄斯 = 太阳之车</strong>：《日月前事》&quot;目盲之年&quot;&quot;目明之年&quot; ＋ 阿倍良久对白。</li><li><strong>太阳之子、归日之祭、七位</strong>：久利由卖与阿倍良久的对白（《法厄同们全跳舞》《许伯利翁哀歌》）。</li><li><strong>七座御陵墓石的铭文</strong>：任务中逐座显示的第二行文字，逐字过录。</li><li><strong>久利由卖的身份与规矩、珊瑚真珠 = 大御神的血</strong>：她的对白 + 道具说明。</li><li><strong>奥罗巴斯的身世、小童相遇、折珊瑚枝</strong>：《常世国龙蛇传》与道具《远海夷地的琼枝》。</li><li><strong>&quot;天京敕令…唯有此法&quot;</strong>：《三隅道大演武》原文。</li><li><strong>&quot;忽横生歹意&quot;与四个人的死</strong>：《珊瑚宫记》与相关任务、武器故事。</li><li><strong>祟神 / 五伤岩 / 御影炉心 / 珊瑚宫 / 现人神巫女</strong>：稻妻任务与道具说明。</li></ul>
+<p><strong>我的推断</strong>：①&quot;投水 = 归还&quot;里&quot;归还&quot;是我的概括，久利由卖对记忆的解释是原文；②&quot;它来得太晚&quot;是按&quot;七位都已入墓&quot;反推的语气；③无想的一刀出自巴尔还是巴尔泽布，官方未明说；④&quot;遗忘工程&quot;是我把两处材料拼起来的读法。</p>
+<p><strong>查不到</strong>：七位与希腊原型的一一对应、阿倍良久被囚的年数。</p></details>
 <details><summary>名字与彩蛋</summary><ul><li><strong>法厄同 / 赫利俄斯 / 许伯利翁</strong>：希腊神话的三代——许伯利翁（上一代太阳神）→ 赫利俄斯（太阳本身）→ 法厄同（借太阳车、驾驭不住被雷劈死的少年）。</li><li>游戏里&quot;太阳之子&quot;四个字的注音就是<strong>法厄同</strong>；&quot;大日御舆&quot;的私下名是<strong>赫利俄斯</strong>；它运载的东西叫<strong>许伯利翁（白夜之光）</strong>。</li><li>任务名《法厄同们全跳舞》——<strong>&quot;们&quot;</strong>这个字，说明死的不止一个：七位。</li><li>相关成就「<strong>神的孩子全跳舞</strong>」，以及任务名本身，都借了村上春树《神的孩子全跳舞》的名字（<strong>这个对照是我的读法，游戏没有说明</strong>）。</li><li><strong>奥罗巴洛斯</strong>（衔尾蛇，白夜国原本想象出来的蛇神）与<strong>远吕羽氏</strong>（真正那条蛇）是两回事，古画里靠&quot;有没有珊瑚&quot;区分。</li></ul>
 <hr></details>
 <details><summary>现实对照</summary><p>这条线里最真实的东西，是<strong>&quot;傀儡政权&quot;的形状</strong>：孩子当元首、大人掌实权，罪由孩子背、名由大人享。这套结构不需要魔法，现实里一抓一大把。</p>
@@ -209,9 +232,9 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <h1>层岩巨渊</h1>
 <div class='mt' style='color:var(--muted);font-size:.86rem'>璃月 · 层岩巨渊（2.6 版本） | 全篇已写完（分 2 天）</div>
 <blockquote><p>区域：璃月 · 层岩巨渊（2.6 版本） · 建议分 <strong>2 天</strong>读 · 写作日期：2026-10-15</p></blockquote>
-<div class='chips'><a class='chip' href='#d1'>第 1 天</a><a class='chip' href='#d2'>第 2 天</a></div>
+<div class='chips'><a class='chip' href='#p002-d1'>第 1 天</a><a class='chip' href='#p002-d2'>第 2 天</a></div>
 <hr>
-<h2 id='d1'>第 1 天：矿工挖出来的那块「许愿石」</h2>
+<h2 id='p002-d1'>第 1 天：矿工挖出来的那块「许愿石」</h2>
 <h3>为什么讲这一段</h3>
 <p>001 讲的是地底下的一个民族，怎么想办法回到地面。</p>
 <p>这一篇是反方向的：一群人往地底走，然后在地底下遇到了东西。而在层岩巨渊，&quot;往地底走&quot;这件事有一个非常璃月的理由——<strong>开工吃饭</strong>。</p>
@@ -247,6 +270,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>而一直在啃它的那种黑泥，就是深渊想把这根钉子啃开。</p>
 <blockquote><p>还有一条能对上的线索：官方文本里写，附近山谷的先民原本&quot;世居矿山之中&quot;，因为矿坑底下的&quot;深远罪恶&quot;遭了灾，才举族往北迁走；而翘英庄的老人说，祖先是从南方的天坑里迁出来的。（<strong>这说的是不是层岩巨渊，官方没有点名——见文末考据。</strong>）</p></blockquote>
 <p>另外提一句：这片地底埋着的不止一座城。更早的时候，<strong>岩王帝君和若陀龙王在这里打过一场死斗</strong>——今天矿上那片谷地，官方的名字就叫「伏鳌谷古战场」。矿上的老人把那种来得快去得也快的地震，叫「<strong>肉坨的鼻息</strong>」。</p>
+<p><strong>记住这件事：天上掉下来的东西，是被派来罚人的；而它底下埋着的，是一座被罚过的城。</strong></p>
 <hr>
 <h3>三、那个要给地底画地图的女孩</h3>
 <p>矿重开之后，总务司雇了一批人重新探路。里面有个女孩，叫<strong>志琼</strong>。</p>
@@ -270,13 +294,15 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <blockquote><p>金色的城…黑色的高阙…咳咳…！<strong>天上下来的使者们离开了</strong>…</p></blockquote>
 <p>这不是漂亮话，是呓语。但你要注意她说的三样东西：<strong>金色的城，黑色的高阙，天上下来的使者——而且他们&quot;离开了&quot;。</strong></p>
 <p>在这片地底，看见过东西的不止她一个。后来有个叫戚定的矿工也说过类似的话：越靠近那块石头，头越痛，脑袋越乱，&quot;我还依稀见到…不，应该只是产生了幻觉&quot;。</p>
+<p><strong>在地底待久了的人，都会看到一点不该看到的东西。</strong> 至于那是什么，明天讲。</p>
 <hr>
 <h3>六、串世界观：这一段补上了哪几块砖</h3>
 <div class='tw'><table><thead><tr><th>锚点</th><th>为什么重要</th></tr></thead><tbody><tr><td><strong>天上的东西是会掉下来的，而且它是来执法的</strong></td><td>「寒天之钉」全提瓦特只记录到三处。它的职责之一是&quot;<strong>对文明降下判罚</strong>&quot;——不是传说，是可以挖到的实物</td></tr><tr><td><strong>被罚的文明，连方向都会被翻过来</strong></td><td>钉子旁边那座倒转的古城，就是&quot;用了禁忌知识&quot;的下场。这是&quot;天理如何处置文明&quot;的现场证据</td></tr><tr><td><strong>提瓦特的地底里有&quot;正在被腐蚀&quot;的东西</strong></td><td>黑泥（漆黑物质）在啃那根钉子。深渊不是一种气氛，是一种会动手的东西。而它至今没被啃开，是因为那根钉子还插着</td></tr><tr><td><strong>神明选人是这个世界的基本制度</strong></td><td>「神之眼」是神选的标记；志琼没有。这一篇的全部重量，都压在&quot;没被选中的人&quot;身上</td></tr><tr><td><strong>凡人也在往深处走</strong></td><td>岩王帝君已经逝去，璃月正在进入自己的时代。志琼的问题，正是这个时代的问题</td></tr><tr><td><strong>地底给的东西都要收利息</strong></td><td>&quot;许愿石&quot;这个外号本身就是证据：矿工以为许愿能实现，结果是精神失常、失踪、封矿</td></tr></tbody></table></div>
 <hr>
 <h3>这一天的总结</h3>
+<p><strong>层岩巨渊不是一个单纯的矿：它是一处被七星亲手封过、又被人重新挖开的地方。底下立着一根从天上掉下来的「寒天之钉」——它是来判罚的，判的就是它旁边那座倒过来的城；城里的人用了不该用的知识，于是整座城被埋进地下，连方向都是反的。到现在，深渊还在用黑泥一点一点啃那根钉子。矿工只看见石头，管它叫许愿石，围着它许愿，然后一个接一个地失踪。而这一篇真正要讲的人，是一个从矿上出来的女孩——她没有神之眼，也不打算拯救谁，她只是想把没人画过的路画成一张地图，让后人记得她来过。地底给她的回礼，是胸闷、咳嗽，和三个她说不清楚的画面。</strong></p>
 <hr>
-<h2 id='d2'>第 2 天：一个走掉了，一个回来了</h2>
+<h2 id='p002-d2'>第 2 天：一个走掉了，一个回来了</h2>
 <h3>一、她病着，而且她说漏过一句话</h3>
 <p>志琼的身体是一步一步垮下去的：先是胸闷，然后咳嗽，最后<strong>咳出血</strong>。</p>
 <p>队里让她休息。她休息了两天，又下矿了。</p>
@@ -298,6 +324,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <blockquote><p>在英雄与夜叉随岩王帝君征战的遥远时代中，在神灵断岩作山、投石成海的古老年代里，渺小一如我们的凡人，未曾获得神的注视与认可的我们，究竟是怎样的存在呢？</p><p>不甘被遗忘的心情，以及为不被遗忘而拼命做出的微小努力…难道是全无意义的举动吗？</p><p>愚钝如我，相信只有这样，才能激励同我一样的后来者，告诉他们，<strong>一个不被神明遴选的凡人究竟能走多远的路，留下怎样的篇章</strong>。</p></blockquote>
 <p>信的结尾，她没有告别：</p>
 <blockquote><p>我的旅途还远没有结束…我将顺着层岩巨渊深处的通路继续冒险，直到再也走不动为止。</p></blockquote>
+<p><strong>官方到今天都没有给她一个结局。</strong> 她的状态一直停在两个字：失踪。</p>
 <p>沐宁后来的说法是：</p>
 <blockquote><p>搜救队还没有她的消息…但请不要着急，现在还不能着急。</p></blockquote>
 <hr>
@@ -311,6 +338,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>矿工<strong>戚定</strong>失踪了一夜。</p>
 <p>他是爆破组的人，身上总有一股火药味。妻子早就去世了，他一个人把女儿拉扯大，女儿现在在总务司做事。营地清点人数时发现他一夜没回来——上一次有人这样&quot;没回来&quot;，是封矿之前。</p>
 <p>找到他的时候，他正在矿下一边哭一边找东西。</p>
+<p><strong>他在找一只娃娃，手掌那么大。</strong></p>
 <p>那只娃娃是他在飞云商会买的，花了他不少工钱，本来是要送给女儿的。女儿长大后不玩了，他舍不得扔，就一直带在身上当护身符。几年前封矿紧急撤离的时候，那只娃娃不知道落在哪儿了。</p>
 <p>而他从本子上撕下来的一张纸条，写着他这一趟真正想干的事：</p>
 <blockquote><p>…那块石头又出现了，之前封矿一定是那块石头的问题…</p><p>…她进了总务司，用钱的地方多，工作可再也不能像前两年封矿时那样耽误了。</p><p>…<strong>戚定啊戚定，就当是为了女儿，你也要把那块石头给炸了！</strong></p></blockquote>
@@ -329,6 +357,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>路上，几只流血狗围住了她。等旅行者把它们打跑，她一点事都没有，还有点不高兴：</p>
 <blockquote><p>哎呀，你们怎么把它们全都打跑了…它们刚才还在跟我玩呢，嘻嘻，<strong>它们想要抓住我，但是每次都扑了个空</strong>，可好玩了。</p></blockquote>
 <p>娃娃找到了。</p>
+<p><strong>她不见了。</strong></p>
 <p>不是走开，不是躲起来——是<strong>凭空消失</strong>，一点声音都没有。</p>
 <hr>
 <h3>六、回到地面</h3>
@@ -345,8 +374,11 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <div class='tw'><table><thead><tr><th>锚点</th><th>为什么重要</th></tr></thead><tbody><tr><td><strong>「寒天之钉」是天上派下来的执法者</strong></td><td>全提瓦特只记录到三处：龙脊雪山、层岩巨渊地下、夜神之国。它的职责之一是&quot;<strong>对文明降下判罚</strong>&quot;</td></tr><tr><td><strong>被罚的文明会连方向都被翻过来</strong></td><td>层岩巨渊地下那座倒转的古城，就是&quot;用了禁忌知识&quot;的下场。这是&quot;天理如何处置文明&quot;的实物证据</td></tr><tr><td><strong>深渊在啃那根钉子</strong></td><td>黑泥不是气氛，是一种会动手的东西；它想把钉子啃开</td></tr><tr><td><strong>这片地底还是神战的旧战场</strong></td><td>「伏鳌谷古战场」：岩王帝君与若陀龙王死斗之地。矿工把地震叫&quot;肉坨的鼻息&quot;</td></tr><tr><td><strong>神之眼 = 神选，而大多数人没被选</strong></td><td>志琼的全部重量都压在这上面：没有神之眼的凡人，能走多远</td></tr><tr><td><strong>官方的处理方式，是封锁与遗忘</strong></td><td>封矿、磐键、以及沐宁那句&quot;就当什么也没看见&quot;。这和白夜国人不去祭拜那七个孩子，是同一种做法</td></tr></tbody></table></div>
 <hr>
 <h3>这一天的总结</h3>
+<p><strong>这两桩事放在一起看，一个往上走，一个往下走，都没走成。志琼是自愿往里走的：她咳着血画地图，退出了勘探队，留下一封信，问神明视线之外的凡人算不算数，然后消失在层岩巨渊更深处——官方至今只写她&quot;失踪&quot;，搜救队还在找。戚定是被那块石头勾着往里走的：他想炸掉那根害他几年没活干的钉子，好继续给女儿挣钱，结果在矿下哭着找一只几年前就丢掉的娃娃；而地底回应他的方式，是让一个自称戚楠的小女孩替他领路——那个女孩被流血狗扑不中、拿到娃娃就消失，而他真正的女儿，早就是总务司里一个忙得不可开交的大姑娘了。</strong> 一件事被记进了信里，一件事被一句&quot;就当什么也没看见&quot;盖了过去。层岩巨渊底下那根钉子，还在那儿插着。</p>
 <hr>
-<details><summary>考据与出处</summary><ul><li><strong>封矿经过与两种传言</strong>（许愿石 / 老龙王的尾巴）：岚姐、阿旭、铁弘对白（《层岩巨渊寻访记》）；磐键 = 七星布的阵法。</li><li><strong>「寒天之钉」之名，与&quot;夜兰击落、又升起&quot;</strong>：《灵石何故堕此间》过场记录；派蒙那句&quot;和龙脊雪山那个大家伙很像&quot;同出一处。</li><li><strong>天钉三处位置与&quot;对文明降下判罚&quot;</strong>：北陆图书馆「天钉」节，引游戏内文本。</li><li><strong>倒转古城、巨柱岩宫、伏鳌谷</strong>：观景点地理志与过场提示。</li><li><strong>志琼全部引文与那封信；瑾武 / 海迪夫 / 沐宁 / 克里托夫对白</strong>：《九霄之石悬残片》《灵石何故堕此间》《勇气的余晖》《志琼的信》。</li><li><strong>戚定、戚楠的台词与那张纸条</strong>：《巨渊的馈赠》。</li></ul></details>
+<details><summary>考据与出处</summary><ul><li><strong>封矿经过与两种传言</strong>（许愿石 / 老龙王的尾巴）：岚姐、阿旭、铁弘对白（《层岩巨渊寻访记》）；磐键 = 七星布的阵法。</li><li><strong>「寒天之钉」之名，与&quot;夜兰击落、又升起&quot;</strong>：《灵石何故堕此间》过场记录；派蒙那句&quot;和龙脊雪山那个大家伙很像&quot;同出一处。</li><li><strong>天钉三处位置与&quot;对文明降下判罚&quot;</strong>：北陆图书馆「天钉」节，引游戏内文本。</li><li><strong>倒转古城、巨柱岩宫、伏鳌谷</strong>：观景点地理志与过场提示。</li><li><strong>志琼全部引文与那封信；瑾武 / 海迪夫 / 沐宁 / 克里托夫对白</strong>：《九霄之石悬残片》《灵石何故堕此间》《勇气的余晖》《志琼的信》。</li><li><strong>戚定、戚楠的台词与那张纸条</strong>：《巨渊的馈赠》。</li></ul>
+<p><strong>我的推断</strong>：①矿下&quot;戚楠&quot;是什么，官方没点名，而且&quot;她就是已故戚楠&quot;与原文冲突（真戚楠已成年、在总务司）；②志琼与戚定的幻视是否同源，官方没连；③志琼生死，官方只写&quot;失踪&quot;；④&quot;沉玉谷先民来自层岩&quot;有文本旁证（&quot;世居矿山&quot;&quot;举族北迁&quot;&quot;南方天坑&quot;）但官方没点名；⑤天钉来源、是否与雪山同一枚 = 社区推断。</p>
+<p><strong>查不到 / 有争议</strong>：《勇气的余晖》版本（wiki 标 2.6，网传的&quot;2.8 后续&quot;查不到依据）；《踏破层岩》这个任务名不存在；黑岩厂设定被官方改过（本篇用现行文本）。</p></details>
 <details><summary>名字与彩蛋</summary><ul><li><strong>「卢比孔河」</strong>：志琼拿它给自己壮胆。这典故来自恺撒——带兵跨过卢比孔河就是不给自己留退路（&quot;骰子已经掷下&quot;）。好玩的是，她自己并不懂这个典故，还猜过那是不是丘丘语。</li><li><strong>「许愿石」/「愿望石」</strong>：矿工给那根钉子的碎片起的名字。同一个东西，天上来的名字叫寒天之钉，矿下的名字叫愿望石——<strong>一个名字在说它是什么，另一个名字在说人想要它是什么。</strong></li><li><strong>同款钉子</strong>：龙脊雪山上那一根，官方文本写的是&quot;被天降的寒天之钉埋入山体&quot;；层岩巨渊这一根因为底下还有深渊，得常年插着。</li><li><strong>官方没有忘掉她</strong>：4.6 版本追加过头像「志琼的签名」，相关任务写着《层岩巨渊深游记》。</li></ul>
 <hr></details>
 <details><summary>现实对照</summary><p>志琼引的&quot;卢比孔河&quot;，在现实里是&quot;过了这条河就不回头&quot;的意思——恺撒当年带兵跨过去的时候，说的那句是&quot;骰子已经掷下&quot;。</p>
@@ -358,9 +390,9 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <h1>森林书</h1>
 <div class='mt' style='color:var(--muted);font-size:.86rem'>须弥 · 森林书（3.0 版本） | 全篇已写完（分 4 天）</div>
 <blockquote><p>区域：须弥 · 雨林（3.0 版本） · 建议分 <strong>4 天</strong>读 · 写作日期：2026-10-17</p></blockquote>
-<div class='chips'><a class='chip' href='#d1'>第 1 天</a><a class='chip' href='#d2'>第 2 天</a><a class='chip' href='#d3'>第 3 天</a><a class='chip' href='#d4'>第 4 天</a></div>
+<div class='chips'><a class='chip' href='#p003-d1'>第 1 天</a><a class='chip' href='#p003-d2'>第 2 天</a><a class='chip' href='#p003-d3'>第 3 天</a><a class='chip' href='#p003-d4'>第 4 天</a></div>
 <hr>
-<h2 id='d1'>第 1 天：一个大人拿孩子当饵，另一个大人拿命去救</h2>
+<h2 id='p003-d1'>第 1 天：一个大人拿孩子当饵，另一个大人拿命去救</h2>
 <h3>为什么讲这一段</h3>
 <p>001 讲的是一个民族怎么从地底爬出来，002 讲一群人怎么往地底走。这一段往回走，走进<strong>森林</strong>。</p>
 <p>而它要讲的不是&quot;森林里的精灵有多可爱&quot;，是一件更难堪的事：<strong>大人是怎么把孩子弄丢的。</strong></p>
@@ -368,6 +400,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <h3>一、先看这片林子归谁管</h3>
 <p>须弥的雨林，林子不是无主的，有<strong>巡林官</strong>。</p>
 <p>拉娜就是其中一个。她是维摩庄出身，没有神之眼，一个人管一片林子，干的是最琐碎也最要命的活：清死域、驱野兽、盯着不让小孩跑丢。</p>
+<p><strong>死域</strong>这东西得先说清楚，不然整篇都听不懂。</p>
 <p>它不是一个固定的地点，是<strong>一片地方被某种不祥的力量侵蚀之后变成的区域</strong>。草长成灰的，地是烂的，走进去的人会一点一点被它吃掉。要清它，得借&quot;草种子&quot;，先破坏&quot;死域枝节&quot;，最后摧毁&quot;死域瘤&quot;。</p>
 <p>而在兰那罗的语言里，这东西有个名字——<strong>无留陀</strong>。</p>
 <blockquote><p>此乃「死」之名，知晓它存在的，终究会死去。</p></blockquote>
@@ -382,6 +415,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>这句话的下一层，是她自己的处境：她也曾经相信过。她小时候有一个不会被人看见的朋友，后来她长大了，就把那个朋友忘了——这件事要到最后一天才揭晓。</p>
 <p>而孩子们这边，是另一种态度。三个小孩之间有个约定：</p>
 <blockquote><p><strong>我们说好了，不能告诉大人。</strong></p></blockquote>
+<p><strong>最后替大人守住这片森林的，是孩子。</strong> 这是整篇最刺人的一个安排。</p>
 <hr>
 <h3>三、一条饵线</h3>
 <p>维摩庄来了一个外乡人，叫<strong>艾方索</strong>。</p>
@@ -391,6 +425,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <blockquote><p>森林里有对眼睛好的药草。</p></blockquote>
 <p>这句话像一颗石子丢进水里，涟漪自己会走：</p>
 <ul><li><strong>素达蓓</strong>听了，一个人进了林子 → 被愚人众拐走 → 兰那罗把她救出来，<strong>顺手抹掉了她的记忆</strong>。</li><li><strong>卡乌斯</strong>见妹妹不见了，跑去找&quot;森林里的朋友&quot; → 同样被拐、被救、被抹忆。</li><li><strong>优丹</strong>听到的是另一条同源的消息：洞窟里有大蘑菇。他想采来送给拉娜姐姐 → 被跟踪 → 一路逃进了死域。</li></ul>
+<p><strong>三个孩子，一颗石子。</strong> 而艾方索本人没有动手拐过任何一个——他只是说了一句话。</p>
 <p>这个人不是纯反派。他后来警告过素达蓓别进林子，也谢过兰那罗抹掉孩子的记忆。而他自己是这么说的：</p>
 <blockquote><p><strong>我想当一个好人，但我是属于组织的人。</strong></p></blockquote>
 <hr>
@@ -414,20 +449,23 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>而进那个地方、办那些事，都需要一个凭据——一本<strong>空白的书</strong>。</p>
 <p>兰那罗把书交给旅行者的时候，它叫<strong>《森林书》</strong>。</p>
 <blockquote><p>兰罗摩交给你的书。看起来经历了很多年月。原本似乎有人在上面记录过什么，但那些内容已经失落了。</p></blockquote>
+<p><strong>这本书本来就是空白的。</strong> 它的前一个主人，是一个叫&quot;那菈法留纳&quot;的人——一个金灿灿的、和森林做过朋友的人类。他写过的东西&quot;本应被撕掉、被时间与雨水侵蚀掉，但又没能完全消除&quot;。</p>
 <p>于是这本书记录的，将是第二个人和兰那罗的故事。</p>
 <hr>
 <h3>六、串世界观：这一段补上了哪几块砖</h3>
 <div class='tw'><table><thead><tr><th>锚点</th><th>为什么重要</th></tr></thead><tbody><tr><td><strong>「死域」有一个名字叫无留陀</strong></td><td>兰那罗的词里，&quot;无留陀&quot;就是<strong>死</strong>。它不是怪物，是死亡这个概念在这片土地上长出的形状</td></tr><tr><td><strong>兰那罗只有孩子看得见</strong></td><td>教令院的探测仪都测不到，生论派把它归为&quot;未确认生物&quot;。<strong>&quot;看不见&quot;不是它们躲了，是人长大了</strong></td></tr><tr><td><strong>记忆可以被抹掉、也可以被送出去</strong></td><td>兰那罗救完孩子抹掉记忆是常规操作；这不是残忍，是它们对&quot;遗忘&quot;的理解方式</td></tr><tr><td><strong>一支曲子可以打开一个世界</strong></td><td>「大梦的曲调」不是钥匙，是&quot;进入我们的梦&quot;的方式——须弥的梦是可以走进去的地方</td></tr><tr><td><strong>愚人众在雨林里做的是&quot;兵器化研究&quot;</strong></td><td>&quot;梦与死域的兵器化&quot;：把森林的梦和死亡做成武器。这条线比&quot;抓精灵&quot;严重得多</td></tr></tbody></table></div>
 <hr>
 <h3>这一天的总结</h3>
+<p><strong>森林书的第一天，其实是一场事故的记录：一个至冬特务为了抓森林里的精灵，只放了一句&quot;森林里有对眼睛好的药草&quot;，就让三个孩子一个接一个地走进了林子；前两个被兰那罗救出来、顺手抹掉了记忆，第三个逃进死域，而巡林官拉娜为了救他，一个没有神之眼的人冲进了&quot;死&quot;里去，把孩子推了出来，自己倒在里面。昏迷之前她说的是&quot;不要忘记，森林会记住一切&quot;。而森林的回应，是派来了一个只有孩子看得见的小家伙——她正是拉娜小时候忘掉的那个朋友，蹲在她身边，一动不动地撑着，等着有人带着一本空白的书，去梦里换一颗能救命的种子。</strong></p>
 <hr>
-<h2 id='d2'>第 2 天：一本空白的书，要过三道关</h2>
+<h2 id='p003-d2'>第 2 天：一本空白的书，要过三道关</h2>
 <h3>一、借琴的人</h3>
 <p>要进梦里，得先有琴。</p>
 <p>维摩庄唯一有琴的人，是村长<strong>阿玛兹亚</strong>。</p>
 <p>这位老人眼睛几乎看不见了，耳朵却极灵。他年轻时想当冒险家，没当成，留在村里管了一辈子事。那把琴不是他的——是一位&quot;女诗人&quot;留给他的，放了很多年，弦都旧了。</p>
 <p>他把琴递出去的时候说的是：</p>
 <blockquote><p>它本就属于听风而行的旅人，已经在我身边停留太长的时间啦。</p></blockquote>
+<p><strong>这是整件事里，第一个愿意把自己东西交出去的大人。</strong></p>
 <hr>
 <h3>二、梦里的国度</h3>
 <p>入口在一片林间空地上。石碑前坐下，弹那支「大梦的曲调」，穿过圆拱——<strong>世界换了。</strong></p>
@@ -444,17 +482,19 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <h3>三、四件&quot;毛病&quot;</h3>
 <p>接下来那一段，是旅行者挨家挨户去帮兰那罗干活。</p>
 <p>它们不是不会干活，是<strong>各有各的毛病</strong>，而且这些毛病都不是打一架能解决的：</p>
-<p>管天候的<strong>法留纳神机</strong>停了，雨不成雨，晴不成晴。守机器的是兰般度，可兰那罗修不了它——那机器是人类的工艺，上一个会修它的人，是一个叫&quot;那菈法留纳&quot;的人类。</p>
-<p>有一片林子叫<strong>无郁夷摩</strong>，病得快死了。要救它，得炼&quot;<strong>兰赫玛</strong>&quot;——兰那罗的灵药：须罗蕈、钵参花，加三朵兰那罗的花。三样东西散在三个方向，取法一样比一样难。</p>
+<p><strong>第一件：一台坏掉的神机。</strong> 管天候的<strong>法留纳神机</strong>停了，雨不成雨，晴不成晴。守机器的是兰般度，可兰那罗修不了它——那机器是人类的工艺，上一个会修它的人，是一个叫&quot;那菈法留纳&quot;的人类。</p>
+<p><strong>第二件：一剂药。</strong> 有一片林子叫<strong>无郁夷摩</strong>，病得快死了。要救它，得炼&quot;<strong>兰赫玛</strong>&quot;——兰那罗的灵药：须罗蕈、钵参花，加三朵兰那罗的花。三样东西散在三个方向，取法一样比一样难。</p>
 <blockquote><p>仅一滴便足以令森林明晓兰那罗纯真的梦想。</p></blockquote>
-<p>还有一片林子&quot;病了&quot;。但那不是病——是<strong>深渊教团在底下抽它</strong>。守在那里的兰那罗叫<strong>兰利遮</strong>，唯一一只蓝色的兰那罗；陪他的是一个人类学者，叫加扎里。最后是把一台沉在地底的<strong>遗迹巨像</strong>开动起来，砸开入口，才把那个&quot;抽口&quot;关上。</p>
-<p>最小的兰那罗<strong>兰帕卡提</strong>，一直想给&quot;那菈&quot;做一顿饭。他有四个哥哥——兰茶荼、兰萨卡、兰阿帕斯、兰非拉——全散在外面：一个要&quot;一头菇&quot;，一个要&quot;开心的味道&quot;，一个要&quot;活源水&quot;，一个怕遗迹龙兽怕到不敢动。</p>
+<p><strong>第三件：一场看不见的病。</strong> 还有一片林子&quot;病了&quot;。但那不是病——是<strong>深渊教团在底下抽它</strong>。守在那里的兰那罗叫<strong>兰利遮</strong>，唯一一只蓝色的兰那罗；陪他的是一个人类学者，叫加扎里。最后是把一台沉在地底的<strong>遗迹巨像</strong>开动起来，砸开入口，才把那个&quot;抽口&quot;关上。</p>
+<p><strong>第四件：四个不肯回家的哥哥。</strong> 最小的兰那罗<strong>兰帕卡提</strong>，一直想给&quot;那菈&quot;做一顿饭。他有四个哥哥——兰茶荼、兰萨卡、兰阿帕斯、兰非拉——全散在外面：一个要&quot;一头菇&quot;，一个要&quot;开心的味道&quot;，一个要&quot;活源水&quot;，一个怕遗迹龙兽怕到不敢动。</p>
+<p><strong>注意这四件事的共同点：兰那罗解决不了自己的问题。</strong> 不是力量不够，是它们缺一样东西——<strong>人</strong>。</p>
 <p>就在不久之前，是人类的特务拿孩子当饵，把森林拖下水；现在，森林要靠人类的手，才能把自己修好。</p>
 <hr>
 <h3>四、三枚恒素果</h3>
 <p>取果那一段，是这一章里最像&quot;童话&quot;的部分。</p>
 <p>线索藏在野花的图形里，照着花的形状弹曲，路才会开：一条通向<strong>黯道</strong>，一条叫<strong>新芽迸发</strong>，一条是<strong>兽径</strong>。</p>
 <p>三条路的尽头，都是<strong>觉树之堂</strong>。堂里全是死域，清完，才能走进那三棵<strong>莎兰树的梦</strong>里，把果子取出来。</p>
+<p><strong>莎兰树是什么？</strong> 是回归土地之后的兰那罗。他们站着不动了，把记忆结成果子——<strong>恒素果就是他们的记忆。</strong></p>
 <p>三枚果子捧在手里的时候，你其实捧的是三个已经不会再说话的兰那罗。</p>
 <hr>
 <h3>五、无忧节</h3>
@@ -463,13 +503,16 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>连最老的<strong>兰穆护昆达</strong>也来了。他是这片森林里最老的兰那罗，老到被写进故事里，平日不露面，却特意来看了兰罗摩一眼。</p>
 <p>热闹到你会忘了这是为了什么办的。</p>
 <p>散场之后，旅行者睡在兰拉迦家里。花环还戴在头上，香气很细。</p>
+<p><strong>那一夜是这整篇里，所有人最后一次都在。</strong></p>
 <hr>
 <h3>这一天的总结</h3>
+<p><strong>第二天做的事，说穿了是&quot;修&quot;：修一台人留下、兰那罗不会修的神机；炼一剂只有森林的花才配得出来的药；关掉一个深渊在森林底下开的抽口；把四个躲在外面的哥哥领回家。四件事都不是打出来的，是&quot;人替森林动手&quot;换来的——就在不久之前，还有一个人用一句谎话，把孩子一个个送进这片林子。等三枚恒素果都到手，兰那罗办了一场无忧节，为的是把散在森林各处的同伴都叫回来；那一夜所有兰那罗都在，连最老的兰穆护昆达都来看了一眼兰罗摩。然后旅行者戴着花环，在长老家里睡着了。</strong></p>
 <hr>
 <blockquote><p><strong>第 3 天预告</strong>：醒来的时候，节没了，兰罗摩也不在身边。觉王树正在被啃空，而这一次要面对的不是谁的手下——是&quot;死&quot;本身。还有一件事得先说清楚：无留陀为什么杀不死。</p></blockquote>
 <hr>
-<h2 id='d3'>第 3 天：把记忆一块一块打出去</h2>
+<h2 id='p003-d3'>第 3 天：把记忆一块一块打出去</h2>
 <h3>一、醒来</h3>
+<p><strong>无忧节不见了。</strong></p>
 <p>没有灯笼，没有曲子，没有满地的兰那罗。兰罗摩也不在。</p>
 <p>只有头上的花环还在，香气很细——<strong>提醒你那一夜不是梦。</strong></p>
 <p>而且兰罗摩有点不对。</p>
@@ -480,22 +523,26 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>桓那兰那的深处有一座<strong>觉王殿</strong>。</p>
 <p>殿里那棵树，叫<strong>觉王树</strong>。</p>
 <blockquote><p>那是树王亲自种下的伟大之树，也是兰那罗一族的原点。</p></blockquote>
+<p><strong>兰那罗不是从别处来的，是从这棵树上来的。</strong> 他们管自己叫&quot;种子&quot;，活够了就回归土地、长成莎兰树、结出恒素果——一条闭环。这棵觉王树，就是整条闭环的起点。</p>
 <p>现在它被死域啃得只剩一层壳。</p>
 <p>要救它，得先做三件事：取三段「<strong>记忆的铭文</strong>」、击破护着它的死域瘤、解开七处封印。</p>
 <p>那三段铭文不在书里，在<strong>往昔的桓那兰那</strong>——这座森林的旧样子，被埋在记忆里。旅行者和兰罗摩一路往里走，走到一座屋子前：那是<strong>兰穆护昆达</strong>的家，最老的兰那罗住过的地方。</p>
 <hr>
 <h3>三、为什么&quot;死&quot;杀不死</h3>
 <p>这一段得停一下，因为它是整篇的机关。</p>
+<p><strong>死域为什么清不完？</strong></p>
 <p>清一片、又长一片，打完这个、又长出那个。兰那罗管它叫<strong>无留陀</strong>——&quot;死&quot;。它不是一个怪物，<strong>它是&quot;死亡&quot;这个概念在这片土地上长出来的形状。</strong></p>
 <p>它之所以一次次回来，是因为<strong>有一个地方还记着它</strong>。</p>
 <p>那个地方叫<strong>沙恒</strong>。</p>
 <p>兰那罗靠沙恒在森林里瞬间来往，那是它们的记忆与梦交汇的地方。而沙恒里存着一段记忆——<strong>关于&quot;死&quot;的记忆</strong>。只要那段记忆还在，无留陀就会一次又一次从里面爬出来。</p>
+<p><strong>所以最后一击不是把它打死，是把那段记忆弄没。</strong></p>
 <p>而记忆这东西，在兰那罗的世界里是要拿东西换的：兰迦拉梨用得越狠，折损得越多。你要抹掉一整段关于&quot;死&quot;的记忆，就得有人拿出自己的。</p>
 <hr>
 <h3>四、兰罗摩</h3>
 <p>最后的敌人是<strong>无留陀的化身</strong>。</p>
 <p>兰罗摩打它的时候没有技巧，就是<strong>很用力很用力地打</strong>。</p>
 <p>每打下去一次，他身上就少一点东西。打完，他已经不太记得自己是谁了——记忆一块一块地烧，烧到最后，他说话的语气、他记得的事，都渐渐变成了别人的。</p>
+<p><strong>这大概是全篇最不讲道理的一笔：你越用力保护一样东西，你自己就剩得越少。</strong></p>
 <p>而他自己是这么说的：</p>
 <blockquote><p>虽然身为种子在地上行走的时间有些短暂，不过与你们一同度过的时间，比过往要充实数十倍，不，数百倍吧。</p></blockquote>
 <p>还有一句：</p>
@@ -503,12 +550,14 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>然后他做了那个决定。</p>
 <p>兰那罗活够了就回归土地、长成莎兰树——他提前走完了这一步：<strong>他长成了新的觉王树。</strong></p>
 <p>他站着不动了，不能再走、不能再说话。但他用兰拉娜交出来的记忆，结出了一样东西。</p>
+<p><strong>惟耶之实。</strong></p>
 <hr>
 <h3>这一天的总结</h3>
+<p><strong>第三天是账单。前两天聚起来的东西，一天之内全付了出去：无忧节散了，兰罗摩吞下别人的记忆、说话变成另一个人，往昔的桓那兰那被翻出来，三段铭文、七处封印、一整个死域；最后他对着&quot;死&quot;本身，很用力很用力地打，打到把自己的记忆一块块烧光。这不是打得不够狠——&quot;死&quot;之所以杀不死，是因为它被记在沙恒里；要抹掉它，就得有人拿出自己的记忆去换。于是他提前走完了兰那罗的最后一步：长成一棵觉王树，站在原地不动了，用那个女孩子交出来的记忆，结出一颗能救人的果子。</strong></p>
 <hr>
 <blockquote><p><strong>第 4 天预告</strong>：果子带回去了，拉娜醒了。但&quot;醒来&quot;这件事对两个人是不一样的：一个想起了全部，一个什么都不剩。最后一天还有那个特务的去留，和一句&quot;你是谁&quot;。</p></blockquote>
 <hr>
-<h2 id='d4'>第 4 天：森林记住了，人忘了</h2>
+<h2 id='p003-d4'>第 4 天：森林记住了，人忘了</h2>
 <h3>一、果子带回去了</h3>
 <p>惟耶之实只有一颗。</p>
 <p>从兰罗摩长成的那棵新树上摘下来的时候，它还是温的——那是两个兰那罗的记忆压在一起结出来的东西。</p>
@@ -518,6 +567,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <hr>
 <h3>二、拉娜醒了</h3>
 <p>先是呼吸变了，然后是手指，然后是眼睛。</p>
+<p><strong>她醒过来的第一件事，是想起了童年。</strong></p>
 <p>不是&quot;我是谁、我在哪&quot;那种醒法，是一整段被埋在底下的东西忽然浮上来：小时候的林子、说好不能告诉大人的秘密、还有一个只有她看得见的小家伙。</p>
 <p>她想起了那个朋友的名字。</p>
 <p>也是在那一下，她得到了<strong>神之眼</strong>。</p>
@@ -531,6 +581,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>为了结出那颗果子，兰拉娜把自己的记忆全部给了兰罗摩。她记得的最后一个画面，是拉娜小时候的样子；而现在拉娜站在她面前，她认不出来。</p>
 <p>她说的是：</p>
 <blockquote><p><strong>…你们是谁？</strong></p></blockquote>
+<p><strong>这就是这本《森林书》的最后一击：一个人终于想起了全部，另一个人刚好什么都不剩。</strong> 记性最全的那一刻，对面空了。</p>
 <p>但故事没有停在这里。</p>
 <p>兰拉娜早就说过一句话，说的是她自己那套道理：</p>
 <blockquote><p><strong>但朋友比回忆更珍贵。无论失去多少记忆，都能再累积。如果失去了朋友，就回不来了。</strong></p></blockquote>
@@ -546,21 +597,30 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <blockquote><p>我希望我能成为优丹真正的哥哥。</p></blockquote>
 <p>他没有求饶，也没有辩解。他只是把选择交出来：</p>
 <ul><li><strong>放他走</strong>：他不再回愚人众，也不再出现在旅行者面前。后来在往昔桓那兰那的神像附近，能捡到一张&quot;残破的纸片&quot;。</li><li><strong>留下他</strong>：他死前念的那句是&quot;不要输给风，不要输给雨&quot;。</li></ul>
+<p><strong>这是整篇里唯一由玩家决定的事。</strong> 也正因为是唯一一件，它才重要：森林的故事里，&quot;恶&quot;不是被消灭的，是被<strong>处理</strong>的。</p>
 <hr>
 <h3>五、后来</h3>
 <p>森林书的正文写完了，剩下的是别人的日子。</p>
+<p><strong>三个老友。</strong> 兰那罗会忘事——兰纳真忘了自己有过人类朋友，靠树屋里留下的笔记才认回来；兰迦鲁靠刻在墙上的涂鸦；兰纳迦和一个老学者一起，找回了一个叫&quot;杰万&quot;的名字。三条线最后汇在《回忆终章》里。</p>
 <p>那位老学者叫<strong>海亚姆</strong>。他是教令院的人，说过一句很扎人的话：</p>
 <blockquote><p>教令院的探测仪也无法看到它们，只有那些幼小的孩子们才能证明它们存在。</p></blockquote>
 <p>而他自己呢：</p>
 <blockquote><p>我太老了，看不到他们的样子，听不到他们的声音…错过了，都错过了。</p></blockquote>
+<p><strong>能证明森林存在的人，永远是孩子；而孩子会长大。</strong></p>
+<p><strong>一朵花。</strong> 有人托旅行者带一个小女孩去看那片苗圃——现在它开满了。</p>
+<p><strong>一台炉心。</strong> 兰利遮还守在那儿，守着&quot;直到桓那痊愈&quot;。</p>
+<p><strong>一个讲故事的人。</strong> 兰羯磨还在原地讲。他说的话，是这整件事最后落的那个点：</p>
 <blockquote><p><strong>因为他的故事还在，所以兰穆护昆达也还在桓那兰那，河流知道他，树木知道他，就连那菈旅行者，现在也知道他。</strong></p></blockquote>
 <hr>
 <h3>六、串世界观：这一段补上了哪几块砖</h3>
 <div class='tw'><table><thead><tr><th>锚点</th><th>为什么重要</th></tr></thead><tbody><tr><td><strong>记忆是可以存取、也可以抹除的实物</strong></td><td>沙恒是兰那罗记忆与梦的公共领域：能存、能取、能瞬间来往，也能&quot;把一段记忆弄没&quot;</td></tr><tr><td><strong>世界树是提瓦特所有记忆的总库</strong></td><td>官方原话：&quot;因为世界树储存着提瓦特的所有记忆。&quot; 森林书这条线，是这句话最小的一个实例</td></tr><tr><td><strong>记忆既是力量，也是货币</strong></td><td>兰迦拉梨烧记忆、恒素果是记忆、惟耶之实是记忆结的果——在这片森林里，<strong>记忆就是钱</strong></td></tr><tr><td><strong>&quot;死&quot;可以被&quot;忘掉&quot;</strong></td><td>无留陀清不完，是因为沙恒还记着它；把它从记忆里抹掉，才算根除。<strong>这是提瓦特处理灾厄的一种方式：不是打赢，是忘掉</strong></td></tr><tr><td><strong>《森林书》是一本被写了两遍的书</strong></td><td>上一遍是那菈法留纳，这一遍是旅行者。空白不是没人写过，是写过又被撕掉了</td></tr><tr><td><strong>兰那罗是&quot;未被确认生物&quot;</strong></td><td>教令院的仪器测不到，只有孩子看得见。<strong>官方科学看不见的东西，不代表不存在</strong></td></tr></tbody></table></div>
 <hr>
 <h3>这一篇的总结</h3>
+<p><strong>《森林书》四天讲完，其实只讲了一件事：记忆是要付账的。</strong> 一个至冬特务想抓森林里的精灵，只用了一句谎话，就把三个孩子一个个送进林子；一个没有神之眼的巡林官冲进&quot;死&quot;里去救孩子，自己倒在里面；一个只有孩子看得见的小家伙守着她，最后把自己的记忆全交出去，换来一颗果子；一个年轻的兰那罗吞下别人的记忆、又把自己的记忆烧光，长成一棵树，把那颗果子结出来。<strong>救人的一路都在忘记——兰拉娜忘了朋友，兰罗摩忘了自己，拉娜忘了童年，森林把&quot;死&quot;忘掉才活下来。而这片森林的说法是：没有谁真的消失了，记忆只是换了个地方存着——存在沙恒里，存在一棵树里，存在别人讲的故事里。</strong> 所以那本空白的书最后被写满了：上一遍是一个叫那菈法留纳的人写的，这一遍是旅行者写的。<strong>森林会记住一切，哪怕记得它的那些人，一个都不剩了。</strong></p>
 <hr>
-<details><summary>考据与出处</summary><ul><li><strong>死域的定义与清除方式</strong>：游戏内教程《可怕的死域…》《死域中的危险…》。</li><li><strong>&quot;无留陀&quot; = 兰那罗语里的&quot;死&quot;</strong>：兰拉迦对白。</li><li><strong>全部人物引文</strong>（拉娜、三个孩子、瑾武、海迪夫、沐宁、克里托夫、兰拉迦、兰罗摩、兰羯磨、海亚姆）：各任务与 NPC 对白。</li><li><strong>艾方索的身份、两句自白、两个结局</strong>：《不属于森林的孩子》。</li><li><strong>三个孩子的走失顺序与经过</strong>：《维摩庄的孩子》《迷失的孩子》。</li><li><strong>「森林书」道具说明与&quot;那菈法留纳留下的东西&quot;</strong>：道具说明 ＋ 兰拉迦对白。</li><li><strong>四章＋三书＋炊梦的任务名与顺序</strong>：系列任务各页（BWIKI 的&quot;幕&quot;≠任务，一幕含 1–2 个任务页）。</li><li><strong>&quot;无留陀因沙恒记着『死』而复苏、抹除后即根除&quot;</strong>：《为了一切向往生命的孩子们》（两版文本）。</li><li><strong>兰罗摩成树与那两句话、拉娜醒来得神之眼、「…你们是谁？」</strong>：同上 ＋《「你好」、「谢谢」；最后是「再见」》。</li><li><strong>后日谈三线、予人以花、直到「桓那」痊愈</strong>：各自任务与 NPC 对话。</li></ul></details>
+<details><summary>考据与出处</summary><ul><li><strong>死域的定义与清除方式</strong>：游戏内教程《可怕的死域…》《死域中的危险…》。</li><li><strong>&quot;无留陀&quot; = 兰那罗语里的&quot;死&quot;</strong>：兰拉迦对白。</li><li><strong>全部人物引文</strong>（拉娜、三个孩子、瑾武、海迪夫、沐宁、克里托夫、兰拉迦、兰罗摩、兰羯磨、海亚姆）：各任务与 NPC 对白。</li><li><strong>艾方索的身份、两句自白、两个结局</strong>：《不属于森林的孩子》。</li><li><strong>三个孩子的走失顺序与经过</strong>：《维摩庄的孩子》《迷失的孩子》。</li><li><strong>「森林书」道具说明与&quot;那菈法留纳留下的东西&quot;</strong>：道具说明 ＋ 兰拉迦对白。</li><li><strong>四章＋三书＋炊梦的任务名与顺序</strong>：系列任务各页（BWIKI 的&quot;幕&quot;≠任务，一幕含 1–2 个任务页）。</li><li><strong>&quot;无留陀因沙恒记着『死』而复苏、抹除后即根除&quot;</strong>：《为了一切向往生命的孩子们》（两版文本）。</li><li><strong>兰罗摩成树与那两句话、拉娜醒来得神之眼、「…你们是谁？」</strong>：同上 ＋《「你好」、「谢谢」；最后是「再见」》。</li><li><strong>后日谈三线、予人以花、直到「桓那」痊愈</strong>：各自任务与 NPC 对话。</li></ul>
+<p><strong>我的推断</strong>：①&quot;记忆当燃料&quot;是玩家的概括（原文只写他&quot;很用力很用力打&quot;，事后记忆一块块消失）；②&quot;最后一击是抹掉那段记忆&quot;的接线属于整理；③&quot;拉娜的话是遗嘱&quot;&quot;阿玛兹亚是第一个交出自己东西的大人&quot;&quot;无忧节是所有人最后一次都在&quot;——三处都是我的评价。</p>
+<p><strong>查不到</strong>：兰那罗为什么都以「兰」开头、为什么只有孩子看得见——官方<strong>没有设定式解释</strong>，只有&quot;长大就看不见&quot;&quot;老人看不见&quot;这类侧面描写。</p></details>
 <details><summary>名字与彩蛋</summary><ul><li><strong>森林书</strong> = 梵语 *Āraṇyaka*，印度典籍里的&quot;森林书&quot;；游戏里这四个字下面标的注音正是它。</li><li><strong>兰那罗</strong> = *Aranara*（森林之民 / 异域之人）；它们管人类叫<strong>那菈</strong>（*nara*，人）。</li><li><strong>无留陀</strong> = *maraṇa*，<strong>死亡</strong>；<strong>惟耶之实</strong> = *bīja*，<strong>种子</strong>。</li><li><strong>桓那兰那</strong> = *Vanarana*，前半截 *Vānara* 是《罗摩衍那》里的<strong>猴国</strong>。</li><li>所以整条线的骨架就是：<strong>&quot;死&quot;和&quot;种子&quot;</strong>——第一天埋下的两个名字，本身是一对。</li><li>童话书里的人物对应现实那批人：兔子怀表 / 玛丽安 / 毛毛虫 / 红心女皇 / 白骑士 / 红方女皇——<strong>孩子们当年的角色扮演，成了唯一还在讲他们的语言</strong>（这一层是读者整理，游戏没有明说）。</li></ul>
 <hr></details>
 <details><summary>现实对照</summary><p>前半段最真实的一环，是那句&quot;森林里有对眼睛好的药草&quot;：它不需要骗术，只需要<strong>一句刚好说到人心坎上的话</strong>，然后让听的人自己走进林子。</p>
@@ -570,9 +630,9 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <h1>水仙十字</h1>
 <div class='mt' style='color:var(--muted);font-size:.86rem'>枫丹 · 水仙十字（4.0–4.2 版本） | 全篇已写完（分 6 天）</div>
 <blockquote><p>区域：枫丹 · 白淞镇 / 水仙十字院（4.0–4.2 版本） · 建议分 <strong>6 天</strong>读 · 写作日期：2026-10-21（第 1 天）· 10-22（第 2 天）· 10-23（第 3–4 天）· 10-24（第 5–6 天）</p></blockquote>
-<div class='chips'><a class='chip' href='#d1'>第 1 天</a><a class='chip' href='#d2'>第 2 天</a><a class='chip' href='#d3'>第 3 天</a><a class='chip' href='#d4'>第 4 天</a><a class='chip' href='#d5'>第 5 天</a><a class='chip' href='#d6'>第 6 天</a></div>
+<div class='chips'><a class='chip' href='#p004-d1'>第 1 天</a><a class='chip' href='#p004-d2'>第 2 天</a><a class='chip' href='#p004-d3'>第 3 天</a><a class='chip' href='#p004-d4'>第 4 天</a><a class='chip' href='#p004-d5'>第 5 天</a><a class='chip' href='#p004-d6'>第 6 天</a></div>
 <hr>
-<h2 id='d1'>第 1 天：两场仗，一群孤儿</h2>
+<h2 id='p004-d1'>第 1 天：两场仗，一群孤儿</h2>
 <h3>为什么讲这一段</h3>
 <p>枫丹的故事里有一群人的起点是一样的：<strong>一所孤儿院。</strong></p>
 <p>后来他们分成了两条完全相反的路——一个人想用机械把世界修好，另一个人想把人溶解了重造。要听懂他们在争什么，得先回到最开始：<strong>他们是怎么变成孤儿的。</strong></p>
@@ -582,6 +642,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>灰河是枫丹廷底下的那片地方——穷人、走私、不被记录的人，都在那儿。管那片地方的人不叫官，叫&quot;话事人&quot;，当时的那个叫<strong>爱德华多·贝克</strong>。</p>
 <p>后来枫丹开始&quot;整肃&quot;灰河。爱德华多被捕，判了押送流放。</p>
 <p>事情如果到这儿结束，就不会有后面那一大串故事了。</p>
+<p><strong>但他的党羽把他救了出来。</strong></p>
 <p>救出来之后，他们没有散，而是做了一件更大的事：伙同<strong>秋分山的匪徒</strong>，占了<strong>白淞镇</strong>，还挟持了执律庭的人，逼枫丹廷坐下来谈。</p>
 <p>这就是<strong>白淞之围</strong>。</p>
 <hr>
@@ -595,18 +656,23 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>最后那一条得停一下。<strong>比武审判</strong>是枫丹的老规矩：被告可以要求和控方决斗，让天意来判。帕西法尔这么做了，控方是一个叫<strong>玛尔菲莎</strong>的人，他输了，死了。</p>
 <p>而在这场乱子里，他还干过一件事：<strong>他把卡尔推进了地窖。</strong></p>
 <blockquote><p>卡尔·英戈德，被帕西法尔用&quot;戏法&quot;推进地窖，活了下来。</p></blockquote>
+<p><strong>一个后来被处死的人，在死之前先救了一个记者。</strong></p>
 <hr>
 <h3>三、两个男孩被送进了孤儿院</h3>
 <p>仗打完了，总要有人收拾剩下的东西。</p>
 <p>白淞镇镇长死了，灰河话事人也死了。但他们各留下了一个儿子：</p>
 <ul><li>镇长的儿子叫<strong>雷内</strong>，姓<strong>德·佩特莉可</strong>；</li><li>话事人的儿子叫<strong>雅各布</strong>，姓<strong>贝克</strong>。</li></ul>
 <p>这两个孩子没有变成&quot;烈士遗孤&quot;，也没有变成&quot;无辜的孩子&quot;。他们被盖了一个章：<strong>犯罪者子嗣</strong>，然后送进了<strong>水仙十字院</strong>。</p>
+<p><strong>这就是这条故事线的起点：他们不是失去了父母才进孤儿院，是父母被定了罪，才被送进去的。</strong></p>
 <hr>
 <h3>四、水仙十字院</h3>
 <p>那所孤儿院建在<strong>古文明雷穆利亚的遗址</strong>上——枫丹廷在雷穆利亚沦陷之后，把它纳入公共福利体系，专门收孤儿和罪犯的孩子。因为建在那个地方，它就叫<strong>水仙十字院</strong>。</p>
 <p>它有两个院长，一个是人，一个不是。</p>
+<p><strong>副院长贝瑟·埃尔顿</strong>，是这所院子里出来的孩子。她长大后加入枫丹海军，当上了司令，旗舰叫&quot;斯彭西安&quot;；舰队解散后，她回到院子里当副院长，管实际的事。</p>
+<p><strong>院长莉利丝</strong>，是一只<strong>纯水精灵</strong>。</p>
 <p>官方对她的描述是这样的：</p>
 <blockquote><p>为了感谢前任水之神厄歌莉娅的德政，善良的纯水精灵莉利丝被任命为孤儿院的负责人。</p><p>…她的智力在纯水中属于中偏下那类，不善于理解事物的前因后果，也不会数数。</p></blockquote>
+<p><strong>一个不会数数的纯水精灵，当了一群孤儿的院长。</strong></p>
 <p>而且她的职务说明写得更直白：她坐在那个位子上，&quot;主要作用是<strong>象征前代水神的慈爱</strong>&quot;——真正干活的是人类副院长。</p>
 <p>这句话摆在一个孤儿院门口，你很难不多想一层。</p>
 <hr>
@@ -614,9 +680,11 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>院子里有一批在这里长大的孩子：<strong>卡尔·英戈德</strong>（后来是记者）、<strong>德怀特·拉斯克</strong>（后来是自然哲学学院的院长）、<strong>埃马纽艾尔·吉约丹</strong>（后来是逐影猎人）、<strong>贝瑟</strong>（后来是海军司令）。</p>
 <p>他们小时候玩一种游戏：</p>
 <blockquote><p>卡尔常常在游戏里扮演<strong>恶龙贾巴沃克</strong>；德怀特扮演<strong>英雄</strong>。</p></blockquote>
+<p><strong>记住这个分配。</strong> 这群人长大以后，真的有人去当了恶龙，也真的有人一直在当英雄——只是当恶龙的那个，未必是当年抽到恶龙签的人。</p>
 <p>院子里后来的孩子还有：</p>
 <ul><li><strong>卡特·谢尔比乌斯</strong>：因为家庭变故被送进来，后来在自然哲学学院当实验助理。</li><li><strong>阿兰</strong>和<strong>玛丽·安</strong>两兄妹：也是这所院子的孤儿，灾变之后被<strong>埃马纽艾尔·吉约丹</strong>收养，改姓<strong>吉约丹</strong>——阿兰·吉约丹、玛丽安·吉约丹。</li></ul>
 <p>而带走雷内与雅各布的那个人，是<strong>卡尔·英戈德</strong>。他在灾变之后收养了这两个孩子，雅各布从此改姓<strong>英戈德</strong>。</p>
+<p><strong>那个在围城里没能谈成任何事的记者，最后领走了两个&quot;犯罪者的儿子&quot;。</strong></p>
 <hr>
 <h3>六、那场灾变，把院子关了</h3>
 <p>再往后，就是<strong>那场灾变</strong>——坎瑞亚的那一场。</p>
@@ -624,14 +692,17 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <blockquote><p>封院。</p></blockquote>
 <p>于是这所院子散了。孩子们被分头领走：卡尔带走雷内与雅各布，埃马纽艾尔带走阿兰与玛丽安。大人们各奔东西，有的当了冒险家，有的当了院长，有的继续当猎人。</p>
 <p>只有一个人没有走。</p>
+<p><strong>莉利丝还留在孤儿院的遗址上。</strong></p>
 <blockquote><p>由于智力偏下，无法理解前因后果，孤儿院解散后也依然在孤儿院遗址徘徊。</p></blockquote>
+<p><strong>所有人都往前走了，只有那个不会数数的院长，留在原地等一群不会回来的孩子。</strong></p>
 <hr>
 <h3>七、串世界观：这一段补上了哪几块砖</h3>
 <div class='tw'><table><thead><tr><th>锚点</th><th>为什么重要</th></tr></thead><tbody><tr><td><strong>枫丹有两套秩序：廷与灰河</strong></td><td>白淞之围不是&quot;匪徒作乱&quot;，是灰河与枫丹廷的账，一次性算清</td></tr><tr><td><strong>逐影庭是枫丹的执法者</strong></td><td>埃马纽艾尔是逐影猎人——他指挥过围城，后来又收养了两个孩子</td></tr><tr><td><strong>这所孤儿院建在雷穆利亚的遗址上</strong></td><td>后面雷内会发现：那个遗址&quot;很可能&quot;是<strong>黄金剧团</strong>的设施</td></tr><tr><td><strong>纯水精灵与&quot;不完全的人类&quot;</strong></td><td>莉利丝是厄歌莉娅时代的纯水精灵；枫丹人的来历，和&quot;纯水&quot;是一套账（后面讲）</td></tr><tr><td><strong>灾变改写了一整代人的命运</strong></td><td>一个院子散了，四个人出门，走上两条相反的路</td></tr><tr><td><strong>&quot;英雄与恶龙&quot;是这个故事的底层剧本</strong></td><td>他们小时候就在演，长大后有人真的去演了恶龙</td></tr></tbody></table></div>
 <hr>
 <h3>这一天的总结</h3>
+<p><strong>水仙十字的第一天，讲的是两个男孩怎么被推进同一扇门：灰河话事人爱德华多·贝克被捕、被救、占了白淞镇，枫丹廷派逐影庭围城；一个记者来回传话没谈成，一个被处死的人临死前把他推进地窖救了他一命；城破之后，白淞镇镇长和灰河话事人都死了，他们各自的儿子——雷内和雅各布——被盖上&quot;犯罪者子嗣&quot;的章，送进了水仙十字院。那所院子建在雷穆利亚的遗址上，管实际事的是海军退役的副院长贝瑟，坐在院长位子上的是一个不会数数、被说&quot;主要作用是象征前代水神的慈爱&quot;的纯水精灵莉利丝。院子里的孩子玩&quot;英雄与恶龙&quot;的游戏：卡尔扮恶龙，德怀特扮英雄。后来那场灾变来了，德怀特下令封院，孩子们被分头领走——只有莉利丝留在遗址上，等一群不会回来的孩子。</strong></p>
 <hr>
-<h2 id='d2'>第 2 天：四个天才，和一个治不好的朋友</h2>
+<h2 id='p004-d2'>第 2 天：四个天才，和一个治不好的朋友</h2>
 <h3>一、那所学院</h3>
 <p>枫丹有一所<strong>自然哲学学院</strong>。</p>
 <p>&quot;自然哲学&quot;是科学还没叫&quot;科学&quot;时的名字。这所学院里不问出身，只问一件事：<strong>你能算出什么，或者造出什么。</strong></p>
@@ -643,6 +714,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <div class='tw'><table><thead><tr><th>谁</th><th>干什么的</th><th>后来</th></tr></thead><tbody><tr><td><strong>阿兰·吉约丹</strong></td><td>造东西的：新式发条机关、<strong>芒荒湮灭能源</strong></td><td>建枫丹科学院，被称&quot;奇械公&quot;</td></tr><tr><td><strong>雷内·德·佩特莉可</strong></td><td>算东西的：他后来那套&quot;世界式&quot;</td><td>创立水仙十字结社</td></tr><tr><td><strong>雅各布·英戈德</strong></td><td>雷内的影子，也是三个人里最早被深渊改过的人</td><td>结社的实际操盘者</td></tr><tr><td><strong>玛丽安·吉约丹</strong></td><td>阿兰的妹妹</td><td>进逐影庭</td></tr><tr><td><strong>卡特·谢尔比乌斯</strong></td><td>前辈、实验助理：<strong>&quot;侦察记录型机关&quot;和&quot;思考机器&quot;的设想是他提的</strong></td><td>——</td></tr></tbody></table></div>
 <p>阿兰和雷内是一对好朋友，曾经一起研究能源机械。他们研究的东西，后来成了整个枫丹的技术底座：</p>
 <blockquote><p>芒性和荒性是存在于枫丹生物、土壤、大气与水脉中的性质；两种不同性质的能量相遇，会发生<strong>湮灭</strong>，产生更强的能量。</p></blockquote>
+<p><strong>枫丹满街的发条机关，都靠这个转。</strong></p>
 <p>阿兰走的是&quot;<strong>可控</strong>&quot;这条线。雷内自己记过一笔：</p>
 <blockquote><p>阿兰研究的可控湮灭这个方向确实不错。</p></blockquote>
 <p>他自己想的则是另一件事：</p>
@@ -653,6 +725,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>卡特的病没有名字。</p>
 <p>发作的时候行动不便，有时候直接昏过去。他在日志里写得像记账：</p>
 <blockquote><p>没有明显的症状。</p><p>…休假。</p><p>…我写到这里吧。<strong>我的时间不多了。</strong></p></blockquote>
+<p><strong>最后那句不是突然出现的。</strong> 前面那些&quot;没有明显的症状&quot;&quot;休假&quot;，一句一句攒到最后，才成了这一句。</p>
 <p>四个朋友开始想办法。他们能想到的最后一条路，是<strong>深渊</strong>。</p>
 <hr>
 <h3>四、他们手上有一个&quot;成功案例&quot;</h3>
@@ -673,14 +746,16 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <blockquote><p><strong>看来已经无可挽回了。</strong></p></blockquote>
 <p>这句话之后，两个人就分开了。</p>
 <ul><li>阿兰继续走&quot;可控&quot;那条路：造机关、造能源、造机器。他后来建了<strong>枫丹科学院</strong>，被尊称&quot;奇械公&quot;，还给妹妹修了一座纪念公园。</li><li>雷内继续走&quot;底层&quot;那条路：他不再相信修补，他要换掉整个系统。</li></ul>
+<p><strong>同一场失败，两个人得出了相反的结论：一个说&quot;以后不能再这样干&quot;，一个说&quot;以后必须这样干&quot;。</strong></p>
 <p>还有一件事当时没人注意到——<strong>卡特的记忆被留下来了。</strong> 那些设想、那些日志、那个声音，都还在某个地方。很久以后，它们会住进另一具身体里，变成另一个名字。</p>
 <hr>
 <h3>七、串世界观：这一段补上了哪几块砖</h3>
 <div class='tw'><table><thead><tr><th>锚点</th><th>为什么重要</th></tr></thead><tbody><tr><td><strong>芒荒湮灭是枫丹的技术底座</strong></td><td>两种性质相遇就&quot;湮灭&quot;产生能量——枫丹的机关、能源、工业全建在这上面</td></tr><tr><td><strong>自然哲学学院是枫丹科学的摇篮</strong></td><td>后来分裂出枫丹科学院；阿兰是首任院长</td></tr><tr><td><strong>深渊是可以&quot;用&quot;的</strong></td><td>它救活过雅各布、改造过他的身体；所以它才会被当成药</td></tr><tr><td><strong>&quot;救一个人&quot;是有代价的</strong></td><td>卡特的命保住了，人没有了——这个结果决定了两个人之后的所有选择</td></tr><tr><td><strong>天才的分歧不在能力，在底线</strong></td><td>阿兰要&quot;可控&quot;，雷内要&quot;重造&quot;；两个词后来变成了两条组织路线</td></tr></tbody></table></div>
 <hr>
 <h3>这一天的总结</h3>
+<p><strong>水仙十字的第二天，讲的是四个天才怎么被一场病劈成两半：德怀特当了自然哲学学院院长，把当年院里的孩子又招到一起；阿兰造出了芒荒湮灭能源，雷内算出了自己的世界式，雅各布是三个人里最早被深渊改过的那个，玛丽安是阿兰的妹妹，而卡特是他们的前辈——那个提出&quot;思考机器&quot;设想的人。卡特得了一种没有名字的病，日志从&quot;没有明显的症状&quot;一路写到&quot;我的时间不多了&quot;。四个朋友能想到的最后一条路是深渊：因为两年前雷内用深渊救活过雅各布，那是一次成功。于是他们给卡特做了同样的实验——他自愿的。结果是失败：他没死，也没好，变成了一个只会发出他声音的东西，切掉发声器官还会再长回来。阿兰说了一句&quot;看来已经无可挽回了&quot;，从此两个人走上相反的路：一个要可控，一个要重造。而卡特的记忆，被留了下来。</strong></p>
 <hr>
-<h2 id='d3'>第 3 天：他算出了世界的结局，然后决定不接受</h2>
+<h2 id='p004-d3'>第 3 天：他算出了世界的结局，然后决定不接受</h2>
 <h3>一、先讲清楚枫丹人是用什么做的</h3>
 <p>这一天的开头得先离开雷内一会儿，讲一件更底层的事——<strong>枫丹人是什么做的。</strong></p>
 <p>原始胎海底下有一颗&quot;心脏&quot;：最早是<strong>水龙王</strong>。后来，前代水神<strong>厄歌莉娅</strong>是天空岛在&quot;原初的大海&quot;里造出来的<strong>另一颗心脏</strong>。</p>
@@ -689,6 +764,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>所以那句预言才成立：</p>
 <blockquote><p>枫丹人将会被上涨的原始胎海溶解。</p></blockquote>
 <p>厄歌莉娅后来死了。她死之后，胎海&quot;失心&quot;，涨了第一次水。</p>
+<p><strong>雷内要算的，是第二次。</strong></p>
 <hr>
 <h3>二、他算的是&quot;之后&quot;</h3>
 <p>雷内的&quot;世界式&quot;不是一台机器，是一套推演，材料来自<strong>坎瑞亚的记录</strong>。</p>
@@ -705,6 +781,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>雅各布把这件事说得比雷内还清楚：</p>
 <blockquote><p>至纯的生命之水将随着他的苏生淹没世界，而新的宇宙将由此诞生。</p><p>…所有的灵魂都将永远保存。</p></blockquote>
 <p>所以他要做的不是&quot;阻止洪水&quot;，是<strong>让那场洪水变成一次重生</strong>：所有人溶进水里，在新的宇宙里重新出来。</p>
+<p><strong>在他看来，这叫救；在别人看来，这叫把所有人杀了再复制一遍。</strong></p>
 <hr>
 <h3>四、于是他要造一把剑</h3>
 <p>结社的思想，后来被卡特皮拉总结成一句话：</p>
@@ -739,22 +816,27 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>枫丹官方给它的定性是：<strong>非法激进组织</strong>。</p>
 <p>组织里也有明白人。占卜者<strong>赛奈妲</strong>怀疑雅各布，带着一批人退出，留了一张纸条：</p>
 <blockquote><p>对未来感到失望。</p></blockquote>
+<p><strong>但后来有人发现：那些&quot;退出结社的人&quot;，依然在塔所在的地方。</strong></p>
 <hr>
 <h3>八、那把剑后来还干了一件事</h3>
 <p>有了剑、有了莉利丝，雷内做了另一件事。</p>
 <p>他把<strong>卡特的记忆</strong>，放进了<strong>一具丘丘人的身体</strong>里。</p>
 <p>那个东西后来叫<strong>卡特皮拉</strong>，结社代号「幻光蝶蛾之蛹」。它能拟态成人类孩子的样子，有卡特的记忆——<strong>但它不认为自己是卡特。</strong></p>
+<p><strong>一个人的朋友死了，他把那份记忆装进另一个身体里。这件事到底算不算救，故事没有给答案。</strong></p>
 <hr>
 <h3>九、串世界观：这一段补上了哪几块砖</h3>
 <div class='tw'><table><thead><tr><th>锚点</th><th>为什么重要</th></tr></thead><tbody><tr><td><strong>枫丹人是&quot;不完全的人类&quot;</strong></td><td>纯水精灵的血管包着胎海之水——所以&quot;溶解&quot;不是灾难，是<strong>还原</strong></td></tr><tr><td><strong>预言是物理事实，不是诅咒</strong></td><td>天理说&quot;枫丹人会被胎海溶解&quot;，因为他们的构造本来就不稳</td></tr><tr><td><strong>世界式是一种&quot;历史算法&quot;</strong></td><td>用坎瑞亚的记录推演未来，算出的结果是&quot;文明不会再有下一次&quot;</td></tr><tr><td><strong>&quot;理性&quot;要靠四样东西铸成</strong></td><td>记忆 / 愿望 / 灵魂 / 人格——这是结社的工程学，也是后来的通关条件</td></tr><tr><td><strong>救世可以长得像灭世</strong></td><td>让所有人溶进水里重生，在他看来是救，在别人看来是杀</td></tr></tbody></table></div>
 <hr>
 <h3>这一天的总结</h3>
+<p><strong>水仙十字的第三天，讲的是一个人怎么把自己算进死局里：枫丹人本来就是&quot;不完全的人类&quot;——厄歌莉娅从胎海偷了力量，用纯水精灵的血管包住海水造出了他们，所以&quot;被胎海溶解&quot;不是诅咒，是构造问题。雷内用坎瑞亚的记录推演世界式，一直推到第二次涨水期的末尾，无论算多少次结果都一样：文明会完蛋，而且之后不会再有新的文明。前人把这叫法图纳，他嫌太粗糙——在他看来，这只是算式里少了一项。他找到的变量是原始胎海之水：不是拦住洪水，是让洪水变成重生，让所有灵魂&quot;永远保存&quot;。为此他要造一把剑，剑要由四样东西铸成——记忆、愿望、灵魂、人格；而剑必须由&quot;完整的人之意志&quot;诞生，所以他要先把自己拆了，割舍人格。第一次溶解失败，雅各布切掉他记忆里失败的那部分，把他从胎海里捞了回来——出来的人说自己叫纳齐森科鲁兹。结社从此有了编制、有了四阶位、有了赞助者，也有明白人退出。而雷内用那把剑和莉利丝，把卡特的记忆放进了一具丘丘人的身体里。</strong></p>
 <hr>
-<h2 id='d4'>第 4 天：厄里那斯，和那一代人的账</h2>
+<h2 id='p004-d4'>第 4 天：厄里那斯，和那一代人的账</h2>
 <h3>一、一只不想活的巨兽</h3>
+<p><strong>厄里那斯</strong>不是枫丹土生土长的东西。</p>
 <p>它是「<strong>黄金</strong>」的造物，是<strong>杜林</strong>的兄弟——就是那头在蒙德被风龙打下来的毒龙。那场灾变来的时候，它从坎瑞亚那边涌出来，落在了枫丹。</p>
 <p>它的血是<strong>剧毒</strong>。</p>
 <p>但它做了一件谁都没料到的事：它发现自己的&quot;生&quot;只会带来痛苦，于是<strong>放弃了抵抗&quot;死&quot;</strong>。</p>
+<p><strong>一只巨兽躺下来等死，而它身上的毒还在往外渗。</strong></p>
 <hr>
 <h3>二、贝瑟最后一次登舰</h3>
 <p>它躺下之前，先掀起了一场<strong>兽潮</strong>。</p>
@@ -763,6 +845,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>结果：</p>
 <blockquote><p>白色舰队全灭，贝瑟安眠在水中。</p></blockquote>
 <p>那艘船断成了两截，其中一半至今像幽灵一样漂在枫丹的高海上。</p>
+<p><strong>一个已经退休的人，最后死在船上。</strong></p>
 <hr>
 <h3>三、几年之后，进到它肚子里</h3>
 <p>几年后，逐影庭决定进到厄里那斯的<strong>尸体内部</strong>去。</p>
@@ -770,6 +853,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <ul><li>逐影庭这边：<strong>玛丽安</strong>，带着<strong>西摩尔</strong>；</li><li>结社这边：<strong>雅各布</strong>、<strong>莉利丝</strong>、<strong>卡特皮拉</strong>。</li></ul>
 <p>西摩尔是阿兰造的东西——一台原型机，外形是一条狗，全部的使命只有一句：</p>
 <blockquote><p><strong>代替阿兰陪伴小姐、保护小姐。</strong></p></blockquote>
+<p><strong>哥哥不能去，就派了自己造的东西去。</strong></p>
 <hr>
 <h3>四、那场爆炸</h3>
 <p>两拨人在巨兽的尸体内打了起来。然后，炸了。</p>
@@ -784,35 +868,42 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <blockquote><p><strong>莉利丝院长不知道发生了什么，她只是抱住了一息尚存的玛丽安。</strong></p></blockquote>
 <p>她不懂前因后果，也不会数数。她只知道那是个孩子。</p>
 <p>她抱着她，然后<strong>融合</strong>了。漫长的岁月之后，孤儿院的遗址上长出了一个<strong>新的纯水精灵</strong>，名字叫<strong>玛丽安</strong>。</p>
+<p><strong>那个不会数数的院长，用自己把最后一个孩子留了下来。</strong></p>
 <hr>
 <h3>六、清算</h3>
 <p>结社的结局写在枫丹的档案里：被认定为<strong>非法激进组织</strong>，旧址永久封闭。</p>
 <p>那份封闭通告上，除了审判庭的印章，还签着两个名字：</p>
 <ul><li><strong>阿兰·吉约丹</strong></li><li><strong>那维莱特</strong></li></ul>
+<p><strong>一个是他朋友，一个是他同学。</strong></p>
 <hr>
 <h3>七、活着的人后来怎么样</h3>
 <ul><li><strong>阿兰</strong>：建了枫丹科学院，当首任院长，被尊称「<strong>奇械公</strong>」；给妹妹修了一座<strong>玛丽安纪念公园</strong>；退休后隐居苍晶区，最后托人销毁自己的手稿，念着一本童话书离开——<strong>以普通人的样子离世</strong>。</li><li><strong>埃马纽艾尔</strong>：晚年受德怀特之托去调查结社，被莉利丝溶解吸收。记录里说他最后的感觉是&quot;<strong>感受到了院长的怀抱</strong>&quot;。</li><li><strong>德怀特</strong>：日记里留着一句&quot;<strong>一起去给贝瑟扫墓</strong>&quot;。</li></ul>
+<p><strong>那个在院子里扮英雄的孩子，最后当了一辈子院长，给所有人扫了一辈子墓。</strong></p>
 <hr>
 <h3>八、串世界观：这一段补上了哪几块砖</h3>
 <div class='tw'><table><thead><tr><th>锚点</th><th>为什么重要</th></tr></thead><tbody><tr><td><strong>坎瑞亚灾变的产物落在了枫丹</strong></td><td>厄里那斯是&quot;黄金&quot;的造物、杜林的兄弟——同一场灾难，不同地方留下不同的尸体</td></tr><tr><td><strong>美露莘的来历</strong></td><td>机械碎片 + 深渊力量 + 纯水精灵，三样一起；每只带一件&quot;信物&quot;</td></tr><tr><td><strong>纯水精灵能吸收人的意志</strong></td><td>莉利丝抱住玛丽安就&quot;融合&quot;了——这个能力后来是结社仪式的核心</td></tr><tr><td><strong>清算从来不是一刀切</strong></td><td>签名里有阿兰和那维莱特：亲手封掉自己朋友的组织</td></tr><tr><td><strong>活下来的人各有各的收场</strong></td><td>有人建了科学院，有人被院长抱走，有人扫了一辈子墓</td></tr></tbody></table></div>
 <hr>
 <h3>这一天的总结</h3>
+<p><strong>水仙十字的第四天，把那一代人的账结完了：坎瑞亚灾变里爬出来的巨兽厄里那斯落在枫丹，它发现自己的&quot;生&quot;只带来痛苦，索性躺下等死；它躺下之前掀起兽潮，已经退役的副院长贝瑟把墨绿羽饰留给雅各布，重新登上斯彭西安号，白色舰队全灭，她死在水里。几年后逐影庭进到巨兽的尸体里去找结社——玛丽安带着哥哥造的西摩尔，对面是雅各布、莉利丝和卡特皮拉。爆炸把发条机关的碎片扎进巨兽体内，美露莘从此诞生；玛丽安重伤，一息尚存，而莉利丝&quot;不知道发生了什么，她只是抱住了她&quot;。融合之后，遗址上长出了新的纯水精灵玛丽安。清算通告上签着阿兰和那维莱特的名字——一个是他朋友，一个是他同学。后来阿兰建了枫丹科学院、给妹妹修了纪念公园、念着童话书离世；埃马纽艾尔在调查结社时被莉利丝吸收，最后的感觉是&quot;院长的怀抱&quot;；德怀特在日记里写&quot;一起去给贝瑟扫墓&quot;。</strong></p>
 <hr>
-<h2 id='d5'>第 5 天：公主困在高塔里，而公主是一个梦</h2>
+<h2 id='p004-d5'>第 5 天：公主困在高塔里，而公主是一个梦</h2>
 <h3>一、希望之路上的小家伙</h3>
 <p>枫丹廷有一条路叫&quot;希望之路&quot;。</p>
 <p>旅行者在那儿被一只<strong>小小的纯水精灵</strong>拦住了。她说自己是&quot;<strong>水仙十字冒险团</strong>&quot;的成员，她们的公主被魔龙<strong>纳西索斯</strong>困在高塔里，问旅行者愿不愿意当&quot;骑士&quot;。</p>
 <p>她叫<strong>安</strong>。</p>
+<p><strong>一个连人形都维持不稳的小东西，一本正经地在打一场五百年前的仗。</strong></p>
 <hr>
 <h3>二、冒险团的成员</h3>
 <p>团里还有几个：</p>
 <div class='tw'><table><thead><tr><th>谁</th><th>什么样</th></tr></thead><tbody><tr><td><strong>小卷心菜</strong></td><td>团雀形</td></tr><tr><td><strong>阿尔</strong></td><td>鸭子形</td></tr><tr><td><strong>雅克</strong></td><td>——</td></tr><tr><td><strong>凯特上校</strong></td><td>——</td></tr><tr><td><strong>莫里</strong></td><td>狗形</td></tr></tbody></table></div>
 <p>它们都是纯水做的&quot;动物&quot;，一本正经地演这出童话：打&quot;水泡阵地&quot;、过纳西索斯手下的&quot;四天王&quot;。打赢之后，大家把<strong>安</strong>推为团长，让她发表演讲。</p>
+<p><strong>一群水，在认真地给一个梦办加冕礼。</strong></p>
 <hr>
 <h3>三、那只停摆的怀表</h3>
 <p>解开高塔封印的东西，叫「宝物」——是一只<strong>停摆的怀表</strong>。</p>
 <p>到了塔下，阿尔他们四个人做了最后一件事：</p>
 <blockquote><p><strong>放弃形体，合成一团水，把旅行者送上塔顶。</strong></p></blockquote>
+<p><strong>他们为了送一个人上去，把自己化掉了。</strong></p>
 <hr>
 <h3>四、镜中的王国</h3>
 <p>塔顶的传送门通向<strong>水仙十字院的图书室</strong>。</p>
@@ -822,6 +913,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <ol><li><strong>莉利丝不在塔里。</strong></li><li><strong>安开始&quot;想起&quot;不属于自己的记忆。</strong></li></ol>
 <p>后来她读到一本童话书，整个人<strong>被吸进书里</strong>，落在了&quot;真正的安眠处&quot;。</p>
 <p>而那间图书室的旧文件上，出现了三个姓：<strong>贝瑟</strong>、<strong>英戈德</strong>、<strong>吉约丹</strong>。</p>
+<p><strong>这不是编的。这三个姓，是那所孤儿院的。</strong></p>
 <hr>
 <h3>五、玛丽安的茶点</h3>
 <p>真正的安眠处，是一个很像&quot;家&quot;的地方：茶点桌、花圃、小喷泉，还有一只很乖的&quot;狗狗&quot;。</p>
@@ -836,8 +928,9 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <div class='tw'><table><thead><tr><th>锚点</th><th>为什么重要</th></tr></thead><tbody><tr><td><strong>纯水精灵能&quot;演&quot;人</strong></td><td>安、玛丽安、那群水形幻灵——水可以变成任何它需要的形状</td></tr><tr><td><strong>记忆可以不属于自己</strong></td><td>安&quot;想起&quot;的那些事，是别人的</td></tr><tr><td><strong>童话是这个故事的容器</strong></td><td>五百年前的事，被一群孩子改写成了一出可以反复上演的戏</td></tr><tr><td><strong>安眠处既是家也是坟</strong></td><td>玛丽安守着的地方，同时是&quot;家&quot;和&quot;墓&quot;——她两个都想要</td></tr></tbody></table></div>
 <hr>
 <h3>这一天的总结</h3>
+<p><strong>水仙十字的第五天，故事从过去切回现在：枫丹廷的&quot;希望之路&quot;上，一只叫安的小纯水精灵拦住旅行者，说自己是&quot;水仙十字冒险团&quot;的成员，公主被魔龙纳西索斯困在高塔，请他当骑士。团里还有小卷心菜、阿尔、雅克、凯特上校和莫里，都是纯水做的动物，一本正经地演这出童话；打赢之后他们把安推为团长。上塔要用「宝物」——一只停摆的怀表；到了塔下，四个团员放弃形体、合成一团水，把旅行者送了上去。塔顶通向水仙十字院的图书室，故事在那里一遍遍重演，旅行者拿到一把能斩断精神与意志的木剑，打倒了纯水形态的&quot;魔龙&quot;。可莉利丝不在塔里，安开始想起不属于自己的记忆，最后被一本童话书吸了进去，落到&quot;真正的安眠处&quot;——那里有茶点、花圃、一只很乖的狗，和一个自称玛丽安的纯水精灵。旅行者点破&quot;这一切只是故事&quot;，她立刻封起玻璃屏障，留下那句&quot;安眠处是我们的坟墓&quot;，然后把两人推出梦境，只对安说：为自己而活。</strong></p>
 <hr>
-<h2 id='d6'>第 6 天：我愿意原谅你</h2>
+<h2 id='p004-d6'>第 6 天：我愿意原谅你</h2>
 <h3>一、三个人拼出一个答案</h3>
 <p>回到结社，安、西摩尔和<strong>卡特皮拉</strong>坐下来做了一件事：推理。</p>
 <p>拼出来的结论是——<strong>安是莉利丝与玛丽安融合后的意志所做的梦</strong>；而安眠处背后那个&quot;玛丽安&quot;，就是融合后的那个她。</p>
@@ -884,13 +977,18 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <div class='tw'><table><thead><tr><th>锚点</th><th>为什么重要</th></tr></thead><tbody><tr><td><strong>梦可以长成一个人</strong></td><td>安是&quot;别人做的梦&quot;，最后成了独立的人——这一篇真正的主题</td></tr><tr><td><strong>圣剑的原理是&quot;完整&quot;</strong></td><td>四样东西合一才铸得成；它不是武器，是一个完整的人</td></tr><tr><td><strong>&quot;原谅&quot;不是和解</strong></td><td>安没有说&quot;你是对的&quot;，她说的是&quot;我愿意原谅你&quot;——允许他存在，但不认他的账</td></tr><tr><td><strong>名字是最后的坚持</strong></td><td>他到死都没改回&quot;雷内&quot;；而玛丽安喊的那声&quot;雷内&quot;，是替他改的</td></tr></tbody></table></div>
 <hr>
 <h3>这一篇的总结</h3>
+<p><strong>《水仙十字》六天讲完，其实是一个&quot;造人&quot;的故事，而且是两代人各造了一次：上一代，一个算出了世界末日的天才认为唯一的活路是让所有人溶进水里重生，于是割舍自己的人格、造出一把需要&quot;完整的人之意志&quot;的剑，最后变成了一个不再叫自己名字的东西；他的朋友为了救他切掉了他的记忆，他的妹妹死在巨兽体内，被那个不会数数的纯水精灵抱住、融合，长成了新的玛丽安；清算通告上签着他两个老同学的名字。这一代，是一个由别人的梦变成的小纯水精灵，带着一台哥哥造的机器和一只装着死人记忆的丘丘人，重铸了那把剑，跳进胎海，打败了那位&quot;大师&quot;，然后对他说&quot;我愿意原谅你&quot;——并且在最后，让那个守着坟墓的玛丽安决定&quot;作为自己活下去&quot;。</strong> 两代人都在问同一个问题：<strong>一个人到底是由什么构成的</strong>——是记忆，是身体，是别人眼里的他，还是他自己说了算？故事给的答案是最后那个：<strong>当安说出&quot;否定&quot;、当玛丽安说&quot;作为自己&quot;、当纳齐森科鲁兹到死不肯改回名字——他们都是用&quot;我自己说了算&quot;这四个字，把自己从别人写好的故事里救出来的。</strong> 而那本空白的童话书，最后被一个梦写满了。</p>
 <hr>
 <details><summary>考据与出处</summary><ul><li><strong>白淞之围全程</strong>（灰河整肃 → 爱德华多被捕 → 党羽救出 → 占白淞镇 → 挟持执律庭 → 卡尔传话 → 逐影庭介入、埃马纽艾尔指挥）：《万国诸卷拾遗/枫丹》与角色背景（<code>_资料\005-水仙十字\B-*</code>）。</li><li><strong>帕西法尔（比武审判、控方玛尔菲莎）与卡尔被&quot;戏法&quot;推进地窖</strong>：同上。</li><li><strong>两个男孩以&quot;犯罪者子嗣&quot;入院、水仙十字院建在雷穆利亚遗址上</strong>：院页。</li><li><strong>莉利丝三句描述、贝瑟履历、卡尔扮恶龙／德怀特扮英雄、灾变封院、阿兰与玛丽安改姓</strong>：院页与《逐影猎人》五件套。</li><li><strong>自然哲学学院、德怀特&quot;对年轻天才无比重视…&quot;</strong>：院页与观测枢；<strong>芒荒湮灭的定义</strong>：游戏内教程（观测枢 id500149）。</li><li><strong>阿兰的履历、雷内两句笔记（&quot;可控湮灭&quot;&quot;构建新的动力核心&quot;）、卡特日志与实验经过、雅各布在甘露花海被救、决裂台词</strong>：院页／《雷内的调查笔记》／角色背景。</li><li><strong>&quot;不完全的人类&quot;与胎海</strong>（水龙王是心脏、厄歌莉娅是&quot;另一颗心脏&quot;、用纯水精灵的血管包住胎海水、天理预言）：BWIKI 厄歌莉娅与相关文本。</li><li><strong>世界式三句原话与&quot;法图纳&quot;</strong>：《雷内的调查笔记》。</li><li><strong>&quot;我将是最初割舍的对象&quot;&quot;我成为了纳齐森科鲁兹&quot;</strong>：《神秘的书页》其九／其十。</li><li><strong>雅各布&quot;至纯的生命之水…&quot;&quot;所有的灵魂都将永远保存&quot;</strong>：任务对白。</li><li><strong>结社思想四句、四象限、&quot;理性需要四个象限合一&quot;</strong>：《藻海的寻踪》第二处封印（卡特皮拉）。</li><li><strong>四阶位与成员名录（含赛奈妲与那张纸条）</strong>：《万国诸卷拾遗/枫丹》里的《表彰状》全文。</li><li><strong>厄里那斯（&quot;黄金&quot;造物、杜林之兄弟、血是剧毒、放弃抵抗&quot;死&quot;）</strong>：厄里那斯页与相关任务。</li><li><strong>贝瑟重登斯彭西安号、白色舰队全灭、墨绿羽饰</strong>：院页与《逐影猎人》。</li><li><strong>美露莘诞生（机械碎片／深渊力量／纯水精灵三因）、每只带一件&quot;信物&quot;</strong>：美露莘页与厄里那斯页。</li><li><strong>「莉利丝院长不知道发生了什么，她只是抱住了一息尚存的玛丽安」</strong>：《大梦的醒转》（纳齐森科鲁兹）。</li><li><strong>清算（非法组织、旧址封闭、签名）</strong>、<strong>阿兰后半生（科学院、奇械公、纪念公园、隐居、桑多涅、念童话书）</strong>、<strong>埃马纽艾尔被吸收</strong>、<strong>德怀特日记</strong>：《逐影猎人》五件套与院页。</li></ul>
-<ul><li><strong>七幕结构、四象限封印子任务名、成就与外延任务</strong>：观测枢七幕页与 BWIKI 任务页（A-*）。</li><li><strong>安的身份（莉利丝与玛丽安融合意志所做的梦）、「我愿意原谅你」、圣剑重铸与失力</strong>：《藻海的寻踪》《大梦的醒转》《溪舟的尾波》。</li><li><strong>四个团员（小卷心菜／阿尔／雅克／凯特上校／莫里）放弃形体送人上塔、「宝物」是一只停摆的怀表</strong>：《水仙十字大冒险》《公主与冒险团的故事》。</li><li><strong>童话书里的人物、西摩尔仿制品、「安眠处是我们的坟墓」</strong>：《玛丽安的故事》。</li><li><strong>格式塔（自体自身之塔）、密合之约印、雅各布被坠落的时针砸死、玛梅赫与西摩尔的结尾</strong>：《藻海的寻踪》《溪舟的尾波》与角色背景。</li></ul></details>
+<ul><li><strong>七幕结构、四象限封印子任务名、成就与外延任务</strong>：观测枢七幕页与 BWIKI 任务页（A-*）。</li><li><strong>安的身份（莉利丝与玛丽安融合意志所做的梦）、「我愿意原谅你」、圣剑重铸与失力</strong>：《藻海的寻踪》《大梦的醒转》《溪舟的尾波》。</li><li><strong>四个团员（小卷心菜／阿尔／雅克／凯特上校／莫里）放弃形体送人上塔、「宝物」是一只停摆的怀表</strong>：《水仙十字大冒险》《公主与冒险团的故事》。</li><li><strong>童话书里的人物、西摩尔仿制品、「安眠处是我们的坟墓」</strong>：《玛丽安的故事》。</li><li><strong>格式塔（自体自身之塔）、密合之约印、雅各布被坠落的时针砸死、玛梅赫与西摩尔的结尾</strong>：《藻海的寻踪》《溪舟的尾波》与角色背景。</li></ul>
+<p><strong>我的推断</strong>：①&quot;盖章&quot;是概括；②&quot;英雄与恶龙&quot;是这一篇的底层剧本，官方没有这句话；③&quot;同一场失败，两种结论&quot;是我对两人路线的概括；④&quot;卡特的记忆住进另一具身体&quot;是说法，不是原文；⑤&quot;她用自己把最后一个孩子留了下来&quot;是抒情，原文只说&quot;抱住&quot;；⑥<strong>清算通告上有阿兰的签名</strong>是原文，但&quot;他亲自参与围剿&quot;只有签名这一项证据，别写过头；⑦&quot;一群水给一个梦办加冕礼&quot;是修辞；⑧&quot;他到死没改回名字&quot;是原文旁白（&quot;他一次也没有把名字变回『雷内』&quot;），但&quot;玛丽安喊的那一声替他改了&quot;是我的读法。</p>
+<p><strong>查不到 / 有争议</strong>：①<strong>年份两说</strong>（美露莘页&quot;四百余年前&quot; vs 坎瑞亚 500 年前，正文只用&quot;那场灾变&quot;）；②卡特所患何病、卡尔与德怀特的具体结局；③莉利丝的本名与&quot;水仙十字院&quot;名字的确切由来；④阿兰与雷内决裂的具体场景；⑤厄里那斯之战的具体年份与规模。</p>
+<p><strong>资料源</strong>：BWIKI 原文（<code>B-</code> 32 页 / <code>A-</code> 35 页 / <code>C-</code> 26 页）+ 米游社观测枢 13 页 + <code>资料卡.md</code>。</p></details>
 <details><summary>名字与彩蛋</summary><ul><li><strong>水仙十字</strong> = 德语 *Narzissenkreuz*：*Narzisse*（水仙）+ *Kreuz*（十字）。<strong>水仙</strong>在西方是&quot;看着水面上的自己出神&quot;的那朵花——这个组织的名字，天生就带着&quot;自我&quot;这个主题。</li><li><strong>贾巴沃克</strong> = *Jabberwock*，《爱丽丝镜中奇遇》里那条恶龙。孩子们玩&quot;英雄与恶龙&quot;，用的是一本童话里的龙。</li><li><strong>白淞镇</strong> = Poisson，法语&quot;鱼&quot;；<strong>灰河</strong> = Fleuve Cendre，&quot;灰之河&quot;。一个在上、一个在下，名字本身就是阶级。</li><li><strong>帕西法尔</strong> = *Percival*，亚瑟王传说里寻找圣杯的骑士。这个名字的主人，最后死在&quot;比武审判&quot;上。</li><li><strong>厄歌莉娅</strong> = 前代水神。莉利丝的院长之位，是&quot;为了感谢厄歌莉娅的德政&quot;给的——<strong>她的职位本身就是一块纪念碑</strong>。自然哲学学院也是她修的，两处都是她留下的。</li><li><strong>卡特皮拉</strong> = *Caterpillar*，<strong>毛毛虫</strong>；他在结社里的代号是「幻光蝶蛾之蛹」。<strong>毛毛虫 → 蛹 → 蝶</strong>——一个&quot;人被装进另一具身体&quot;的故事，用一条虫子的一生来命名。（这一层是我的读法）</li><li><strong>自然哲学</strong>：牛顿那本书就叫《自然哲学的数学原理》。&quot;科学&quot;这个词是后来才有的，那个年代管这行叫&quot;自然哲学&quot;。</li><li><strong>美露莘</strong> = *Mélusine*，法国传说中的水仙女（半人半蛇，跟&quot;水&quot;和&quot;变形&quot;有关）。这个名字放在一群从肉片与机械碎片里诞生的孩子身上，意思很足。</li><li><strong>厄里那斯 / 杜林</strong>：都是欧洲传说里的龙名（杜林是北欧的矮人名，托尔金也用过）。这条是名字来源的常识，<strong>不是游戏设定</strong>。</li><li><strong>纳西索斯</strong> = *Narcissus*，希腊神话里爱上自己倒影的少年——也就是&quot;水仙&quot;这个词的出处。童话里那条&quot;魔龙&quot;的名字，正是这个组织的名字。</li><li><strong>格式塔</strong> = *Gestalt*（德语&quot;整体&quot;）——心理学里那句&quot;整体大于部分之和&quot;就是从这儿来的。结社拿它给塔命名，正好对上&quot;四象限合一&quot;。</li></ul>
 <hr></details>
 <details><summary>现实对照</summary><p>白淞之围最真实的一环，不是打仗，是<strong>&quot;犯罪者子嗣&quot;这四个字</strong>。现实里也常有这种事：一个人犯了罪，他的孩子连坐——不是被法律判，是被周围人的眼光判，然后被送走、被改名、被要求忘记自己是谁。</p>
 <p>另一件事更安静：<strong>一个不会数数、看不懂前因后果的纯水精灵，被安排去当一群孤儿的院长。</strong> 官方说她&quot;主要作用是象征慈爱&quot;。可整所院子里，最后只有她没走。</p>
+<p><strong>照护这件事，有时候不需要聪明，只需要不走。</strong></p>
 <p>第二天的对照是另一件事：<strong>一场治不好的病，和几个想救它的年轻人。</strong> 现实里的这类故事，结局常常是&quot;人救回来了，但回来的不是原来那个人&quot;——比这更难受的，是<strong>做决定的人得带着这个结果活一辈子</strong>。阿兰那句话之所以短，是因为长的话说不出口。</p>
 <p>第三、四天的对照是<strong>&quot;签字&quot;</strong>。清算通告上除了审判庭的印章，还有阿兰和那维莱特的名字——一个是他朋友，一个是他同学。现实里也有很多这样的时刻：<strong>不签是不忠，签了是不义</strong>。写史的人只记得那份文件是对的，很少有人去问签字的人那一晚怎么过的。</p>
 <p>最后两天的对照是<strong>&quot;原谅&quot;</strong>。安对纳齐森科鲁兹说的不是&quot;你是对的&quot;，也不是&quot;我理解你&quot;，是&quot;我愿意原谅你&quot;——<strong>原谅里其实藏着一个不认账的部分</strong>：允许你存在，但不承认你做的事是对的。现实里最难的大概就是这个：不是等一句道歉，而是决定要不要给。而更难的另一种，是玛丽安那种——<strong>她得先原谅自己是个&quot;被造出来的东西&quot;，才敢说&quot;作为自己活下去&quot;。</strong></p></details></section>
@@ -898,9 +996,9 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <h1>鹤观（雾海纪行）</h1>
 <div class='mt' style='color:var(--muted);font-size:.86rem'>稻妻 · 鹤观（2.2 版本） | 全篇已写完（分 5 天）</div>
 <blockquote><p>区域：稻妻 · 鹤观（2.2 版本） · 建议分 <strong>5 天</strong>读 · 写作日期：2026-10-25（第 1 天）· 10-26（第 2 天）· 10-27（第 3 天）· 10-28（第 4 天）· 10-29（第 5 天）</p></blockquote>
-<div class='chips'><a class='chip' href='#d1'>第 1 天</a><a class='chip' href='#d2'>第 2 天</a><a class='chip' href='#d3'>第 3 天</a><a class='chip' href='#d4'>第 4 天</a><a class='chip' href='#d5'>第 5 天</a></div>
+<div class='chips'><a class='chip' href='#p005-d1'>第 1 天</a><a class='chip' href='#p005-d2'>第 2 天</a><a class='chip' href='#p005-d3'>第 3 天</a><a class='chip' href='#p005-d4'>第 4 天</a><a class='chip' href='#p005-d5'>第 5 天</a></div>
 <hr>
-<h2 id='d1'>第 1 天：一场误读，变成了一条规矩</h2>
+<h2 id='p005-d1'>第 1 天：一场误读，变成了一条规矩</h2>
 <h3>为什么讲这一段</h3>
 <p>因为它讲的是<strong>误会怎么杀人</strong>。</p>
 <p>不是阴谋，不是恶意，甚至没有人说谎——只是把一件事看错了，然后这个错被写成了规矩，规矩又养活了祭司、养活了祭典、养活了一整套&quot;我们一直这么做&quot;的道理。等到所有人都相信它的时候，它已经杀了很多人了。</p>
@@ -914,6 +1012,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>外人不许上岛，也不是有人拦——<strong>是雾不接纳。</strong></p>
 <blockquote><p>不被迷雾接纳的外人会迷失…最终被遣走。</p></blockquote>
 <p>岛民自己也不敢出去。他们相信雾外面是黑暗、是寂海，<strong>离开雾，灵魂会迷失</strong>。再加上稻妻锁国，这座岛几乎就没有航线。</p>
+<p><strong>一座岛，把雾当成了城墙，把雾外面当成了地狱。</strong></p>
 <hr>
 <h3>二、雾是从天上掉下来的</h3>
 <p>关键在这里：<strong>雾不是一直有的。</strong></p>
@@ -923,9 +1022,12 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>岛上没人知道那是什么。官方也只写&quot;奇怪的物体&quot;——网上流传的&quot;那是寒天之钉&quot;，是玩家的推断，不是原文。</p>
 <p>于是岛民做了人类最常做的那件事：<strong>给看不懂的东西找一个能看懂的解释。</strong></p>
 <p>雾里住着雷鸟。雷鸟能驱散雾。所以——<strong>雾是雷鸟布下的结界，是它在保护我们。</strong></p>
+<p><strong>这是第一次误读。</strong> 而且这一次误读，是善意的：他们没有把雾当成惩罚，而是当成了庇护。</p>
 <hr>
 <h3>三、先有岛，后有鸟</h3>
 <p>在讲那只鸟之前，得先把时间顺序摆正。</p>
+<p><strong>知比山上有六幅壁画。</strong> 画的是日月星辰和各种符号。</p>
+<p><strong>没有雷鸟。</strong></p>
 <p>这说明一件事：<strong>在雷鸟来之前，这座岛已经有文明了。</strong> 他们会用<strong>石根文字</strong>，会做<strong>木簧笛</strong>（据说原型是雷鸟的羽毛），会在<strong>栖木</strong>前供奉。</p>
 <p>也就是说，鹤观不是&quot;因为雷鸟才有的岛&quot;。<strong>它是一座早就有人住的岛，后来来了一只鸟。</strong></p>
 <hr>
@@ -935,6 +1037,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <blockquote><p>雷鸟终究是<strong>魔物</strong>，人的崇拜于之有若敝屣。</p></blockquote>
 <p>&quot;敝屣&quot;就是破鞋。<strong>它根本没把这份崇拜当回事。</strong></p>
 <p>它不是魔神，也不是谁的眷属——文本从头到尾只叫它&quot;雷鸟&quot;&quot;雷之魔鸟&quot;&quot;雷电之鸢&quot;。它为什么落在这座岛上，官方没有写。</p>
+<p><strong>岛民给它磕头，它可能只听见了海的声音。</strong></p>
 <hr>
 <h3>五、规矩是怎么长出来的</h3>
 <p>鹤观的权力结构很简单：<strong>萨满—祭司</strong>。这个位置<strong>世袭</strong>，而且只有他们一脉掌握<strong>石根文字</strong>。</p>
@@ -945,23 +1048,28 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <blockquote><p>在新一年来临的祭典上，萨满以无辜者的鲜血唤来了雷之魔鸟…<strong>如往年一样</strong>鸣叫着诵出神谕。</p></blockquote>
 <p>&quot;<strong>如往年一样</strong>&quot;——这五个字最要命。它说明这不是哪一年的意外，这是<strong>惯例</strong>。每年&quot;新一年来临的祭典&quot;，都要有一个人被推上去。</p>
 <p>而另一边呢？</p>
+<p><strong>雷鸟从来没有领过情。</strong> 它年年被血唤醒，年年不屑一顾。</p>
+<p><strong>一边在献人，一边在嫌烦。两边做的事，从头到尾没有对上过。</strong></p>
 <hr>
 <h3>六、这套规矩的本质</h3>
 <p>还有一层更冷的真相：<strong>栖木前的供奉，其实根本不是献祭。</strong></p>
 <p>用羽毛净化异物——那才是栖木真正的作用。<strong>是仪式，不是交易。</strong></p>
 <p>也就是说，这座岛上其实有两套东西：</p>
 <div class='tw'><table><thead><tr><th>一套是&quot;技术&quot;</th><th>一套是&quot;解释&quot;</th></tr></thead><tbody><tr><td>用羽毛净化异物</td><td>&quot;神要我们的东西&quot;</td></tr><tr><td>栖木、木簧笛、石根文字</td><td>&quot;血祭能换来护佑&quot;</td></tr><tr><td>真的有用</td><td>全是误读</td></tr></tbody></table></div>
+<p><strong>技术是真的，解释是编的。而编出来的那套，管着所有人的命。</strong></p>
 <hr>
 <h3>七、串世界观：这一段补上了哪几块砖</h3>
 <div class='tw'><table><thead><tr><th>锚点</th><th>为什么重要</th></tr></thead><tbody><tr><td><strong>雾不是神迹，是一次&quot;天气事故&quot;</strong></td><td>天上掉东西 → 雾涌出；雷鸟只是能驱雾，不是造雾的</td></tr><tr><td><strong>岛上有比雷鸟更早的文明</strong></td><td>知比山六幅壁画（日月星辰、无雷鸟）——<strong>先有人，后有神</strong></td></tr><tr><td><strong>信仰可以建立在一次误读上</strong></td><td>&quot;雾是结界&quot;→&quot;它在保护我们&quot;→&quot;它要血&quot;→年年献人</td></tr><tr><td><strong>祭司垄断文字</strong></td><td>石根文字只有祭司一脉会，解释权就是权力</td></tr><tr><td><strong>&quot;如往年一样&quot;</strong></td><td>制度的自我复制：没人记得为什么，只记得&quot;一直这样&quot;</td></tr></tbody></table></div>
 <hr>
 <h3>这一天的总结</h3>
+<p><strong>鹤观的第一天，讲的是那条规矩的来历：这座岛在鸣神岛南面，终年浓雾遮住日月，岛民按雷声计年，外人进不来——不是有人拦，是雾不接纳；岛民自己也不敢出去，他们相信雾外是寂海，离开雾灵魂会迷失。可雾其实不是一直有的：雷鸟的记忆说，先有一些&quot;奇怪的物体&quot;从天上掉下来，其中一块落在这座岛，天空清了一阵，然后雾才涌出来。岛民给了它一个能看懂的解释——雾是雷鸟布下的结界，是庇护。这是第一次误读。而时间顺序摆在这里：知比山有六幅壁画，画的是日月星辰，没有雷鸟，说明雷鸟来之前这岛已经有文明了，会用石根文字、会做木簧笛、会在栖木前供奉。然后来了一只鸟，落在菅名山，被当成守护神；官方对它的定性只有两个字，魔物，&quot;人的崇拜于之有若敝屣&quot;。有了雾、有了鸟、有了&quot;它在保护我们&quot;这个前提，下一步就顺理成章：它保护我们，我们就得给它东西——于是萨满以血祭祈求护佑，&quot;如往年一样&quot;，年年有人被推上去。而雷鸟从来没领过情。更冷的一层是：栖木前的供奉根本不是献祭，用羽毛净化异物才是它真正的作用——技术是真的，解释是编的，而编出来的那套，管着所有人的命。</strong></p>
 <hr>
-<h2 id='d2'>第 2 天：一个孩子给神取了名字</h2>
+<h2 id='p005-d2'>第 2 天：一个孩子给神取了名字</h2>
 <h3>一、逢岳之野</h3>
 <p>鹤观有一座山叫<strong>菅名山</strong>，鸟落在那里。</p>
 <p>山下有一片野地，叫<strong>逢岳之野</strong>。</p>
 <p>那天有个孩子在那儿。他叫<strong>阿瑠</strong>，是祭司家的儿子。他不怕那只鸟。</p>
+<p><strong>整座岛上，只有他不怕。</strong></p>
 <p>别人看见的是&quot;雷之魔鸟&quot;——云会黑，电会落，山会响。他看见的是一只很大的、会停在岩石上的鸟，羽毛上有光。</p>
 <p>他走近了。她没有赶他走。</p>
 <hr>
@@ -970,13 +1078,16 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>用的是<strong>石根文字</strong>——只有祭司一脉才会写的字。</p>
 <p>他写下的名字是「<strong>菅名卡帕奇莉</strong>」。</p>
 <p>注音的意思是：<strong>雷霆的大鹫。</strong></p>
+<p><strong>一个孩子，给一座岛的神，起了个名字。</strong></p>
 <p>这件事在别的地方也许不算什么。可在一个&quot;神要什么我们就给什么&quot;的岛上，<strong>给神取名，等于把神拉到了可以说话的距离</strong>——她不再只是天上打雷的东西，她成了一个&quot;你&quot;。</p>
 <hr>
 <h3>三、她要的东西</h3>
 <p>那么她要什么？</p>
+<p><strong>她要的是这个孩子。</strong></p>
 <p>不是他的血，不是他的命——是他的<strong>声音</strong>。</p>
 <p>阿瑠爱唱歌。岛上的人后来记得的，就是这件事：那个孩子在山上唱歌，鸟停在一旁听。</p>
 <p>雷鸟的羽毛，后来成了<strong>木簧笛</strong>的原型。也就是说，这座岛上最神圣的乐器，本来就是<strong>她的东西</strong>——她身上掉下来的一根羽毛，被做成了能吹出声音的样子。</p>
+<p><strong>她给的从来不是庇护，是羽毛；她想要的从来不是供奉，是那首歌。</strong></p>
 <p>（这一点，当时岛上没有一个人知道。）</p>
 <hr>
 <h3>四、大人们的读法</h3>
@@ -993,12 +1104,14 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>祭典那天，茂知祭场。</p>
 <p>金杯里有血。血是活人的血——这是&quot;新一年来临的祭典&quot;的规矩，<strong>如往年一样</strong>。</p>
 <p>而那一年的祭品，是祭司的儿子。</p>
+<p><strong>把他推上去的那个人，是他的父亲。</strong></p>
 <p>后来写这件事的人，用的是一句很平静的话：</p>
 <blockquote><p>少年以自己的牺牲为奉献，<strong>自愿</strong>接受骨血分离的摧残。</p></blockquote>
 <p>自愿。这两个字最难受——<strong>他不是被绑上去的，他是自己走上去的。</strong></p>
 <hr>
 <h3>六、她回来的时候</h3>
 <p>雷鸟回来的时候，祭坛上已经没有那个孩子了，只有血。</p>
+<p><strong>她不知道发生了什么。</strong></p>
 <p>那句话后来是这么写的：</p>
 <blockquote><p><strong>雷鸟从未明晓</strong>的事实是，少年以自己的牺牲为奉献……</p></blockquote>
 <p>她只知道一件事：她来听歌，歌没有了，人也没有了。</p>
@@ -1006,29 +1119,36 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>她<strong>毁掉了这座岛</strong>。</p>
 <p>然后她下了那个诅咒：</p>
 <blockquote><p>直到我再度听见那个「阿瑠」的歌声，这片土地都将遭受永远的劫难。</p></blockquote>
+<p><strong>这是一个&quot;条件式&quot;的诅咒。</strong> 她没有说&quot;永远不原谅&quot;，她说的是&quot;<strong>直到我再听见</strong>&quot;。</p>
+<p><strong>她把解咒的钥匙，留在了那首歌上。</strong></p>
 <hr>
 <h3>七、串世界观：这一段补上了哪几块砖</h3>
 <div class='tw'><table><thead><tr><th>锚点</th><th>为什么重要</th></tr></thead><tbody><tr><td><strong>神与人的关系，可以只是一首歌</strong></td><td>她要的不是祭品，是阿瑠的声音——整场悲剧的根，就在这个错位上</td></tr><tr><td><strong>羽毛是&quot;她的东西&quot;</strong></td><td>木簧笛的原型是雷鸟羽毛——岛上最神圣的器物，本来就是她给的</td></tr><tr><td><strong>&quot;自愿&quot;让悲剧更重</strong></td><td>阿瑠自己走上去的，因为他相信自己在救人</td></tr><tr><td><strong>诅咒是有条件的</strong></td><td>&quot;直到我再度听见那个歌声&quot;——她留了后路，只是没人会唱了</td></tr><tr><td><strong>神也会不知道</strong></td><td>雷鸟从头到尾不知道人祭这回事；&quot;从未明晓&quot;四个字，是这一篇的判词</td></tr></tbody></table></div>
 <hr>
 <h3>这一天的总结</h3>
+<p><strong>鹤观的第二天，讲的是一个孩子和一只鸟：那只鸟落在菅名山，山下逢岳之野有个叫阿瑠的孩子，他是全岛唯一不怕她的人；他用只有祭司才会的石根文字给她取了名字——「菅名卡帕奇莉」，意思是&quot;雷霆的大鹫&quot;。她想要的从来不是血，是这个孩子的声音：他爱唱歌，她停下来听；她身上掉下来的羽毛，后来成了岛上最神圣的乐器木簧笛的原型。可大人们看见的是另一件事——&quot;神亲近这个孩子&quot;，在这套规矩里只有一个解释：&quot;神要他&quot;。于是这个孩子被这套解释选中了，而他自己也信了，他以为&quot;我这样的孩子能令雷电平息&quot;。祭典那天，茂知祭场的金杯里盛着活人的血，被推上去的是祭司的儿子；把他推上去的，是他的父亲。记录这件事的人写的是&quot;少年以自己的牺牲为奉献，自愿接受骨血分离的摧残&quot;——他不是被绑上去的，他是自己走上去的。雷鸟回来时，祭坛上只剩血。她不知道发生了什么——&quot;雷鸟从未明晓&quot;。她毁掉了这座岛，然后下了一个有条件的诅咒：直到我再度听见那个阿瑠的歌声，这片土地都将遭受永远的劫难。她把钥匙留在了那首歌上。</strong></p>
 <hr>
-<h2 id='d3'>第 3 天：这座岛在过同一场祭典</h2>
+<h2 id='p005-d3'>第 3 天：这座岛在过同一场祭典</h2>
 <h3>一、岛毁了，可它还在过那一天</h3>
 <p>雷鸟毁掉鹤观之后，这座岛理论上就完了。</p>
+<p><strong>但它没有停。</strong></p>
 <p>墨田后来是这么描述的：</p>
 <blockquote><p>鹤观已经毁灭了，但其中的人与时间，却在以<strong>异常的速度回放</strong>，就像&quot;幽灵&quot;一样。</p></blockquote>
 <p>阿釜说得更直白：</p>
 <blockquote><p>是鹤观<strong>最后一次祭典</strong>，但是时间的流逝是错误的…然后，再次循环。</p></blockquote>
 <p>也就是说：这座岛被卡在了<strong>最后那场祭典</strong>上——祭典办完，雷暴落下，一切重置，然后再办一次。</p>
+<p><strong>官方只锁定了&quot;最后一次祭典&quot;这一段，以雷暴为界重置；没有给&quot;几天&quot;这种数字。</strong>（&quot;重复三天&quot;是玩家传的说法，别当设定。）</p>
 <hr>
 <h3>二、重播的人，是&quot;现象&quot;</h3>
 <p>最要紧的一层在这里：岛上的村民，<strong>不是活人，也不是鬼</strong>。</p>
 <p>他们是<strong>&quot;现象的回放&quot;</strong>。</p>
 <p>具体表现是：</p>
 <ul><li>他们<strong>看不见外来者</strong>。旅行者站在他们面前，他们照旧说自己的台词、做自己的事；</li><li>他们说的话、做的事，<strong>永远是同一套</strong>——音上永远在催场，阿久永远崴了脚，牧梨永远在羡慕阿瑠，左世永远想走；</li><li>你打断不了他们，也帮不了他们。<strong>他们不是&quot;人&quot;，是一段被反复播放的录像。</strong></li></ul>
+<p><strong>一场祭典，被按在循环里放了几千年。</strong></p>
 <hr>
 <h3>三、只有一个人记得</h3>
 <p>全岛只有一个人是&quot;清醒&quot;的。</p>
+<p><strong>阿瑠。</strong></p>
 <p>他自己是这么说的：</p>
 <blockquote><p>打雷结束以后，事情又会变回原来那样。<strong>我会重新醒来</strong>，然后所有人又在做一样的事情。</p></blockquote>
 <p>他不是回放，他是<strong>记得的那个人</strong>。</p>
@@ -1042,6 +1162,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>旅行者在岛上还会遇到另一批存在——<strong>亡魂</strong>。</p>
 <p>它们和&quot;回放&quot;完全是两回事：</p>
 <div class='tw'><table><thead><tr><th></th><th><strong>回放</strong>（村民）</th><th><strong>亡魂</strong></th></tr></thead><tbody><tr><td>看得见旅行者吗</td><td>看不见</td><td><strong>看得见</strong>，还会主动搭话</td></tr><tr><td>知道自己是什么</td><td>不知道，只是在重演</td><td><strong>知道</strong>自己已经死了</td></tr><tr><td>会说话吗</td><td>只有那几句，永远一样</td><td>会聊天、会求你、会开玩笑</td></tr><tr><td>想走吗</td><td>没有&quot;想&quot;这回事</td><td><strong>想走，但走不掉</strong></td></tr><tr><td>谁</td><td>又、左世、牧梨、阿久、音上、古代阿釜</td><td>岻伽、知世、伊部、蛎罗、音乃、木户与木奈、阿部、宇奈</td></tr></tbody></table></div>
+<p><strong>这一层分清楚，鹤观就通了：</strong></p>
 <ul><li><strong>回放</strong>是这座岛的&quot;录像带&quot;；</li><li><strong>亡魂</strong>是<strong>被卡在录像带里的真人</strong>。</li></ul>
 <hr>
 <h3>五、他们为什么走不掉</h3>
@@ -1052,57 +1173,71 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <blockquote><p>往月亮去的银璨璨的船呀，不是为你预备的哟…</p></blockquote>
 <p>那艘船要去的地方，叫&quot;<strong>月之金屋</strong>&quot;。<strong>船要等人齐了才开。</strong></p>
 <p>所以那些亡魂就在岛上待着，各自守着一件小事：找哥哥的宝藏、点满雷石、找一枚护身符、骗人去挖坟、躲起来等人来找、给奶奶采一朵花……</p>
+<p><strong>每个鬼都有一件没做完的小事。</strong> 做完了，才肯上船。</p>
 <p>（这些事，明天一件一件讲。）</p>
 <hr>
 <h3>六、连外来者的记忆也会被雾冲淡</h3>
 <p>还有一条很狠的设定：<strong>外来者的记忆，会被雾冲淡。</strong></p>
 <p>也就是说，哪怕你上岛看清楚了这一切，离开之后，你也会慢慢忘掉。</p>
 <p>所以这座岛上的真相，一直只靠三样东西传下来：<strong>羽毛</strong>（能看见过去）、<strong>罗尔德的日志</strong>、<strong>阿釜的家族记忆</strong>。</p>
+<p><strong>人记不住的东西，得靠物件记。</strong></p>
 <hr>
 <h3>七、串世界观：这一段补上了哪几块砖</h3>
 <div class='tw'><table><thead><tr><th>锚点</th><th>为什么重要</th></tr></thead><tbody><tr><td><strong>时间可以被&quot;卡住&quot;</strong></td><td>不是回到过去，是某一段被反复播放——鹤观是提瓦特最典型的一例</td></tr><tr><td><strong>&quot;回放&quot;不是鬼</strong></td><td>村民是现象的重演，看不见活人；这跟亡魂是两套东西</td></tr><tr><td><strong>诅咒可以是很具体的惩罚</strong></td><td>&quot;永远的劫难&quot;落地成了&quot;亡魂不得转生&quot;</td></tr><tr><td><strong>只有一个人记得</strong></td><td>阿瑠是全岛唯一的记忆载体——<strong>记忆成了刑具</strong></td></tr><tr><td><strong>记忆会被雾冲淡</strong></td><td>外来者也会忘；所以真相只能靠羽毛、日志、家族传下来</td></tr></tbody></table></div>
 <hr>
 <h3>这一天的总结</h3>
+<p><strong>鹤观的第三天，讲的是这座岛被&quot;卡住&quot;之后的样子：雷鸟毁岛之后，鹤观没有停——墨田说这里的人与时间在以异常的速度&quot;回放&quot;，阿釜说这是&quot;最后一次祭典，但时间的流逝是错误的，然后再次循环&quot;；官方只锁了&quot;最后一次祭典&quot;这一段，用雷暴做重置，没有给&quot;几天&quot;这种数字。岛上的人分两种：一种是村民，他们是&quot;现象的回放&quot;，看不见外来者、永远说着同一套台词、打断不了也帮不了；另一种是亡魂，他们看得见你、知道自己死了、会求你，但走不掉——因为雷鸟那句&quot;永远的劫难&quot;落在地上，就是&quot;亡魂不得转生&quot;。于是岛上多了一个岗位：金色船工，只载亡魂，等人齐了开船去&quot;月之金屋&quot;，而每个鬼都守着一件没做完的小事。全岛只有一个清醒的人——阿瑠，他每次都会重新醒来，记得几千遍同一场祭典，问他几岁，他说&quot;几千吧！具体记不清&quot;，因为他按雷声计年。而外来者的记忆会被雾冲淡，所以真相只能靠羽毛、日志和家族的记忆传下来。</strong></p>
 <hr>
-<h2 id='d4'>第 4 天：九个走不掉的鬼</h2>
+<h2 id='p005-d4'>第 4 天：九个走不掉的鬼</h2>
 <h3>一、先说一句</h3>
 <p>这一篇最奇怪的一点是：<strong>岛上活人不会跟你说话，鬼才会。</strong></p>
 <p>村民是&quot;回放&quot;，你说什么他们都听不见。反倒是那些亡魂——他们看得见你、认得出你是外人、会走过来求你办事。</p>
+<p><strong>一座岛，死人在招待客人。</strong></p>
 <p>他们有九个（加上船工算十个），每人守着一件小事。</p>
 <hr>
 <h3>二、找东西的四个</h3>
+<p><strong>岻伽</strong>——寻宝的人。</p>
 <p>他要找的是<strong>哥哥的宝藏</strong>。哥哥当年渡海走了，人没回来，只把东西藏在一只海螺里。岻伽找了很多年，找到的时候说的是这句：</p>
 <blockquote><p>我一定会化成点点的光，回来寻找你的…</p></blockquote>
 <p>箱子开了，他也就松了。<strong>他要的不是财宝，是哥哥留给他的那句话。</strong></p>
+<p><strong>伊部</strong>——钓鱼的人。</p>
 <p>他的未婚妻叫<strong>牧梨</strong>，是岛上那个总在羡慕阿瑠的女孩。伊部把她送的<strong>护身符</strong>弄丢了，一直不敢走。</p>
 <p>他就在海边坐着，一遍一遍地钓。<strong>护身符最后真的被他钓回来了。</strong></p>
 <p>他走的时候说：</p>
 <blockquote><p>金的土地，梦的土地…我们会在睡梦中再见。</p></blockquote>
+<p><strong>木户和木奈</strong>——一对双胞胎。</p>
 <p>他们要&quot;雾海外的花&quot;，因为<strong>宇奈婆婆</strong>记性坏了，只记得花好看。两个孩子半夜跑出去摘，回来时口袋是空的——<strong>鹤观有雾，雾外面没有花能带进来。</strong></p>
 <p>他们最后留了一个<strong>香包</strong>，托船工带给婆婆。</p>
+<p><strong>阿部</strong>——守着蘑菇园的人。</p>
 <p>他跟宇奈打过一个赌：岛外一定有别的蘑菇。他守着那片园子等证据。</p>
 <p>后来他看见了<strong>慕风蘑菇</strong>（蒙德来的那种），问了一句很轻的话：</p>
 <blockquote><p>它们也凝结着人的记忆吗…？</p></blockquote>
 <hr>
 <h3>三、等人的两个</h3>
+<p><strong>宇奈</strong>——奶奶。</p>
 <p>她等两个孙子。她的丈夫当年也渡过海，<strong>但&quot;先祖的船拒绝了他&quot;</strong>——所以他没走成，也没回来。</p>
 <p>她一直坐在那儿等，等得连孙子的脸都记不清了。收到香包之后，她说：</p>
 <blockquote><p>银璨璨的柏树林…请你引我去那边吧。</p></blockquote>
+<p><strong>音乃</strong>——捉迷藏的少女。</p>
 <p>她只想有人陪她玩。你陪她躲了<strong>五次</strong>，每找到她一次，她就笑一次。</p>
 <p>最后一次找到她，她说的不是&quot;你输了&quot;，是：</p>
 <blockquote><p>再也不会孤单一个人了，真好呀…</p></blockquote>
 <hr>
 <h3>四、求原谅的一个</h3>
+<p><strong>知世</strong>——最虔诚的那个人。</p>
 <p>他生前是主张&quot;净化&quot;的：谁沾了不干净的东西，就给<strong>三天水与饭食</strong>，然后<strong>流放雾海之外</strong>。他敌视过左世，因为左世想离岛。</p>
 <p>他死后一直在做一件事：<strong>点雷石</strong>。逢岳之野那些雷石，一块一块点亮，想靠这个读到雷鸟的旨意。</p>
 <p>因为他心里有一个问题：</p>
 <blockquote><p>雷鸟大人…<strong>抛弃了我吗</strong>…</p></blockquote>
+<p><strong>一个一辈子替神执行规矩的人，死后最怕的是神不要他了。</strong></p>
 <hr>
 <h3>五、纯粹胡闹的一个</h3>
+<p><strong>蛎罗</strong>——岛上唯一一个笑着走的。</p>
 <p>他老婆<strong>阿雀</strong>已经死了。他编了一整套惨事骗旅行者，让你去挖坟——<strong>挖到一半他才哈哈大笑，说这是恶作剧。</strong></p>
 <p>为什么？因为阿雀生前喜欢看他胡闹。</p>
 <p>他走的时候说的是：</p>
 <blockquote><p>为了完成阿雀的愿望…我做的还不错吧？</p></blockquote>
+<p><strong>九个人里，只有他是玩着走的。</strong></p>
 <hr>
 <h3>六、船工</h3>
 <p>最后是<strong>船工</strong>。</p>
@@ -1110,30 +1245,38 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>人齐之后，他载着这一船人走，去的地方叫&quot;<strong>月之金屋</strong>&quot;。</p>
 <p>他对活人（也就是你）说过的唯一一句提醒是：</p>
 <blockquote><p>往月亮去的银璨璨的船呀，<strong>不是为你预备的</strong>哟…</p></blockquote>
+<p><strong>船开了。岛上就安静了。</strong></p>
 <hr>
 <h3>七、串世界观：这一段补上了哪几块砖</h3>
 <div class='tw'><table><thead><tr><th>锚点</th><th>为什么重要</th></tr></thead><tbody><tr><td><strong>亡魂卡住的原因不是&quot;怨&quot;，是&quot;没做完&quot;</strong></td><td>九个人没有一个是来报仇的，全都是有一件小事没办完</td></tr><tr><td><strong>&quot;信物&quot;是这个世界的通用语言</strong></td><td>海螺、护身符、香包、花、蘑菇——东西替人记事</td></tr><tr><td><strong>规矩的执行者也会怕</strong></td><td>知世一辈子替神执法，死后只想知道神还要不要他</td></tr><tr><td><strong>死亡在提瓦特不是终点，是&quot;待办&quot;</strong></td><td>船、金屋、渡魂——这是一套完整的死后流程</td></tr><tr><td><strong>有人只是想在走之前再玩一次</strong></td><td>蛎罗是这一篇唯一的笑点，也是最人性的一个</td></tr></tbody></table></div>
 <hr>
 <h3>这一天的总结</h3>
+<p><strong>鹤观的第四天，讲的是岛上九个走不掉的鬼：岻伽找哥哥藏在海螺里的&quot;宝藏&quot;，找到后说&quot;我一定会化成点点的光，回来寻找你的&quot;；伊部把未婚妻牧梨的护身符弄丢了，在海边一遍遍钓，最后真的钓了回来，说&quot;金的土地，梦的土地…我们会在睡梦中再见&quot;；木户和木奈要给记性坏掉的宇奈婆婆采&quot;雾海外的花&quot;，半夜跑出去，口袋永远是空的，只留下一个托船工转交的香包；阿部守着蘑菇园，跟宇奈打赌岛外有别的蘑菇，见到慕风蘑菇时问&quot;它们也凝结着人的记忆吗&quot;；宇奈等两个孙子，等得记不清脸，她的丈夫当年被&quot;先祖的船拒绝&quot;，她说&quot;银璨璨的柏树林…请你引我去那边吧&quot;；音乃只想有人陪她捉迷藏，躲了五次之后说&quot;再也不会孤单一个人了，真好呀&quot;；知世一辈子替神执行&quot;流放&quot;的规矩，死后一块一块点雷石，只想知道&quot;雷鸟大人…抛弃了我吗&quot;；蛎罗编惨事骗人挖坟，只为逗人一笑，因为阿雀生前爱看他胡闹，他笑着走，说&quot;为了完成阿雀的愿望…我做的还不错吧&quot;。最后是金色的船工，等人齐了，载着这一船人往&quot;月之金屋&quot;去——他说&quot;往月亮去的银璨璨的船呀，不是为你预备的哟&quot;。船开了，岛上安静了。</strong></p>
 <hr>
-<h2 id='d5'>第 5 天：把歌唱给那只鸟听</h2>
+<h2 id='p005-d5'>第 5 天：把歌唱给那只鸟听</h2>
 <h3>一、三根羽毛</h3>
 <p>鹤观的关键道具是「<strong>奇特的羽毛</strong>」。</p>
 <p>它来自清籁岛<strong>天云峠</strong>那只雷音权现。带在身上，能<strong>看见过去</strong>——把羽毛举起来，眼前就会出现这段地方当年发生过的事。</p>
 <p>旅行者在岛上用了三根。三根羽毛给出三段记忆，其中两段，把整座岛相信了几千年的东西全部推翻了：</p>
 <div class='tw'><table><thead><tr><th>岛民相信的</th><th>羽毛给的答案</th></tr></thead><tbody><tr><td>雾是雷鸟布下的结界</td><td><strong>雾不是她放的</strong>——先有东西从天上掉下来，雾才涌出来</td></tr><tr><td>雷鸟要祭品</td><td><strong>她一直记得那个孩子</strong>——她记得阿瑠</td></tr></tbody></table></div>
+<p><strong>三千年，全岛拜错了。</strong></p>
 <p>而那只鸟，从头到尾没有解释过一次。它只是落在山上，等人唱歌。</p>
 <hr>
 <h3>二、一个外人算的账</h3>
 <p>把这笔账算清的，是一个写小说的外乡人。</p>
+<p><strong>墨田</strong>说的那句话，是整条任务线的判词：</p>
 <blockquote><p>祭司和阿瑠以为雷鸟青睐阿瑠，是想要特别的奉献，<strong>但雷鸟其实只是喜欢阿瑠</strong>。</p></blockquote>
+<p><strong>这座岛几千年的悲剧，一句话就说完了：</strong></p>
 <ul><li>神喜欢一个孩子；</li><li>大人把&quot;喜欢&quot;读成了&quot;要&quot;；</li><li>孩子信了，自己走上去；</li><li>神回来只看见血。</li></ul>
+<p><strong>没有任何一个环节是恶意的。</strong> 每一个环节都是&quot;为了大家好&quot;。</p>
 <hr>
 <h3>三、砸栖木是个笨办法</h3>
 <p>旅行者试过硬来。</p>
 <p>岛上有三处<strong>栖木</strong>，是祭典的关键。旅行者把它们破坏了，想让这场祭典办不成。</p>
 <p>结果更糟：</p>
 <ul><li>天上落下<strong>血色的雷暴</strong>；</li><li><strong>阿瑠发了火</strong>。</li></ul>
+<p><strong>因为循环不是靠破坏能解的。</strong> 你把祭典砸了，雷暴照样落下，第二天一切重来——只是这一次，连那点&quot;仪式&quot;都不剩了。</p>
+<p><strong>硬来，只是让同一个下午更难看一点。</strong></p>
 <hr>
 <h3>四、真正的解法：履约</h3>
 <p>回头去看那句诅咒：</p>
@@ -1144,6 +1287,8 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <ol><li><strong>羽毛承载着雷鸟的力量</strong>，可以维系阿瑠离开鹤观之后的存在；</li><li>带他去<strong>清籁岛的天云峠</strong>——那是雷鸟最后待过的地方；</li><li>他<strong>唱歌</strong>；</li><li>羽毛送回<strong>菅名山的祭坛</strong>。</li></ol>
 <p>然后，事情就成了：</p>
 <ul><li><strong>栖木复苏</strong>；</li><li><strong>雾散了</strong>；</li><li><strong>循环停了</strong>。</li></ul>
+<p><strong>几千年的劫难，解在一支歌上。</strong></p>
+<p><strong>因为诅咒要的从来不是赔偿，是履约。</strong></p>
 <hr>
 <h3>五、那只鸟的下场</h3>
 <p>雷鸟后来的事，记在稻妻的别处。</p>
@@ -1151,23 +1296,32 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>它死后留下的东西，叫<strong>雷音权现</strong>——官方的定义是&quot;<strong>异常雷元素生命</strong>&quot;，由<strong>纯粹的悔恨</strong>驱动。菅名山祭坛有一只，天云峠也有一只。</p>
 <p>（这里要小心：<strong>官方没有说雷音权现就是雷鸟本体</strong>，只说它是&quot;由悔恨驱动&quot;的东西。岛上那只和雷鸟有关，是角色的推测。）</p>
 <p>它留下的力量太大，所以后来建了<strong>浅濑神社</strong>压着。清籁岛的雷暴、越石村的废弃、阿釜一家的迁徙——都是这件事的余波。</p>
+<p><strong>一只鸟死了，一座岛还替它疼了几百年。</strong></p>
 <hr>
 <h3>六、留下来的人</h3>
+<p><strong>阿瑠</strong>没有&quot;死&quot;这个说法。</p>
 <p>他说自己留在菅名山&quot;<strong>休息</strong>&quot;，还说<strong>自己有一部分在羽毛里</strong>，请旅行者把羽毛带走——带着他去别的地方。</p>
+<p><strong>他最后做的事，是让一个外乡人把他的歌带出这座岛。</strong></p>
+<p><strong>墨田</strong>封了笔，说要去旅行：</p>
 <blockquote><p>我要生活、学习、旅行、冒险，从中提炼故事。</p></blockquote>
 <p>他邀<strong>阿釜</strong>同行。阿釜是鹤观遗民的后代——他的祖先，当年就是因为献祭了阿瑠才逃出去的。</p>
+<p><strong>冒险家罗尔德</strong>的日志里留着一句：</p>
 <blockquote><p>希望那孩子能收到。</p></blockquote>
 <hr>
 <h3>七、串世界观：这一段补上了哪几块砖</h3>
 <div class='tw'><table><thead><tr><th>锚点</th><th>为什么重要</th></tr></thead><tbody><tr><td><strong>神迹可以被证伪</strong></td><td>羽毛一照，三千年的&quot;结界&quot;变成一次坠物事故</td></tr><tr><td><strong>诅咒是合同，不是情绪</strong></td><td>&quot;直到我再度听见&quot;——条件成立，劫难就解</td></tr><tr><td><strong>解咒靠履约，不靠战斗</strong></td><td>破坏栖木只会引来血色雷暴；唱歌才行</td></tr><tr><td><strong>记忆可以寄存在物件上</strong></td><td>羽毛能看见过去，也能让人&quot;部分地&quot;留在世上</td></tr><tr><td><strong>外人有时比本地人更适合收尾</strong></td><td>墨田算清了账，旅行者带走了歌</td></tr></tbody></table></div>
 <hr>
 <h3>这一篇的总结</h3>
+<p><strong>《鹤观》五天讲完，其实讲的是一个&quot;读错了&quot;的故事：这座岛在鸣神岛南面，终年浓雾遮住日月，岛民按雷声计年，外人进不来，因为他们相信雾是雷鸟布下的保护结界；可雾其实是一次坠物之后才涌出来的，雷鸟只是能驱雾、也懒得管。岛民把这份&quot;不管&quot;读成了庇护，又把庇护读成了&quot;它要我们的东西&quot;，于是萨满—祭司一脉年年以活人献祭，&quot;如往年一样&quot;，而雷鸟从来没领过情。后来岛上来了一个孩子，叫阿瑠，他不怕那只鸟，还用只有祭司才会的石根文字给它取了名字——「菅名卡帕奇莉」，意思是&quot;雷霆的大鹫&quot;；她要的从来不是血，是这个孩子唱歌给她听。可大人们看见&quot;神亲近他&quot;，就认定&quot;神要他&quot;，阿瑠自己也信了，他以为&quot;我这样的孩子能令雷电平息&quot;，于是祭典那天，他父亲亲手把他推上祭坛。雷鸟回来只看见血，它不知道发生了什么——&quot;雷鸟从未明晓&quot;——于是毁掉整座岛，下了一个有条件的诅咒：直到我再度听见那个阿瑠的歌声，这片土地都将遭受永远的劫难。岛从此卡在最后那场祭典里反复重播：村民只是&quot;现象的回放&quot;，看不见外来者；九个亡魂看得见人、走不掉，各自守着一件没做完的小事；只有阿瑠清醒，记得几千遍同一场祭典，问他几岁，他说&quot;几千吧，具体记不清&quot;。最后解开这一切的不是战斗，是履约——旅行者用羽毛把阿瑠带到清籁的天云峠唱歌，羽毛送回菅名山祭坛，栖木复苏、雾散、循环终止。而那只要听歌的鸟，早就在天云峠被雷神斩了，只留下一只由纯粹悔恨驱动的雷音权现。</strong> 这个故事最狠的一处，是它把&quot;信仰&quot;整个掀开给你看：<strong>没有神谕，没有显灵，只有一个人在雾里猜错了意思，然后所有人在这个错上活了几千年。</strong> 真正把这座岛救出来的，不是更强的力量，是<strong>一个外乡人把账算对了，然后按那句诅咒的字面意思，唱了一首歌</strong>。</p>
 <hr>
 <details><summary>考据与出处</summary><ul><li><strong>鹤观的地理、隔绝、以雷声计年、&quot;雾不接纳外人&quot;</strong>：《稻妻·地理》与《要求特别多的作家》对白。</li><li><strong>雾的来历</strong>（&quot;天上落下的奇怪物体&quot;→天空变清→雾涌出）：雷鸟的记忆，《日轮与菅名山》。<strong>&quot;那是寒天之钉&quot;是社区推断，不是原文。</strong></li><li><strong>知比山六幅壁画</strong>（日月星辰、无雷鸟）：《健忘大王历险记》与过场提示。</li><li><strong>雷鸟的定性</strong>（&quot;雷鸟终究是魔物，人的崇拜于之有若敝屣&quot;）：《如雷的盛怒·理之冠》。</li><li><strong>萨满—祭司世袭、掌石根文字</strong>：《如雷的盛怒》与任务对白。</li><li><strong>血祭原文</strong>（&quot;蒙昧的部落…以血祭祈求护佑&quot;&quot;在新一年来临的祭典上，萨满以无辜者的鲜血唤来了雷之魔鸟…如往年一样&quot;）：《如雷的盛怒·生之花》。</li><li><strong>栖木供奉的真实作用（用羽毛净化异物）</strong>：任务文本。</li></ul>
 <ul><li><strong>阿瑠在逢岳之野遇见雷鸟、用石根文字取名「菅名卡帕奇莉」（意为雷霆的大鹫）</strong>：《日轮与菅名山》的羽毛记忆与任务对白。</li><li><strong>雷鸟的羽毛是木簧笛的原型</strong>：任务对白与道具说明。</li><li><strong>「我这样的孩子能令雷电平息」、自愿献祭（少年以自己的牺牲为奉献，自愿接受骨血分离的摧残）、「雷鸟从未明晓」</strong>：《如雷的盛怒·时之沙》。</li><li><strong>雷鸟毁岛与那句条件式诅咒（直到我再度听见那个「阿瑠」的歌声…）</strong>：《雾海与树之祭》《日轮与菅名山》。</li></ul>
 <ul><li><strong>「异常的速度回放」（墨田）、「最后一次祭典…再次循环」（阿釜）、「我会重新醒来」（阿瑠）</strong>：《倾听木簧笛的八音曲》《雾海与树之祭》。</li><li><strong>村民 = 「现象的回放」、看不见外来者</strong>：同上。</li><li><strong>亡魂体系（9 位 + 船工）、「船要等人齐」、「月之金屋」</strong>：《摆渡人》隐藏线。</li><li><strong>外来者记忆被雾冲淡</strong>：《要求特别多的作家》《倾听木簧笛的八音曲》。</li><li><strong>阿瑠按雷声计年、「几千吧！具体记不清」</strong>：《要求特别多的作家》。</li></ul>
 <ul><li><strong>九位亡魂的委托与结局（岻伽／知世／伊部／蛎罗／音乃／木户木奈／阿部／宇奈）、船工与「月之金屋」</strong>：《摆渡人》隐藏线（鹤观第四天后解锁）。</li><li><strong>知世生前的主张（「三天水与饭食，流放雾海之外」）、宇奈丈夫「先祖的船拒绝了他」、木户木奈托船工转交香包</strong>：同上对白。</li></ul>
 <ul><li><strong>「奇特的羽毛」能看见过去、来自天云峠的雷音权现</strong>：道具说明与任务对白。</li><li><strong>破坏栖木引来血色雷暴、阿瑠发火</strong>：《雾海与树之祭》。</li><li><strong>解法：羽毛维系阿瑠离岛 → 清籁天云峠唱歌 → 羽毛回菅名山祭坛 → 栖木复苏、雾散</strong>：《日轮与菅名山》。</li><li><strong>雷神在天云峠斩雷鸟、浅濑神社压制其遗留力量</strong>：过场提示与《稻妻·地理》。</li><li><strong>雷音权现 = 「异常雷元素生命」，由纯粹的悔恨驱动（官方未点名其为雷鸟本体）</strong>：《雷音权现》图鉴。</li><li><strong>阿瑠「留在菅名山休息」「一部分在羽毛里」、墨田封笔去旅行、罗尔德日志「希望那孩子能收到」</strong>：《日轮与菅名山》《健忘大王历险记》。</li></ul>
+<p><strong>我的推断</strong>：①&quot;技术是真的、解释是编的&quot;这张对照表是我整理的，官方没有这样分栏；②&quot;雷鸟只听见了海的声音&quot;是修辞；③&quot;第一次误读/第二次误读&quot;的分层是我的读法。</p>
+<p><strong>查不到 / 有争议</strong>：①雾的成因官方只写&quot;奇怪的物体&quot;，落地的是什么<strong>没有定论</strong>；②雷鸟的级别官方只称&quot;魔物&quot;，<strong>没说是魔神或眷属</strong>；③祭品制度的细节（人选规则、人数）官方未写，只写&quot;如往年一样&quot;；④鹤观毁灭的绝对年代只说&quot;数千年前&quot;。</p>
+<p><strong>资料源</strong>：BWIKI 原文（<code>_资料\004-鹤观\A-*</code> 4 个任务全文本、<code>B-*</code> 18 页人物、<code>C-*</code> 约 30 页设定）+ <code>资料卡.md</code>。</p>
 <hr></details>
 <details><summary>名字与彩蛋</summary><ul><li><strong>鹤观</strong>（つるみ）：日式地名，&quot;鹤&quot;与&quot;观&quot;；岛的形状与雾，让人想到&quot;只可远观&quot;。</li><li><strong>菅名卡帕奇莉</strong>：阿瑠用<strong>石根文字</strong>给它取的名字，注音是&quot;<strong>雷霆的大鹫</strong>&quot;。一个孩子给神命名——这件事在本作里很少见。</li><li><strong>石根文字</strong>：只有祭司一脉掌握。<strong>识字就是权力</strong>，这一篇的悲剧有一半建立在这上面。</li><li><strong>木簧笛</strong>：原型是雷鸟的羽毛。所以&quot;笛声&quot;从一开始就与那只鸟有关——第 5 天会用到这一点。</li></ul>
 <hr></details>
@@ -1177,9 +1331,9 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <h1>神樱大祓</h1>
 <div class='mt' style='color:var(--muted);font-size:.86rem'>稻妻 · 鸣神岛（2.0 版本） | 全篇已写完（分 5 天）</div>
 <blockquote><p>区域：稻妻 · 鸣神岛 / 影向山（2.0 版本） · 建议分 <strong>5 天</strong>读 · 写作日期：2026-10-29（第 1 天）· 10-30（第 2–5 天）</p></blockquote>
-<div class='chips'><a class='chip' href='#d1'>第 1 天</a><a class='chip' href='#d2'>第 2 天</a><a class='chip' href='#d3'>第 3 天</a><a class='chip' href='#d4'>第 4 天</a><a class='chip' href='#d5'>第 5 天</a></div>
+<div class='chips'><a class='chip' href='#p006-d1'>第 1 天</a><a class='chip' href='#p006-d2'>第 2 天</a><a class='chip' href='#p006-d3'>第 3 天</a><a class='chip' href='#p006-d4'>第 4 天</a><a class='chip' href='#p006-d5'>第 5 天</a></div>
 <hr>
-<h2 id='d1'>第 1 天：一棵树替整片土地生病</h2>
+<h2 id='p006-d1'>第 1 天：一棵树替整片土地生病</h2>
 <h3>为什么讲这一段</h3>
 <p>上一篇《鹤观》讲的是<strong>用活人换平安</strong>——一套建立在误读上的规矩，年年杀一个人。</p>
 <p>这一篇讲的是另一种东西：<strong>一套真的有效的系统。</strong></p>
@@ -1190,10 +1344,12 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>大社顶上有一棵树，叫<strong>神樱</strong>。</p>
 <p>官方对它的介绍是这样的：</p>
 <blockquote><p>矗立在鸣神大社的顶端，眷顾着稻妻的神木，有着遍布稻妻的诸多的旁枝……稻妻人相信神樱会通过雷樱净化土地中的瘴晦，保护水土安定。</p></blockquote>
+<p><strong>&quot;净化土地中的瘴晦&quot;</strong>——这句话是整条故事线的地基。</p>
 <p>因为它意味着：<strong>这个世界是会脏的，而且脏东西需要有人处理。</strong></p>
 <p>处理的方式很特别。神樱不是自己去吸，它靠的是遍布全岛的<strong>雷樱</strong>——树的分枝。而《神樱大祓要略》里有一句话，把这件事说得很清楚：</p>
 <blockquote><p>雷樱之木，<strong>神樱之移枝</strong>。盖<strong>鸣神总灵之分灵</strong>，通大社之从社别龛。</p></blockquote>
 <p>&quot;移枝&quot;就是从主干上取下来、插到别处去活的枝条。</p>
+<p><strong>所以雷樱不是&quot;另一种树&quot;，它是神樱插在全岛各处的分身。</strong></p>
 <p>而&quot;鸣神总灵之分灵&quot;这五个字更重：<strong>雷樱里流着雷神的灵。</strong> 换句话说，这套系统不是自然长出来的——<strong>它是被设计出来的，设计者是神。</strong></p>
 <hr>
 <h3>二、污秽是什么</h3>
@@ -1201,10 +1357,12 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>花散里后来解释过：</p>
 <blockquote><p>在这片大地上总有伤病、苦痛、恶念……战争会带来更多的伤病、苦痛与恶念。而这些事物带来的<strong>污秽就会积累，对大地造成伤害</strong>。</p></blockquote>
 <p>注意，它不是单纯的&quot;脏&quot;。</p>
+<p><strong>它是情绪的沉淀</strong>：人受的苦、做过的恶、打过的仗，会留在地上，一层一层积起来，积到土地承受不了。</p>
 <p>还有一个细节，我觉得是整条线里最妙的设定——</p>
 <blockquote><p>这些妖物的形态，通常都会由<strong>时代的思念、记忆</strong>左右。</p></blockquote>
 <p>也就是说：<strong>污秽凝成的怪物，长什么样，取决于那个时代的人在怕什么。</strong></p>
 <p>所以今天被打出来的，全是<strong>落武者</strong>——战败的武士。因为稻妻在打仗，满岛的恐惧都是&quot;兵败而死的人&quot;。</p>
+<p><strong>这片土地的病，长得像它自己的记忆。</strong></p>
 <hr>
 <h3>三、树根与总库</h3>
 <p>雷樱的根把这些污秽吸走。吸进去之后，它叫<strong>瘴晦</strong>。</p>
@@ -1212,7 +1370,9 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>《要略》里的办法是&quot;<strong>垣瘴晦于界内，藏根瘤以避乡里</strong>&quot;：把瘴晦圈进结界里，把&quot;根瘤&quot;埋起来，别让乡里的人碰到。</p>
 <p>而五条最大的树根，会把大部分污秽往一个地方送：</p>
 <blockquote><p>它们所吸收的污秽，其实有很大一部分都传到了<strong>影向山深处的神樱</strong>当中。</p></blockquote>
+<p><strong>五处树根是支流，影向山底下的神樱是总库。</strong></p>
 <p>污秽在总库里越积越多，最后结成的东西，叫<strong>瘴晦瘤</strong>。</p>
+<p><strong>那是整片土地的病，结出的一个肿块。</strong></p>
 <hr>
 <h3>四、两套仪式</h3>
 <p>对付它有两套流程，名字很像，作用完全不同。</p>
@@ -1223,40 +1383,49 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <h3>五、这套系统要什么代价</h3>
 <p>《要略》里有一句话，看着很平常，其实是整篇的钥匙：</p>
 <blockquote><p><strong>须有祓祝，以息乱扰。</strong></p></blockquote>
+<p><strong>&quot;祓祝&quot;是人。</strong> 意思很直白：这套系统不能自动运转，<strong>必须一直有人来执行仪式</strong>。</p>
 <p>所以神樱的&quot;永恒&quot;不是它自己永恒——</p>
 <ul><li>它吸收污秽，代价是<strong>瘴晦积聚在根枝当中</strong>；</li><li>五百年前那场大灾之后，它<strong>几乎枯死</strong>；</li><li>但它仍然活着，因为<strong>&quot;仍然有人执行了大祓&quot;</strong>（花散里甚至不知道是谁）。</li></ul>
 <p>还有一句我特别喜欢的文案，说的是这座山的样子：</p>
 <blockquote><p><strong>影向山樱常盛，一如鸣神永恒。</strong></p></blockquote>
 <p>樱花本来是开几天就落的东西。<strong>这里说它&quot;常盛&quot;——不是因为它不会落，是因为每年都有人让它再开一次。</strong></p>
+<p><strong>这就是稻妻的&quot;永恒&quot;：不是不老，是有人在定期打扫。</strong></p>
 <hr>
 <h3>六、串世界观：这一段补上了哪几块砖</h3>
 <div class='tw'><table><thead><tr><th>锚点</th><th>为什么重要</th></tr></thead><tbody><tr><td><strong>土地会&quot;生病&quot;，而且病会积累</strong></td><td>伤病、苦痛、恶念沉淀成污秽——这是稻妻这套系统的前提</td></tr><tr><td><strong>神樱是&quot;基础设施&quot;</strong></td><td>主干在大社，枝插五处，根须向下吸、向上汇；它替全岛承担</td></tr><tr><td><strong>雷樱 = 移枝 = 鸣神总灵的分灵</strong></td><td>所以&quot;净化&quot;不是自然现象，是神设计的一套装置</td></tr><tr><td><strong>治标与治本</strong></td><td>小祓圈、 大祓清；前者保几年太平，后者要有人下到最深处</td></tr><tr><td><strong>永恒需要维护</strong></td><td>「须有祓祝，以息乱扰」——没有人，系统就停</td></tr></tbody></table></div>
 <hr>
 <h3>这一天的总结</h3>
+<p><strong>《神樱大祓》的第一天，讲的是这套系统的构造：鸣神大社顶上有一棵神樱，稻妻人相信它会通过遍布全岛的雷樱净化土地里的瘴晦；而《神樱大祓要略》把话说得更硬——「雷樱之木，神樱之移枝，盖鸣神总灵之分灵」，也就是说雷樱不是另一种树，它是神樱插在全岛的分身，里面流着雷神的灵。污秽是什么？是伤病、苦痛、恶念沉淀下来的东西，战争会让它成倍增加；它凝成的妖物，形态还由那个时代的记忆决定——所以今天全是落武者，因为稻妻在打仗。雷樱的根把污秽吸进来，圈进结界叫瘴晦，埋起来叫根瘤；而五条最大的根会把大部分污秽送到影向山深处的神樱，那里是总库，积多了就结成一个叫瘴晦瘤的东西。对付它有两套流程：小祓六十年一轮，把瘴晦圈进界内、埋起根瘤，换几年太平；大祓则要依&quot;眼口鼻舌足&quot;取五件镇物，破掉小祓的结界，再用大神咒除秽——一个是把垃圾扫进桶里盖上盖，一个是把垃圾运走。可这套系统有个前提，《要略》只用了七个字：「须有祓祝，以息乱扰」——必须一直有人来执行。所以神樱的永恒不是它自己永恒：它吸秽，代价是瘴晦积在根枝里；五百年前那场大灾之后它几乎枯死，却还是活着，因为仍然有人执行了大祓。影向山的樱花&quot;常盛一如鸣神永恒&quot;，不是因为它不会落，是因为每年都有人让它再开一次。</strong></p>
 <hr>
-<h2 id='d2'>第 2 天：一头白狐，留在岛上没走</h2>
+<h2 id='p006-d2'>第 2 天：一头白狐，留在岛上没走</h2>
 <h3>一、海变黑的那一年</h3>
 <p>五百年前，出了一件大事。</p>
 <p>稻妻的记载只用了两句：</p>
 <blockquote><p>魔物肆虐。<strong>连大海也变成了黑色。</strong></p></blockquote>
 <p>这叫<strong>漆黑灾厄</strong>。</p>
+<p><strong>雷电将军去了坎瑞亚</strong>——那一趟里，她的姐姐<strong>真</strong>死了。回来之后，她造了&quot;将军&quot;，把自己关进一心净土。</p>
+<p><strong>神明退场了，鸣神岛得自己撑住。</strong></p>
 <hr>
 <h3>二、一头白狐留了下来</h3>
 <p>撑住它的是一头白狐。</p>
 <p>她叫<strong>狐斋宫</strong>：白辰血脉的女儿、雷神麾下的白狐、自称&quot;斋宫&quot;，过去在一些地方被当作<strong>祭神</strong>供奉；她记得<strong>一千一百一十一首短歌</strong>。</p>
 <p>大灾来的时候，她做了一个选择。这个选择她自己写过：</p>
 <blockquote><p>天变地异之浩劫将至。此身须尽到<strong>御侧之人、生灵护主</strong>的义务……</p></blockquote>
+<p><strong>&quot;御侧之人&quot;是雷神，&quot;生灵&quot;是岛上的人。</strong> 她把自己安排在中间。</p>
 <p>她做了三件事：</p>
 <ol><li><strong>布下结界</strong>，护住鸣神岛；</li><li>把绀田村那处结界的<strong>钥匙交给绀田一族</strong>，并把&quot;看守&quot;这件事变成他们家的职责；</li><li><strong>把五百藏骗去躲起来。</strong></li></ol>
 <p>第三件事最像她。五百藏是妖狸之王，脾气大、爱斗法，真打起来必死。于是她编了一个谎：</p>
 <blockquote><p>无论发生什么事，<strong>都是我引诱你的法术</strong>。千万不要被骗、不要现身。</p></blockquote>
+<p><strong>用一个&quot;骗&quot;字，把一个人留在安全的地方等自己回来。</strong></p>
 <p>临别之前，她还给雷神留了一句话：</p>
 <blockquote><p><strong>不被蒙蔽、不受动摇，一直走在您所坚信的道路上。</strong></p></blockquote>
 <hr>
 <h3>三、她被吞没了</h3>
 <p>后来的事，记载里没有&quot;牺牲&quot;这种词。</p>
+<p><strong>她被灾厄吞没了。</strong></p>
 <p>留下的是她自己的话——那是《白辰之环》里的第一人称：</p>
 <blockquote><p><strong>我的白辰之血就任您挥洒吧。</strong></p><p>就请您将我<strong>永远明亮的记忆</strong>，归还给我热爱的这片土地吧。</p></blockquote>
+<p><strong>注意：这是&quot;请求&quot;，不是&quot;自愿献身&quot;。</strong> 她是被吞掉的；她只是在最后，请求把记忆还回去。</p>
 <p>（这两者的区别，后面会变得非常要紧。）</p>
 <hr>
 <h3>四、灾厄被斩落之后</h3>
@@ -1266,39 +1435,47 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>说话的这个人叫<strong>花散里</strong>。</p>
 <p>她是谁？</p>
 <blockquote><p>我…我「花散里」，是「<strong>狐斋宫</strong>」大人的记忆，<strong>凝聚而成的污秽</strong>。</p></blockquote>
+<p><strong>吞下狐斋宫的那场灾厄，把她的记忆吐了出来，混着污秽，长成了一个&quot;人&quot;。</strong></p>
 <p>而且她特别说明了一句：</p>
 <blockquote><p>我并不是她的眷属，<strong>倒不如说与此相反</strong>。</p></blockquote>
-<p>她的种族栏上写的，就是两个字：<strong>污秽</strong>。</p>
+<p><strong>不是转世，不是分身，不是眷属。</strong> 她的种族栏上写的，就是两个字：<strong>污秽</strong>。</p>
 <hr>
 <h3>五、这件事有多讽刺</h3>
 <p>想一想这个结构：</p>
 <ul><li>一头白狐为了护住这座岛，被黑暗吞掉；</li><li>黑暗被打散，成了地上的污秽；</li><li><strong>而她的记忆，成了那团污秽的一部分</strong>。</li></ul>
 <p>于是世上多了一个存在：<strong>她记得狐斋宫记得的一切，包括那一千一百一十一首短歌；但她自己，就是这座岛要清理的那种东西。</strong></p>
+<p><strong>负责打扫的人，是用垃圾做的。</strong></p>
 <hr>
 <h3>六、串世界观：这一段补上了哪几块砖</h3>
 <div class='tw'><table><thead><tr><th>锚点</th><th>为什么重要</th></tr></thead><tbody><tr><td><strong>神会退场，岛要自己撑</strong></td><td>雷神去了坎瑞亚、姐姐死了、她把自己关起来——留下的人只能自己做主</td></tr><tr><td><strong>&quot;守护&quot;可以是一件很具体的事</strong></td><td>布结界、交钥匙、骗一个人去躲着——不是喊口号</td></tr><tr><td><strong>灾厄不会消失，只会变成别的东西</strong></td><td>被斩落后成为&quot;炽烈的污秽&quot;，流进大地</td></tr><tr><td><strong>记忆可以是一种残留物</strong></td><td>花散里 = 狐斋宫的记忆＋污秽，这两样东西在同一团里</td></tr><tr><td><strong>&quot;请求&quot;不等于&quot;自愿&quot;</strong></td><td>她请求归还记忆，不等于她主动去死——这个区别决定了读者怎么看她</td></tr></tbody></table></div>
 <hr>
 <h3>这一天的总结</h3>
+<p><strong>《神樱大祓》的第二天，讲的是五百年前那场把海都染黑的漆黑灾厄：雷神去了坎瑞亚，姐姐真死在那里，她回来造了将军、把自己关进一心净土——神明退场，鸣神岛得自己撑住。撑住它的是一头白狐，狐斋宫，白辰血脉的女儿、雷神麾下的白狐，记得一千一百一十一首短歌。她布下结界护住全岛，把绀田村结界的钥匙交给绀田一族，还把妖狸之王五百藏骗去躲起来——「无论发生什么事，都是我引诱你的法术，千万不要被骗、不要现身」，用一个谎把一个人留在安全的地方等她回来；临别她给雷神留了一句「不被蒙蔽、不受动摇，一直走在您所坚信的道路上」。后来她被灾厄吞没了——记载里没有&quot;牺牲&quot;这个词，她只是在最后请求把记忆还给这片土地：「我的白辰之血就任您挥洒吧」「就请您将我永远明亮的记忆，归还给我热爱的这片土地吧」。灾厄被斩落，却没有被消化完：它作为炽烈的污秽流入大地，把她的记忆也一起带了回来，于是诞生了花散里——她说「我是「狐斋宫」大人的记忆，凝聚而成的污秽」，还特意说明「我并不是她的眷属，倒不如说与此相反」。于是世上多了一个存在：她记得狐斋宫记得的一切，却正是这座岛要清理的那种东西。</strong></p>
 <hr>
-<h2 id='d3'>第 3 天：第一处结界，在一个村子的井底</h2>
+<h2 id='p006-d3'>第 3 天：第一处结界，在一个村子的井底</h2>
 <h3>一、绀田村</h3>
 <p>第一处结界在<strong>绀田村</strong>。</p>
 <p>这个村子有个体面的出身：</p>
 <blockquote><p>自古便是幕府的御用染料产地……因锁国令与战争<strong>过早衰老</strong>。</p></blockquote>
+<p><strong>它老得比它该有的年纪早。</strong></p>
 <p>村里有一个秘密。</p>
 <p>村长<strong>绀田传助</strong>，把一件事瞒了几十年：<strong>&quot;绀田一揆&quot;</strong>——当年的劫车案。他把货袋、钱袋藏起来，把枯井锁上，把认罪的笔记扔到房顶上。</p>
+<p><strong>一个村子为了活下去，选择把一件事忘掉。</strong></p>
 <p>村里的其他人各有各的活法：</p>
 <ul><li><strong>双叶</strong>：村长捡来的女儿，小猛的&quot;阿姨&quot;。她说得很坦然——「其实我是被捡来的孩子。爸爸收养了我，所以我就是他的女儿了。」</li><li><strong>小猛</strong>：想当英雄的小孩，自称&quot;绀田猛&quot;，说雷雨天见过&quot;诡异的大姐姐幽灵&quot;。</li><li><strong>柴门惠理</strong>：讲古的婆婆，等当兵的儿子二郎的消息，把村里所有&quot;不正常&quot;一件件报给你听——消失的狐大人、狸猫、阴阳师的斗法。</li></ul>
 <hr>
 <h3>二、井底</h3>
 <p>跟村长把话说开之后，他终于说出了他家真正的差事：</p>
 <blockquote><p>守护它与它的结界，就是「<strong>狐斋宫大人</strong>」交给我们绀田一族的职责。</p></blockquote>
+<p><strong>几百年过去了，村子忘了当初为什么，只记得&quot;这是我们家的事&quot;。</strong></p>
 <p>井底有结界。破了它，出来的是<strong>落武者</strong>——污秽被镇物逼出来之后凝成的东西。</p>
+<p><strong>第一次交手，你就明白了这套系统的形状：树根吸秽、结界圈秽、镇物镇秽。</strong></p>
 <hr>
 <h3>三、她出现了</h3>
 <p>就在这个时候，那个戴白狐面具的女人出现了。</p>
 <p>她自称巫女，名字叫<strong>花散里</strong>。</p>
 <p>她告诉你：要清掉这些，得做一场<strong>神樱大祓</strong>——五处结界全破，最后下到影向山底。</p>
+<p><strong>但她不能跟你一起去。</strong></p>
 <p>不是客套，是硬规矩：<strong>她是污秽，污秽净化不了别的污秽。</strong> 她只能指路、给线索、在外面等。</p>
 <p>（这句话现在听起来像是设定；到第 5 天它就不再是设定了。）</p>
 <hr>
@@ -1306,25 +1483,30 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>第二处结界在<strong>荒废神社</strong>。</p>
 <p>那里有三个&quot;人影&quot;，还有一本《<strong>神樱大祓要略</strong>》——整条线的说明书。</p>
 <p>问题是：<strong>结界要怎么破，已经失传了。</strong> 稻妻的记载给的理由很朴素——<strong>受潮、虫蛀</strong>。</p>
+<p><strong>一场救命的仪式，败给了天气和虫子。</strong></p>
 <p>所以得靠别的东西：</p>
 <ul><li>鸣神大社的巫女<strong>稻城萤美</strong>交给你一面「<strong>留念镜</strong>」。那是八重神子留下的安排——她原本让人做了别的准备，后来改了主意，只交代一句：<strong>把镜子交给金发的异乡人</strong>。</li><li>用留念镜照<strong>地狐石像</strong>，能看见<strong>过去的影像</strong>。</li><li>影像里站着一个人——阴阳师<strong>惟神晴之介</strong>，当年设下这些结界的人。他把<strong>言灵</strong>教给了地狐。</li></ul>
 <p>于是你照着念出那三句：</p>
 <blockquote><p><strong>鸣神敕使。</strong></p><p><strong>白辰血脉。</strong></p><p><strong>油豆腐，速速来。</strong></p></blockquote>
 <p>三句话，一句给鸣神，一句给白狐的血脉，一句给狐狸的供品。</p>
+<p><strong>一场已经失传的仪式，靠一块石头记着的三句话，重新做成了。</strong></p>
 <hr>
 <h3>五、串世界观：这一段补上了哪几块砖</h3>
 <div class='tw'><table><thead><tr><th>锚点</th><th>为什么重要</th></tr></thead><tbody><tr><td><strong>制度会被人忘记</strong></td><td>绀田一族守着结界，但已经不知道&quot;为什么&quot;——只剩下&quot;这是我家的事&quot;</td></tr><tr><td><strong>仪式的寿命比人短</strong></td><td>大祓的做法被虫蛀、受潮毁掉；救命的东西最容易失传</td></tr><tr><td><strong>记忆可以存在物件里</strong></td><td>留念镜 + 地狐石像，就是一台&quot;录音机&quot;</td></tr><tr><td><strong>污秽不能净化污秽</strong></td><td>花散里不能同行，这是规则，不是谦让</td></tr><tr><td><strong>八重神子在幕后</strong></td><td>她没出场，但&quot;把镜子交给金发异乡人&quot;这句安排，说明她一直在看</td></tr></tbody></table></div>
 <hr>
 <h3>这一天的总结</h3>
+<p><strong>《神樱大祓》的第三天，讲的是前两处结界：第一处在绀田村的井底——这个村子自古是幕府的御用染料产地，因为锁国和战争&quot;过早衰老&quot;；村长绀田传助把几十年前的&quot;绀田一揆&quot;瞒了下来，藏货袋钱袋、锁枯井、把认罪笔记扔上房顶，直到把话说开，他才说出祖上真正的差事：「守护它与它的结界，就是「狐斋宫大人」交给我们绀田一族的职责」——几百年过去，村子忘了当初为什么，只记得&quot;这是我家的事&quot;。井底破开，出来的是落武者，第一次交手就让人看懂了这套系统的形状：树根吸秽、结界圈秽、镇物镇秽。也是在此时，戴白狐面具的花散里现身，她说要做一场神樱大祓，五处结界全破、最后下到影向山底——可她不能同行，因为她是污秽，污秽净化不了别的污秽。第二处结界在荒废神社，那里有《神樱大祓要略》，可具体怎么破已经失传，理由朴素得可笑：受潮、虫蛀；一场救命的仪式，败给了天气和虫子。于是靠稻城萤美交出的留念镜、靠地狐石像记着的影像、靠惟神晴之介当年留下的三句言灵——「鸣神敕使」「白辰血脉」「油豆腐，速速来」——把这场仪式重新做了出来。</strong></p>
 <hr>
-<h2 id='d4'>第 4 天：那个被骗的人，等了五百年</h2>
+<h2 id='p006-d4'>第 4 天：那个被骗的人，等了五百年</h2>
 <h3>一、镇守之森</h3>
 <p>第三处结界在<strong>镇守之森</strong>。</p>
 <p>官方对这里的描写很短：</p>
 <blockquote><p>位于影向山下，静谧幽玄……狸猫石像、错落鸟居、遗落神龛。</p></blockquote>
+<p><strong>狸猫石像。</strong> 那些石像本来不是石像。</p>
 <p>守着这片林子的是<strong>五百藏</strong>——妖狸之王，将军御封&quot;<strong>隐神保生司正</strong>&quot;。</p>
 <p>大灾那年，狐斋宫把他骗去躲起来：</p>
 <blockquote><p>无论发生什么事，都是我引诱你的法术。千万不要被骗、不要现身。</p></blockquote>
+<p><strong>他信了。他躲了起来。</strong></p>
 <p>可是等了很多年，她一直没回来。于是他做了一件很符合他性格的事：<strong>偷走镇物（一把梳子），到处大闹，非要把她逼出来不可。</strong></p>
 <p>结果来的是<strong>惟神晴之介</strong>——带着阴阳术，把五百藏连同他全族一起，<strong>封进了石像</strong>。</p>
 <hr>
@@ -1332,44 +1514,56 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>你跟他说话的时候，他说的不是&quot;放我出去&quot;，是：</p>
 <blockquote><p><strong>快回来跟吾辈斗法，我们之间的胜负还没分清呢！</strong></p></blockquote>
 <p>这句话，他大概说了五百年。</p>
-<p>他以为这还是一场没分胜负的斗法，以为对方只是躲得太久。</p>
+<p><strong>他不知道自己等的人已经不会回来了。</strong> 他以为这还是一场没分胜负的斗法，以为对方只是躲得太久。</p>
 <p>所以这一处结界的解法，不是打败他，是<strong>陪他的三个小的玩、把他们哄好</strong>——证城、刑部小判、吉法师，三只小狸子，一只比一只难缠。</p>
+<p><strong>它们是这场五百年封印里，唯一还在长大的东西。</strong></p>
 <hr>
 <h3>三、荒海与神里屋敷</h3>
 <p>第四、第五处在别的地方。</p>
+<p><strong>荒海</strong>：地下遗迹里有四块<strong>雷方碑</strong>，要照着解开；中间隔着&quot;若雷结界&quot;，得带着<strong>雷种子</strong>才穿得过去。</p>
+<p><strong>神里屋敷</strong>：神社奉行神里家的宅邸。结界不在宅子里，在<strong>院子外东北的滩涂</strong>——取钥形镇物，<strong>乘船到小岛</strong>，照地狐、跳进洞里，才能到那个地穴。</p>
 <p>这两处有一个共同点：<strong>它们都需要&quot;照地狐、念言灵、取镇物&quot;——一模一样的流程。</strong></p>
 <p>第四遍做同样的事，你会发现这套仪式其实很笨：它不聪明，不好看，也不需要天才。<strong>它只需要一个人愿意一遍一遍地做。</strong></p>
+<p><strong>这就是&quot;须有祓祝&quot;的意思。</strong></p>
 <hr>
 <h3>四、还有一件事</h3>
 <p>写到这里可以插一句：<strong>连官方自己都承认，这套东西的记录没了。</strong></p>
 <p>大社的史料失传，八重神子和神里家都为此头疼——<strong>一个奉行着&quot;永恒&quot;的国家，连自己最重要的仪式的说明书都留不住。</strong></p>
+<p><strong>永恒不是靠记得，是靠有人还在做。</strong></p>
 <hr>
 <h3>五、串世界观：这一段补上了哪几块砖</h3>
 <div class='tw'><table><thead><tr><th>锚点</th><th>为什么重要</th></tr></thead><tbody><tr><td><strong>封印可以是&quot;善意的&quot;</strong></td><td>惟神晴之介封五百藏，是为了让他别再闹、别送死</td></tr><tr><td><strong>&quot;约定&quot;能变成刑期</strong></td><td>一句谎言让他躲了五百年——他守的是约，不是封印</td></tr><tr><td><strong>仪式是重复劳动</strong></td><td>五处结界，同一套流程做五遍</td></tr><tr><td><strong>连国家也会忘</strong></td><td>大社史料失传，神里与八重都头疼——记录保不住&quot;永恒&quot;</td></tr><tr><td><strong>石像是个残忍的意象</strong></td><td>活着、听得见、动不了，还在一遍遍数日子</td></tr></tbody></table></div>
 <hr>
 <h3>这一天的总结</h3>
+<p><strong>《神樱大祓》的第四天，讲的是后两处结界，和那个被骗了五百年的人：镇守之森里封着妖狸之王五百藏——将军御封的&quot;隐神保生司正&quot;，本来守着这片林子；大灾那年，狐斋宫用一句「无论发生什么事，都是我引诱你的法术，千万不要被骗、不要现身」把他骗去躲起来，于是他躲了，等了很多年没等到人，就偷走镇物、到处大闹，非要把她逼出来；来的却是阴阳师惟神晴之介，把他连同全族一起封进了石像。你跟他说话，他说的不是&quot;放我出去&quot;，是「快回来跟吾辈斗法，我们之间的胜负还没分清呢」——他不知道等的人已经不会回来了。这一处结界的解法不是打赢他，是哄好他那三个小的：证城、刑部小判、吉法师，它们是这场封印里唯一还在长大的东西。剩下两处在荒海和神里屋敷外滩涂：一个要解四块雷方碑、靠雷种子穿过若雷结界，一个要取钥形镇物、乘船到小岛、照地狐跳进洞里。四处走下来，你会发现这套仪式其实很笨——不聪明、不好看，也不需要天才，只需要有人愿意一遍一遍地做；而连大社的史料都失传了，八重和神里都为这事头疼：一个奉行&quot;永恒&quot;的国家，连自己最重要仪式的说明书都留不住。</strong></p>
 <hr>
-<h2 id='d5'>第 5 天：主祭也是祭品</h2>
+<h2 id='p006-d5'>第 5 天：主祭也是祭品</h2>
 <h3>一、最后一处</h3>
 <p>五处结界破完，回到<strong>影向山</strong>。</p>
 <p>花散里在那里等你。她要做的，是解开神樱的封印。</p>
 <p>她念的是《要略》上的祝词：</p>
 <blockquote><p>东至鲸渊，西达烬海。南至炎光，北达弱水。</p><p>……<strong>千枝万脉，请除祸灾。</strong></p></blockquote>
 <p>封印开了。底下是一个很深的裂口。</p>
+<p><strong>你得跳下去。</strong></p>
 <hr>
 <h3>二、瘴晦瘤</h3>
 <p>最底下那东西，叫<strong>瘴晦瘤</strong>。</p>
+<p><strong>整片土地的病，五条树根一千年往上送的污秽，结成的那个肿块。</strong></p>
 <p>打掉它，大祓就成了。</p>
 <p>可是在这一战里，花散里说了那句话——那句话让前面四天全部反过来：</p>
 <blockquote><p><strong>消灭这个词，或许稍微有些过分了吧？但从结果而言，确实是这样呢。</strong></p></blockquote>
+<p><strong>因为最后要清掉的东西里，有她自己。</strong></p>
 <p>她是污秽。瘤是污秽的集合。<strong>清掉瘤，就清掉了她。</strong></p>
 <p>所以这四天里她为什么不能同行、为什么只能远远看着、为什么每次都要&quot;你去做&quot;——</p>
+<p><strong>不是因为她弱，是因为她本来就是被清理的那一部分。</strong></p>
+<p><strong>主祭也是祭品。</strong></p>
 <hr>
 <h3>三、告别</h3>
 <p>她走之前，念了一首和歌：</p>
 <blockquote><p><strong>与君相别离，不知何日是归期，我如朝露转瞬晞。</strong></p></blockquote>
 <p>然后她念了最后一句祝词：</p>
 <blockquote><p>千枝万脉，请除祸灾……<strong>于此，宣其祓却。</strong></p></blockquote>
+<p><strong>&quot;宣其祓却&quot;——宣告祓除完成。</strong></p>
 <p>她把自己也算了进去。</p>
 <hr>
 <h3>四、她留下了什么</h3>
@@ -1377,6 +1571,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>官方对它的说明是：附有记忆的面具，内侧有深色的污渍——<strong>那上面还留着她的一部分</strong>。后来这张面具可以拿去锻一把刀，叫「<strong>白辰之环</strong>」，就是狐斋宫留下的那把。</p>
 <p>而那句话，传了三个人：</p>
 <ul><li>五百年前，狐斋宫对雷神说：<strong>「不被蒙蔽、不受动摇，一直走在您所坚信的道路上。」</strong></li><li>五百年后，花散里对旅行者说了同样的话。</li></ul>
+<p><strong>一句话，从神传到狐，从狐传到一个由污秽凝成的人，再传到一个外乡人。</strong></p>
 <hr>
 <h3>五、代价结算</h3>
 <div class='tw'><table><thead><tr><th>谁</th><th>付了什么</th></tr></thead><tbody><tr><td><strong>狐斋宫</strong></td><td>命。被灾厄吞没</td></tr><tr><td><strong>花散里</strong></td><td>存在。大祓之后消失，只留面具</td></tr><tr><td><strong>五百藏与全族</strong></td><td>五百年封印，还在等一场不会来的斗法</td></tr><tr><td><strong>绀田一族</strong></td><td>守结界的职责被忘光，村子随锁国衰落</td></tr><tr><td><strong>神樱</strong></td><td>近乎枯死，但活着</td></tr><tr><td><strong>稻妻</strong></td><td>得到了&quot;永恒&quot;——<strong>一份需要不断有人来续的合同</strong></td></tr></tbody></table></div>
@@ -1385,9 +1580,13 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <div class='tw'><table><thead><tr><th>锚点</th><th>为什么重要</th></tr></thead><tbody><tr><td><strong>清理者与被清理物是同一个</strong></td><td>花散里是污秽，最后清的也是她——这套系统的代价落在谁身上，很明确</td></tr><tr><td><strong>&quot;完成&quot;可以是一种自我删除</strong></td><td>「于此，宣其祓却」既是仪式收尾，也是她的遗言</td></tr><tr><td><strong>记忆可以离开身体</strong></td><td>面具里留着她的部分；白辰之环就是狐斋宫的那把</td></tr><tr><td><strong>一句话能传五百年</strong></td><td>箴言从神到狐到污秽到外乡人——<strong>传承靠的不是血缘，是有人愿意重复</strong></td></tr><tr><td><strong>永恒是一份要续的合同</strong></td><td>神樱、仪式、看守者，缺一环就断</td></tr></tbody></table></div>
 <hr>
 <h3>这一篇的总结</h3>
+<p><strong>《神樱大祓》五天讲完，讲的是一个&quot;维护&quot;的故事：稻妻的永恒不是不老，是一套需要人定期打扫的系统——神樱在鸣神大社顶上，雷樱是它插在全岛的分身，树根把土地里的伤病、苦痛、恶念吸上来，圈进结界叫瘴晦，埋起来叫根瘤，五条大根再把大部分送到影向山深处的总库，积成瘴晦瘤；小祓六十年一轮把脏东西圈起来，大祓则要取五件镇物、破掉结界、下到最深处把它清掉。可这套系统有个前提，《要略》只用七个字写着：「须有祓祝，以息乱扰」——必须一直有人来做。五百年前那场漆黑灾厄里，做这件事的是狐斋宫：她布结界、把绀田村的钥匙交给绀田一族、用一句谎把五百藏骗去躲起来，然后被灾厄吞没，临终只请求把记忆还给这片土地。灾厄被斩落，残渣成了污秽，连她的记忆一起流回大地，长成了花散里——一个记得狐斋宫一切、自己却是污秽的存在。她要清掉神樱的瘤，可她本身就是那种东西，所以她不能同行、只能指路；五处结界走完，最后那一战，她清的是包括她自己在内的东西。她留下一张面具，念了一句「与君相别离，不知何日是归期，我如朝露转瞬晞」，然后念「千枝万脉，请除祸灾……于此，宣其祓却」，消失。</strong> 这个故事最重的一处，是它把&quot;代价&quot;算得很清楚：<strong>狐斋宫付了命，花散里付了存在，五百藏付了五百年，绀田一族付了记忆，神樱付了几乎枯死——而稻妻得到的&quot;永恒&quot;，本质是一份需要不断有人来续的合同。</strong> 那句箴言从神传到狐、从狐传到污秽、再传到外乡人，传的其实不是一句话，是<strong>&quot;这件事总得有人接着做&quot;</strong>。所以影向山的樱花&quot;常盛一如鸣神永恒&quot;，不是因为它不会落——<strong>是因为每年都有人让它再开一次。</strong></p>
 <hr>
 <details><summary>考据与出处</summary><ul><li><strong>神樱的定义、&quot;通过雷樱净化土地中的瘴晦&quot;</strong>：神樱·供奉原文。</li><li><strong>「雷樱之木，神樱之移枝。盖鸣神总灵之分灵，通大社之从社别龛」</strong>：《神樱大祓要略》。</li><li><strong>污秽的定义、&quot;形态由时代的思念与记忆左右&quot;</strong>：花散里对白（影向祓行）。</li><li><strong>「垣瘴晦于界内，藏根瘤以避乡里」、小祓与大祓的条文、「须有祓祝，以息乱扰」</strong>：《神樱大祓要略》。</li><li><strong>污秽传播到影向山深处的神樱、&quot;瘴晦会积聚在根枝当中&quot;</strong>：影向祓行对白。</li><li><strong>「影向山樱常盛，一如鸣神永恒」</strong>：卡牌·鸣神大社（<strong>文案，不是任务原文</strong>）。</li><li><strong>神樱五百年前近乎枯死、&quot;仍然有人执行了大祓&quot;</strong>：影向祓行花散里的叙述。</li></ul>
 <ul><li><strong>漆黑灾厄「魔物肆虐，连大海也变成了黑色」、影赴坎瑞亚、真之死、造将军入一心净土</strong>：过场提示与《稻妻·地理》。</li><li><strong>狐斋宫身份（白辰血脉的女儿、祭神、1111 首短歌）、留守宣言、箴言、骗五百藏躲藏的原话</strong>：《新六狐传》与影向祓行对白。</li><li><strong>「我的白辰之血就任您挥洒吧」「就请您将我永远明亮的记忆，归还给我热爱的这片土地吧」</strong>：《白辰之环》武器故事（第一人称）。</li><li><strong>「灾厄被击败后，它本身作为炽烈的污秽，流入了大地。于是，我诞生了」「我是「狐斋宫」大人的记忆，凝聚而成的污秽」「我并不是她的眷属，倒不如说与此相反」</strong>：影向祓行；NPC 页种族栏「污秽」。</li><li><strong>绀田村「御用染料产地…过早衰老」、绀田一揆、双叶／小猛／柴门惠理、祖上职责</strong>：《绀田事话》与《稻妻·地理》。</li><li><strong>留念镜、三句言灵、惟神晴之介、八重神子的安排、大祓做法失传（受潮虫蛀）</strong>：《祭神奏上》。</li><li><strong>五百藏（隐神保生司正）、偷梳子、被封石像、三小狸（证城／刑部小判／吉法师）</strong>：《深林狸囃子》与柴门惠理。</li><li><strong>荒海四雷方碑与若雷结界、神里屋敷外滩涂地穴</strong>：《祓行》。</li><li><strong>解神樱结界祝词、瘴晦瘤、「与君相别离…」、自灭与面具</strong>：《影向祓行》《附有记忆的面具》。</li></ul>
+<p><strong>我的推断</strong>：①&quot;小祓 = 把垃圾扫进桶、大祓 = 把垃圾运走&quot;这个比方是我的，条文本身没有比喻；②&quot;这套系统是被设计出来的&quot;——雷樱是移枝、分灵是原文，&quot;设计&quot;是我的概括；③“永恒 = 定期打扫”是我对稻妻这套机制的读法；④“主祭也是祭品”“清理者与被清理物是同一个”是我的概括；⑤“永恒是一份要续的合同”是修辞。</p>
+<p><strong>查不到 / 有争议</strong>：①&quot;神樱是雷电影亲手种的&quot;只见于 BWIKI 稻妻页且注释为空，未取到任务原文（2.5 传说里有&quot;种子回到五百年前发芽&quot;的说法，引用需标注）；②甲子具体怎么算、是否严格六十年一轮，原文只写&quot;甲子为期&quot;；③小祓的&quot;畏伎&quot;之句完整内容未取到。</p>
+<p><strong>资料源</strong>：BWIKI（<code>_资料\006-神樱大祓\A-*</code> 5 任务全文 + 《要略》 + 《新六狐传》；<code>B-*</code> 26 页；<code>C-*</code> 26 页）+ <code>资料卡.md</code>。</p>
 <hr></details>
 <details><summary>名字与彩蛋</summary><ul><li><strong>神樱 / 雷樱</strong>：现实里的樱花靠&quot;嫁接／扦插&quot;繁殖，插枝长成的新树与母树同基因——<strong>&quot;移枝&quot;这个词是有植物学依据的</strong>，不是随便写的。</li><li><strong>甲子</strong>：干支纪年里六十年一个循环，&quot;甲子为期&quot;就是六十年一轮。</li><li><strong>畏伎（いぎ）</strong>：神道祝词里的词，有&quot;敬畏、镇服&quot;的意思；《要略》用它给结界的咒句起头。</li><li><strong>落武者</strong>：战败逃亡的武士。稻妻在打仗，所以污秽凝成的怪物全是这个形态——<strong>设定和时代背景是扣上的</strong>。</li><li><strong>神樱的根在影向山底、&quot;与大社有着相当的距离&quot;</strong>：树在山上，根在山里——<strong>这套系统的&quot;总库&quot;藏在地底下</strong>，这个空间设计本身就有讲究。</li></ul>
 <hr></details>
@@ -1398,9 +1597,9 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <h1>山中好长日</h1>
 <div class='mt' style='color:var(--muted);font-size:.86rem'>蒙德 · 风息山 / 空之神殿（月之六） | 全篇已写完（分 5 天：4 天剧情 + 1 天收束日）</div>
 <blockquote><p>区域：蒙德 · 风息山 / 空之神殿（月之六） · 建议分 <strong>5 天</strong>读（4 天剧情 + 1 天收束） · 写作日期：2026-10-30（第 1 天）· 10-31（第 2 天）· 11-02（第 3–4 天）· 11-03（第 5 天·收束日）</p></blockquote>
-<div class='chips'><a class='chip' href='#d1'>第 1 天</a><a class='chip' href='#d2'>第 2 天</a><a class='chip' href='#d3'>第 3 天</a><a class='chip' href='#d4'>第 4 天</a><a class='chip' href='#d5'>第 5 天</a></div>
+<div class='chips'><a class='chip' href='#p007-d1'>第 1 天</a><a class='chip' href='#p007-d2'>第 2 天</a><a class='chip' href='#p007-d3'>第 3 天</a><a class='chip' href='#p007-d4'>第 4 天</a><a class='chip' href='#p007-d5'>第 5 天</a></div>
 <hr>
-<h2 id='d1'>第 1 天：一个来上坟的人，被带上了天</h2>
+<h2 id='p007-d1'>第 1 天：一个来上坟的人，被带上了天</h2>
 <h3>为什么讲这一段</h3>
 <p>蒙德的山很多，风息山不算最有名的那座。它只有一条路、一座废弃的疗养院、一片墓园，和一年到头的风。</p>
 <p>但这座山上藏着一件整个提瓦特都没几个人知道的事：<strong>蒙德的正上方，悬着一座看不见的神殿。</strong></p>
@@ -1635,12 +1834,13 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>&quot;害怕什么？&quot;</p>
 <p>&quot;害怕待久了，就不想走了。&quot;</p>
 <hr>
+<p><strong>第一天到这里。</strong></p>
 <p>这一天讲的事其实很小：一个女孩上山，给姐姐上坟，被一个自称&quot;守望者&quot;的东西带上天。她没有见到姐姐，只见到姐姐待过的地方，和一群被&quot;保存&quot;起来的人。</p>
 <p>但这座殿的规矩，已经露出来了：<strong>它不杀人，它只是把一切&quot;变化&quot;都停下来。</strong> 写小说的压成纸片，画画的封进画里，盖房子的化成沙——不疼，也不死，只是<strong>不再往前走</strong>。</p>
 <p>第二天，他们会走进这座殿的三个区域：书、沙、画。</p>
 <p>彩特琳德姐姐的画，就在其中一个区域里。</p>
 <hr>
-<h2 id='d2'>第 2 天：书、沙、画</h2>
+<h2 id='p007-d2'>第 2 天：书、沙、画</h2>
 <h3>一、大方广之间：三个被压扁的人</h3>
 <p>伊斯托利亚指的第一条路，通向一座很大的门。</p>
 <p>门楣上刻着四个字：<strong>大方广之间</strong>。</p>
@@ -1838,10 +2038,11 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>&quot;我……&quot;他说，&quot;我出生就叫<strong>埃舍尔</strong>。&quot;</p>
 <hr>
 <h3>这一天的小结</h3>
+<p><strong>《山中好长日》的第二天，走完了&quot;天堂&quot;的三个区。第一个区是「大方广之间」，书的地方：三个被压成纸片的人——稻妻百鬼时代的兴邦、雷穆利亚的卡塞留斯、归离集之前的虞黄衣——因为写小说被判为&quot;污染&quot;，理由是&quot;混淆了真实虚构&quot;。解开他们之后，彩特琳德在书页里翻到姐姐的家书：她写疗养院要拆了，她必须走出过去的阴影，然后有一天忽然说&quot;我要去很远的地方，让我不要担心&quot;。她说起自己本不想再认识新的人——&quot;本来不打算再有什么新的相遇，因为我不想再多几场新的告别了&quot;；而虞黄衣告诉她，姐姐来的时候曾坐在纸片人旁边聊天，说她最喜欢五夜叉里的腾蛇。最后一块「复原核心」藏在一本书里——卡塞留斯改写的《骑士故事埃黎尼》，被梅兰塔篡改成满是恶意的版本，必须被改成好结局，而唯一能改的人，是那个说&quot;我是个什么都做不好的人&quot;的彩特琳德。第二处是「沙上楼阁」：满厅的人形沙雕不是艺术品，是&quot;被惩罚而化成沙的人&quot;；砖工维尼皮修了一辈子这里，维特鲁威跪着写自己的墓志铭，念到&quot;请把我的爱转交给帕特拉卫城的——&quot;就散了，碑上只剩半行。第三处是「麓阳书院」，画的地方：满地墨渍是被封进画里的人，画师道子说&quot;画是真的，那所取之景自然也真&quot;，小右把画折开，画里的庭院当真长了出来。最后博斯交给彩特琳德一幅画——姐姐画的、画的是她妹妹，右下角三个字：「生命万岁」。而在走廊尽头，一个自称&quot;莫基&quot;的人拿着写着&quot;你是莫基&quot;的纸条，被道子一句话拆穿；他想了很久，说：&quot;我出生就叫埃舍尔。&quot;</strong></p>
 <hr>
 <blockquote><p><strong>第 3 天预告</strong>：三个区都亮了，失物也差不多齐了。可伊斯托利亚要说的那句话还没说——通天之路要花什么当建材。而梅兰塔已经开始往下看：他要看看，是谁在把这座殿里的东西，一件一件地&quot;变&quot;回来。</p></blockquote>
 <hr>
-<h2 id='d3'>第 3 天：所谓天堂</h2>
+<h2 id='p007-d3'>第 3 天：所谓天堂</h2>
 <h3>一、这里没有床</h3>
 <p>三个区解放之后，柱殿亮了不少。</p>
 <p>原本灰扑扑的廊柱一节一节透出光来，像有人从内部把灯点上了；被压成纸的、化成沙的、封进画的人，一批一批被送到中央区，坐着、站着、互相打量，说话声嗡嗡的，很像一个刚开门的候车厅。</p>
@@ -1860,6 +2061,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>&quot;那好吧。&quot;派蒙认命地叹了口气，&quot;但是睡觉是我的基本权利。就算不困，我也要趴在旅行者头上睡！&quot;</p>
 <p>那天——如果这里还有&quot;天&quot;的话——他们真的&quot;休息&quot;了。</p>
 <p>旅行者靠在柱子上闭着眼，派蒙趴在他头发里，打了一整晚的呼噜。远处有人在低声说话：一个雷穆利亚人跟一个璃月人争论&quot;灵露化算不算石头&quot;，争论到半夜也没结论；几个画师在墙上比划着画什么；一个须弥打扮的人盘腿坐着，嘴里念念有词，念的不是经，是&quot;我一定要出去，我一定要出去&quot;。</p>
+<p><strong>一座不饿、不困、不会死的殿，一屋子睡不着的人。</strong></p>
 <h3>二、&quot;什么叫最后&quot;</h3>
 <p>彩特琳德在廊下找到他们的时候，手里还拿着那幅《生命万岁》。</p>
 <p>&quot;旅行者、派蒙，谢谢你们。&quot;她说，&quot;在最后认识你们，真幸运。&quot;</p>
@@ -1957,10 +2159,11 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>然后，所有的声音都被按住了。</p>
 <hr>
 <h3>这一天的小结</h3>
+<p><strong>《山中好长日》的第三天，讲的是&quot;这座殿到底想要什么&quot;。三个区解放之后，柱殿亮了起来，被保存的人一批批被送到中央区，坐在一起说话，像一间刚开门的候车厅。派蒙去问伊斯托利亚&quot;上去的方法和代价&quot;，老人却先让他们休息——因为这里&quot;欲望是止息的&quot;，不饿、不困、不会死；于是一整座不饿不困的殿里，坐着一屋子睡不着的人。彩特琳德说了一句&quot;在最后认识你们真幸运&quot;，被派蒙抓住了那个&quot;最后&quot;。随后伊斯托利亚把两件事一起说了：第一，</strong>通天之路要用人自己的记忆和知识当建材<strong>，修完就什么都不记得，回人间也会清掉——派蒙说这不是代价，这是&quot;拿自己当砖&quot;；第二，</strong>她的姐姐应该没有死<strong>——因为墓碑下面可能是空的，因为希尔妲的理想是&quot;在老去之前环游世界一次&quot;。彩特琳德用&quot;最冷血的方式&quot;算了一笔账：如果她的离开会让三四个人伤心，那份沉重或许会赢过她的哀愁；可现在只剩她一个，而姐姐知道她理解她、会原谅她。她还说了未婚夫的事——一个短寿的好人，说要去&quot;拯救世界&quot;，然后就走了，只让姐姐受伤更深。她还说，是那个人让姐姐住进了山里这座&quot;萦绕着诅咒&quot;的疗养院。老人听完，只说了一句：&quot;因为她在这里，做了一件事情。因为我的怯懦，她不得不活下去。&quot;话音未落，殿里的光就冷了：梅兰塔的声音浮在柱顶——&quot;此处仅为保存，任何革新与进化皆是不被许可之物&quot;——地面塌下去，所有人一起坠进&quot;无想之间&quot;。坠落的最后，他们听见一个须弥口音的男人在喊：&quot;名为天堂，实为地狱啊！&quot;</strong></p>
 <hr>
 <blockquote><p><strong>第 4 天预告</strong>：无想之间不是牢房，是一间&quot;要你放弃一切渴望&quot;的房间。放弃得了的，永远留下；放弃不了的，永远出不去。而小右手里，还攥着几片别人留下的东西。</p></blockquote>
 <hr>
-<h2 id='d4'>第 4 天：审判</h2>
+<h2 id='p007-d4'>第 4 天：审判</h2>
 <h3>一、无想之间</h3>
 <p>醒过来的时候，派蒙在喊。</p>
 <p>&quot;喂——快醒醒——喂——&quot;</p>
@@ -2050,6 +2253,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>&quot;别看了。&quot;彩特琳德说。她的声音已经开始发飘。</p>
 <p>&quot;我们不看。&quot;派蒙立刻转过头。</p>
 <p>砖一片一片往上叠，砌成一截台阶。台阶升到一半，忽然接到另一截——旧的、断口的、边缘已经磨圆的台阶。</p>
+<p><strong>那是她姐姐留下的。</strong></p>
 <p>两截阶拼在一起，接口处没有缝隙，像本来就长在一起。</p>
 <p>&quot;记忆会混合。&quot;伊斯托利亚在旁边说，&quot;你可能会看见她的东西。&quot;</p>
 <p>彩特琳德没有说话。</p>
@@ -2069,6 +2273,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>&quot;无所有廊。&quot;伊斯托利亚在下面说，&quot;走上去，别回头。&quot;</p>
 <p>旅行者走上去。</p>
 <p>每走一步，脚下的砖就暗一片，像被踩灭了。走到一半的时候，两侧忽然不再是空的了——</p>
+<p><strong>是画面。</strong></p>
 <p>一个女人坐在疗养院的长椅上，看着远处的海；一个女人蹲在墓园里，一个一个读墓碑上的名字；一个女人背着包，站在荆夫港的码头上，风把她的头发吹乱，她回头笑了一下。</p>
 <p>&quot;姐姐。&quot;派蒙小声说。</p>
 <p>画面停了。</p>
@@ -2153,10 +2358,11 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>&quot;不知道。&quot;她拍拍手上的土，&quot;就是觉得，这句话挺好的。&quot;</p>
 <hr>
 <h3>这一天的小结</h3>
+<p><strong>《山中好长日》的第四天，是这条线的正面：无想之间不是牢房，是一间&quot;要你放弃一切渴望&quot;的房间——放弃得了的，永远留下；放弃不了的，永远出不去。旅行者在这里看见一个&quot;很像派蒙&quot;的东西、一个在灰里喊&quot;名为天堂，实为地狱&quot;的须弥男人，还有一个举着手说&quot;我什么都不要了&quot;的女人。最后是伊斯托利亚说出了真相：从这里到最高处，中间隔着「无所有廊」，而路要用记忆当建材；上一个修路的人，正是彩特琳德的姐姐劳姆希尔妲——她当年用自己的记忆修了半截登天之阶，去见梅兰塔，谈崩之后被斩断了路。这一次，老人说&quot;我来献出自己的记忆&quot;，因为&quot;上一次我看着希尔妲走上去，我犹豫了，这一点被她看了出来&quot;；彩特琳德把他按了回去——&quot;如果姐姐是自己走上去的，那就没有人欠我什么；如果她是被你的犹豫推上去的，那也不该由你来还。由我。我是她妹妹。&quot;于是她坐在廊下，把自己的记忆一片一片交出去，砖一样往上砌，砌到一半，接上了姐姐那半截断阶。走上去的时候，旅行者在无所有廊两侧看见了画面：一个女人在疗养院看海，一个女人在墓园读墓碑，一个女人在码头回头笑，说&quot;告诉她，我在很多地方看过日出，每一处都很好看&quot;。最高处，梅兰塔先叫旅行者&quot;人子&quot;，又改口&quot;不，你是&quot;——它认出的是造主，可它也说&quot;你不是人之子&quot;；它讲规则、讲&quot;人子终将遗忘一切&quot;，然后被打败，从内部裂开，露出一个很小的、蜷着的形状，用孩子一样的声音说：&quot;我在嫉妒。嫉妒变化，嫉妒自由，嫉妒生命。&quot;它消散之后，彩特琳德回到地面，记忆清零；派蒙重新自我介绍：&quot;我叫派蒙，这是旅行者，我们是……朋友。&quot;她在墓园坐了一上午，问自己是谁、住哪、为什么在山上，临走前在碑脚下压了一张纸条，上面写着「未完待续」。</strong></p>
 <hr>
 <blockquote><p><strong>第 5 天预告</strong>：故事讲完了，但这座殿还在。空之神是谁、它到底在保存什么、&quot;被保存&quot;和&quot;活着&quot;差在哪一步，还有那笔从五百年前就一直挂着的账——最后一天，不推进剧情，只把这些摊开来看。</p></blockquote>
 <hr>
-<h2 id='d5'>第 5 天：这座殿到底在保存什么</h2>
+<h2 id='p007-d5'>第 5 天：这座殿到底在保存什么</h2>
 <h3>一、先把账结清</h3>
 <p>故事讲完了。剩下的，是把这一篇从头到尾摊开看一遍。</p>
 <p>先说这座殿在干什么。</p>
@@ -2166,22 +2372,34 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>被提上来的人，从稻妻的百鬼时代、雷穆利亚、归离集之前的璃月，一直到赤王的神躯仍在的须弥、大慈树王的时代——<strong>他们被从各自的时间里切下来，切成薄片，泡进这座不会坏的殿里。</strong></p>
 <p>代价是什么？这一篇里，一共付了六笔：</p>
 <div class='tw'><table><thead><tr><th>谁</th><th>付了什么</th><th>换回了什么</th></tr></thead><tbody><tr><td><strong>劳姆希尔妲</strong></td><td>全部记忆，用来修半截登天之阶</td><td>一次面对梅兰塔的机会（谈崩了）</td></tr><tr><td><strong>彩特琳德</strong></td><td>全部记忆，用来补全那条阶</td><td>一次走上最高处的机会（赢了）</td></tr><tr><td><strong>维特鲁威</strong></td><td>一句没写完的墓志铭</td><td>无</td></tr><tr><td><strong>伊斯托利亚</strong></td><td>时间，和&quot;再也不敢坚持什么&quot;</td><td>活着，记得所有人</td></tr><tr><td><strong>尼西里塔</strong></td><td>守望的位子（堕天）</td><td>把一个外人请上了天</td></tr><tr><td><strong>梅兰塔</strong></td><td>自己</td><td>一个&quot;什么都没变&quot;的殿，和一场空等</td></tr></tbody></table></div>
+<p><strong>这座殿不杀人。</strong>它只是把人、把事、把一个时代，钉在&quot;最正确的那一刻&quot;，然后让它们永远不要再动。</p>
+<p><strong>它保存的是&quot;物&quot;，代价是&quot;活&quot;。</strong></p>
 <h3>二、那四个人，其实都在等</h3>
 <p>这一篇里最动人的，不是打斗，是&quot;等&quot;。</p>
 <ul><li><strong>伊斯托利亚</strong>等的是&quot;有人来&quot;。他在殿里活了不知道多少世，第一次出去花了几百年；他说自己&quot;责任太重、寻死都没勇气&quot;。他等的其实是<strong>一个能替他把话说出口的人</strong>——所以最后那句话，是他说给彩特琳德的：&quot;因为我的怯懦，她不得不活下去。&quot;</li><li><strong>梅兰塔</strong>等的是造主。它把规则倒回最开始，把一切&quot;变化&quot;清掉，因为它相信：<strong>只要这里什么都不变，造主回来的时候，就还是他走时的样子。</strong>它最后说的那句&quot;我在嫉妒&quot;，是这一篇的判词——它嫉妒的不是人，是<strong>&quot;还会变&quot;这件事本身</strong>。</li><li><strong>尼西里塔</strong>等的是&quot;有人能上去&quot;。它堕了天，把风神像当门扉，就为了请一个外人上来。</li><li><strong>彩特琳德</strong>等的是姐姐。她每年来一次，给一座空坟除草、擦碑、说话。她嘴上说&quot;人生后半就是告别&quot;，可她每年都来——<strong>她不是不肯接受，她是不肯把&quot;没消息&quot;当成&quot;结局&quot;。</strong></li></ul>
 <p>四个&quot;等&quot;，凑成了这一篇。</p>
+<p><strong>而这座殿的问题，恰恰是它不许人等——它只许人&quot;存着&quot;。</strong></p>
 <h3>三、这笔账要往前算（延申）</h3>
 <p>现在把这条线，接回前面几篇。</p>
+<p><strong>第一笔，接 001。</strong></p>
 <p>伊斯托利亚在殿里提过一个人：<strong>阿布拉克</strong>——也就是渊下宫那位造出&quot;大日御舆&quot;的贤人<strong>阿倍良久</strong>。他&quot;是伊斯托利亚的学生&quot;，后来去了&quot;德尔斐·皮托&quot;。</p>
+<p><strong>德尔斐·皮托，就是白夜国。</strong> 就是 001 里那个掉进深渊、造人造太阳、把七个孩子烧进太阳里的国家。</p>
 <p>也就是说：<strong>一个在这座殿里&quot;被保存&quot;的人，教出过一个学生；那个学生下到地上，造了一个太阳，害死了七个孩子。</strong></p>
 <p>这条线在两个故事之间，隔着一整部历史。</p>
 <p>还有一笔更轻的：过场提示说，大阿卡狄亚的遗民曾同时供奉两座殿——<strong>供奉&quot;时之主&quot;的圣殿留在大地上成了遗迹，供奉&quot;空之主&quot;的圣殿留在了天上</strong>。</p>
 <p>001 里，渊下宫人管&quot;时间之执政&quot;叫<strong>卡伊洛斯</strong>，真名倒着写是<strong>伊斯塔露</strong>。</p>
+<p><strong>&quot;时之主&quot;是不是她？官方没有点名。</strong> 我不敢写死，只能说：如果真是她，那 001 和 007 讲的就是同一对&quot;姐妹&quot;的两座殿——一座塌了，一座还悬在天上。</p>
+<p><strong>第二笔，接 004。</strong></p>
 <p>梅兰塔说过一段话，讲它怎么称呼旅行者：</p>
 <blockquote><p>众生之统领所造之始祖、始祖之后代，皆属人子。<strong>胎海假人，特蒙恩赦，亦算此类。但，你不是。</strong></p></blockquote>
 <p>&quot;胎海假人&quot;四个字，004《水仙十字》里出现过一整套：<strong>枫丹人是&quot;不完全的人类&quot;</strong>——厄歌莉娅从原始胎海偷来力量，用纯水精灵的血管包住海水，造出来的人。</p>
+<p><strong>同一个词，隔了两个国家、两个版本，在这里被一只&quot;造物&quot;拿来当分类标准用。</strong></p>
+<p><strong>第三笔，接 006 与 003。</strong></p>
 <ul><li><strong>006《神樱大祓》</strong>：污秽会积累，所以要有人定期&quot;祓&quot;；花散里是&quot;记忆凝成的污秽&quot;。</li><li><strong>003《森林书》</strong>：兰那罗<strong>以记忆为力量</strong>，用一次少一块。</li><li><strong>007</strong>：通天之路<strong>以记忆为建材</strong>，修多高，忘多少。</li></ul>
+<p><strong>三个国家，三种说法，讲的是同一件事：在这个世界里，记忆是可以拿来烧的东西。</strong> 烧了能办事，但烧了就没了。</p>
+<p><strong>第四笔，接世界本身。</strong></p>
 <p>这一篇真正补上的世界观，是&quot;四执政&quot;那一层：空之神殿属于&quot;空之主&quot;，而死随念棺属于&quot;另一位执政权能&quot;；殿里的&quot;姐妹们&quot;还往这儿丢东西。</p>
+<p><strong>神不止一个，而且祂们之间会互相&quot;存东西&quot;。</strong></p>
 <p>这句话，比任何打斗都重要。</p>
 <h3>四、还没讲完的（留白）</h3>
 <p>有几件事，我不打算编：</p>
@@ -2191,16 +2409,25 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>这一篇的最后一句，是彩特琳德压在碑脚下的一张纸条：<strong>&quot;未完待续。&quot;</strong></p>
 <p>两句放在一起，其实是一个意思的两个方向：</p>
 <ul><li>前一句是<strong>姐姐</strong>说的：我不甘心只活一次，所以我要走。</li><li>后一句是<strong>妹妹</strong>写的：你不算完，所以我等你。</li></ul>
+<p><strong>中间那座殿，恰恰是这两句话的反面——它不许人走，也不许人等，它只许人&quot;存着&quot;。</strong></p>
 <p>所以这一篇讲的，其实不是&quot;神有多可怕&quot;，是<strong>&quot;保存&quot;和&quot;记得&quot;差在哪一步</strong>：</p>
+<p><strong>保存，是把东西放在那儿不动；记得，是有人愿意为了它，一直往前走。</strong></p>
 <p>殿里的东西都在，可它们不会老、不会饿、不会哭、不会写新的字。</p>
+<p><strong>所以它们其实已经不在&quot;时间&quot;里了。</strong></p>
 <p>而彩特琳德交出了全部记忆，换来的那条路，一级一级从天上铺到人间——<strong>那条路本身，就是这一篇留下的东西</strong>：它不是&quot;保存&quot;，是<strong>有人用自己，把上下两界接了起来</strong>。</p>
 <p>风息山的樱花（如果那里有樱花的话）明年还会开。山风照样很大，因为它进不了那座殿。</p>
+<p><strong>可殿已经空了。</strong></p>
 <hr>
 <h3>这一篇的总结</h3>
+<p><strong>《山中好长日》五天讲完，讲的是一个&quot;保存&quot;的故事：蒙德的风息山上，有一座废弃疗养院、一片墓园，和一年到头的风；风那么大，是因为风进不了悬在它上方的空之神殿。一个叫彩特琳德的女孩上山给姐姐上坟，墓碑上刻着&quot;只活一次不算数&quot;，坟是空的；她被一个堕天的守望者带上天，落进一座把人和物切成&quot;最小切片&quot;、永远保存的殿里。这座殿本来是空之神的玉殿，造主失踪后，留守的&quot;忧郁&quot;守望者梅兰塔把规则倒回最开始，开始清算一切&quot;变化&quot;：写小说的被压成纸片，盖房的化成沙，画画的封进画里，谁想把它们变回活的，谁就是&quot;不敬&quot;。彩特琳德在三个区里救回了三个时代的书、沙、画，也翻到了姐姐的家书和姐姐画的《生命万岁》；她知道了姐姐当年也走过同一条路——献出全部记忆去修登天之阶，去见梅兰塔，谈崩了，阶梯被斩断一半，人却没死，只是下山去环游世界了。最后，彩特琳德用同样的办法补全了那条路，走上最高处，听梅兰塔说&quot;你不是人子&quot;、听它承认&quot;我在嫉妒——嫉妒变化、嫉妒自由、嫉妒生命&quot;，然后把它从&quot;保存&quot;里放了出来。她回到地面，记忆清零，与派蒙重新认识，在自己姐姐的碑脚下压了一张纸，上面写着「未完待续」。</strong> 这个故事真正讲的，是<strong>&quot;保存&quot;和&quot;记得&quot;的差别</strong>：保存是把东西放在那儿不动，记得是有人愿意为了它往前走。所以这座殿什么都保存了，却什么都没记得；而一个交出了全部记忆的女孩，反倒把这座殿从&quot;永远&quot;里救了出来——<strong>她忘了自己做过什么，可她走过的路还在，一级一级，从天上铺到人间。</strong></p>
 <hr>
 <details><summary>考据与出处</summary><ul><li><strong>曼恩（拆除监工兼看门人、偷偷写小说）、莉普哈特、霍夫曼的委托</strong>：《风停了》对白。</li><li><strong>疗养院的三张留言纸（鲍耶／科赫／托腾格拉博）</strong>：《风停了》场景物，<strong>原文照录</strong>，只做了排版。</li><li><strong>彩特琳德、姐姐劳姆希尔妲、墓碑「只活一次不算数」、空墓</strong>：《风停了》《生命万岁》。</li><li><strong>尼西里塔的自述（「虚无之守望，开眼者」「救往昔『永恒众生』之倒悬」）、&quot;风神像是前往天空的门扉&quot;、&quot;把彩特琳德折起来保护&quot;</strong>：《风停了》。</li><li><strong>「切片辖域·陶」「天上之治所」「空之神殿」</strong>：尼西里塔，《风停了》。</li><li><strong>小右（派蒙起名）、&quot;守望者不解释，守望者只是沉默地守望&quot;</strong>：《风停了》。</li><li><strong>伊斯托利亚（&quot;漆黑的龙王撕开天幕那个时代的人&quot;&quot;我那个年代地上还没有众神呢&quot;）、乔瑟夫斯（&quot;反自杀大师&quot;）、&quot;空之神殿死不了人&quot;</strong>：《风停了》。</li><li><strong>手提箱被当作&quot;这个时代的文物&quot;收存</strong>：《风停了》。</li><li><strong>梅兰塔&quot;因为思念造主，把一切规则倒回了最开始&quot;</strong>：《风停了》《最后的审判》。</li></ul>
 <ul><li><strong>大方广之间的三位纸片人（兴邦／卡塞留斯／虞黄衣）、被罚理由（梅兰塔判其污染，混淆真实虚构）、灵露化、卡塞留斯改写《伊黎耶》、伊斯托利亚的评语从唯实论到唯名论的瞬间</strong>：《赝作古典》。</li><li><strong>复原核心的命名过程、其数千亿之书（可折的书页空间）、小右的空间折叠</strong>：《赝作古典》。</li><li><strong>五夜叉（姐姐喜欢腾蛇、彩特琳德说金鹏）、姐姐来时坐在纸片人旁边聊天</strong>：《赝作古典》。</li><li><strong>姐姐的家书内容、人生后半就是告别本来不打算再有什么新的相遇、我是个什么都做不好的人、派蒙我们相信你、虞黄衣这不是生活，这是冒险</strong>：《赝作古典》。</li><li><strong>维尼皮（赤王陵砖工）、人形沙雕 = 被化成沙的人、维特鲁威的半句墓志铭、柯莎玛、「蛾摩拉的处罚者」〈阿法尔之鸟〉</strong>：《「沙上楼阁」稗记》。</li><li><strong>道子（画是真的，那所取之景自然也真）、墨渍人（写意）、博斯与《生命万岁》、莫基的纸条与我出生就叫埃舍尔</strong>：《生命万岁》。</li></ul>
 <ul><li><strong>殿中&quot;欲望止息&quot;（不饿不困）、&quot;先休息，明天解释&quot;、彩特琳德&quot;在最后认识你们真幸运&quot;与派蒙追问&quot;什么叫最后&quot;</strong>：《圣殿的一日春秋》。</li><li><strong>伊斯托利亚&quot;你的姐姐应该没有死&quot;、空墓的推测、希尔妲&quot;老去之前环游世界一次&quot;的理想</strong>：《圣殿的一日春秋》。</li><li><strong>彩特琳德的&quot;冷血算术&quot;、未婚夫（短寿遗传、自嘲&quot;风神把蒙德规划得太好&quot;、&quot;去拯救世界&quot;）、&quot;短暂的生命就是不配去爱的&quot;、&quot;因为我的怯懦，她不得不活下去&quot;</strong>：《圣殿的一日春秋》。</li><li><strong>通天之路&quot;只有用自己的记忆和知识作为建材&quot;、回人间也会清掉记忆</strong>：伊斯托利亚（C 线原文＋《最后的审判》）。</li><li><strong>梅兰塔&quot;此处仅为保存。任何革新与进化皆是不被许可之物&quot;</strong>：《狮子奋迅》《最后的审判》。</li><li><strong>无想之间的规则（放弃一切渴望才出得去）、&quot;此处非天非狱，非有非无&quot;、阿罗逻&quot;名为天堂，实为地狱啊&quot;、枫丹女性&quot;我已放弃一切渴望&quot;</strong>：《狮子奋迅》。</li><li><strong>「念亡碎片」来自碎掉的&quot;死随念棺&quot;（另一位执政权能的造物）</strong>：《狮子奋迅》。</li><li><strong>「无所有廊」是&quot;离去的规则&quot;，守望者是&quot;维持的规则&quot;</strong>：《最后的审判》。</li><li><strong>彩特琳德献记忆、造阶接上姐姐那半截、&quot;等你失去记忆回到地上时，还需要你们告诉我：我是谁&quot;、黄玫瑰那句</strong>：《最后的审判》。</li><li><strong>梅兰塔&quot;人子……不，你是！&quot;&quot;我的造主啊……为何你要选择她/他抛弃了我&quot;&quot;胎海假人，特蒙恩赦，亦算此类。但，你不是&quot;&quot;人子终将遗忘一切&quot;</strong>：《最后的审判》。</li><li><strong>梅兰塔的自灭与&quot;我在嫉妒……嫉妒变化、嫉妒自由、嫉妒生命&quot;</strong>：《最后的审判》。</li><li><strong>记忆清零后与派蒙重新认识、墓志铭「未完待续」</strong>：《最后的审判》。</li></ul>
+<p><strong>我的推断</strong>：①&quot;很像派蒙的东西&quot;&quot;灰里举手的女人&quot;&quot;无想天里哭不出来&quot;——原文是气泡文字与飘浮文字组成的场景，具体的舞台呈现（假派蒙、灰、哭）是我写的；②<strong>无所有廊两侧的画面与&quot;姐姐开口说话&quot;整段是我写的</strong>，原文只有伊斯托利亚转述她环游世界，没有这段对白；③彩特琳德把「未完待续」写在纸上压在碑脚，是小说化处理（原文是她说&quot;我的墓志铭是「未完待续」&quot;）；④&quot;两截阶拼在一起没有缝隙&quot;是画面化的写法，机制上原文只说&quot;应该还留有一半&quot;；⑤&quot;黄玫瑰&quot;那句是原文引文（彩特琳德念出），我没有加注释，因为它本身像是从别处引来的一句诗。</p>
+<p><strong>我的推断</strong>：①酒馆名&quot;暗夜之酿&quot;、曼恩&quot;拿工资发誓&quot;的细节、芦苇&quot;整片倒下去又整片立起来&quot;这类景物，是我为小说化补的，原文没有；②&quot;他们不是不怕死，是把死放在桌上围着它喝茶&quot;是评论；③&quot;晚上八点多&quot;是按任务里&quot;等到晚上（20-21 点）&quot;写的；④&quot;彩特琳德的恐惧——待久了就不想走&quot;这段内心，是我按她的处境推的，原文只有&quot;害怕&quot;的意思。</p>
+<p><strong>查不到 / 有争议</strong>：①<strong>&quot;空之神 = 阿斯莫代&quot;是推断</strong>（任务内只到&quot;空之主&quot;&quot;我之造主&quot;这一层，BWIKI 搜&quot;阿斯莫德&quot;0 条）；②尼西里塔、梅兰塔、劳姆希尔妲在 BWIKI <strong>没有独立页</strong>（raw 404），只能依任务页考据；③版本写作&quot;月之六&quot;，具体是第几个小版本，资料里只有&quot;月之六&quot;这一层。</p>
+<p><strong>资料源</strong>：BWIKI（<code>_资料\007-山中好长日\</code> 的 <code>A-*</code> 15 页 / <code>B-*</code> 19 页 / <code>C-*</code> 4 页 + <code>资料卡.md</code>）。</p>
 <hr></details>
 <details><summary>名字与彩蛋</summary><ul><li><strong>切片辖域·陶</strong>：&quot;陶&quot;既是陶土，也是&quot;陶铸&quot;——<strong>一个把人和物烧制成器、永久保存的地方</strong>。名字起得很冷。</li><li><strong>伊斯托利亚</strong>（Istoria）：和 history／story 同源。<strong>一个记得所有消亡文明的人，叫&quot;历史&quot;</strong>。</li><li><strong>德克斯特</strong>（Dexter）：拉丁语&quot;右的、灵巧的&quot;。它被叫&quot;小右&quot;，是因为派蒙随手起的——<strong>名字是别人给的</strong>，这一点到后面会变重。</li><li><strong>劳姆希尔妲</strong>（Rumhilda）：古德语里&quot;名声&quot;＋&quot;战斗&quot;。她的碑上却写着&quot;只活一次不算数&quot;——<strong>一个被起了战士名字的人，最后选了去活</strong>。</li><li><strong>一个我没有写进正文的呼应</strong>：过场提示说，大阿卡狄亚的遗民同时供奉&quot;<strong>千风之母</strong>&quot;和两座殿——供奉<strong>时之主</strong>的圣殿留在地上成了遗迹，供奉<strong>空之主</strong>的圣殿留在了天上。001 里提过，渊下宫人管&quot;时间之执政&quot;叫<strong>卡伊洛斯</strong>，真名倒写是<strong>伊斯塔露</strong>。<strong>&quot;时之主&quot;是不是她，官方没点名</strong>——这是我的联想，别当结论。</li></ul>
 <hr></details>
@@ -2211,10 +2438,10 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <section id='p008' style='margin-top:2.5rem'><div class='kicker'>须弥卷 · 008</div>
 <h1>沙漠书（黄金梦乡 / 旧语新知 / 比勒琪丝的哀歌 / 善恶的赫瓦雷纳）</h1>
 <div class='mt' style='color:var(--muted);font-size:.86rem'>须弥 · 大赤沙海 / 千壑沙地 / 荒石苍漠（3.1–3.6，含 6.6 补全） | 全篇已写完（共 6 天：5 剧情 + 1 收束日）</div>
-<blockquote><p>区域：须弥 · 大赤沙海 / 千壑沙地 / 荒石苍漠（3.1–3.6；6.6 主线补全） · 建议分 <strong>6 天</strong>读（5 天剧情 + 1 天收束日）· 按人讲，不按任务讲 · 写作日期：2026-11-04（第 1–2 天）· 11-05（第 3 天）· 11-23（第 4–6 天）· 11-23（第 4–6 天）</p></blockquote>
-<div class='chips'><a class='chip' href='#d1'>第 1 天</a><a class='chip' href='#d2'>第 2 天</a><a class='chip' href='#d3'>第 3 天</a><a class='chip' href='#d4'>第 4 天</a><a class='chip' href='#d5'>第 5 天</a><a class='chip' href='#d6'>第 6 天</a></div>
+<blockquote><p>区域：须弥 · 大赤沙海 / 千壑沙地 / 荒石苍漠（3.1–3.6；6.6 主线补全） · 建议分 <strong>6 天</strong>读（5 天剧情 + 1 天收束日）· 按人讲，不按任务讲 · 写作日期：2026-11-04（第 1–2 天）· 11-05（第 3 天）· 11-23（第 4–6 天）</p></blockquote>
+<div class='chips'><a class='chip' href='#p008-d1'>第 1 天</a><a class='chip' href='#p008-d2'>第 2 天</a><a class='chip' href='#p008-d3'>第 3 天</a><a class='chip' href='#p008-d4'>第 4 天</a><a class='chip' href='#p008-d5'>第 5 天</a><a class='chip' href='#p008-d6'>第 6 天</a></div>
 <hr>
-<h2 id='d1'>第 1 天：他抱着她的灰，走进沙里</h2>
+<h2 id='p008-d1'>第 1 天：他抱着她的灰，走进沙里</h2>
 <h3>为什么讲这一段</h3>
 <p>沙漠这一篇，我不按任务顺序讲，<strong>按人讲</strong>。</p>
 <p>第一个人是赤王。他是这片沙海的起点：三王的盟约、花神的死、天上落下来的那根钉子、阿如和黄金梦乡，都是从这个人身上长出来的。把他说清楚，后面的人才站得住。</p>
@@ -2228,6 +2455,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>图纸上写着名字：<strong>永恒绿洲</strong>。</p>
 <p>园子的地基，是一根钉子。</p>
 <p>那根钉子从天上落下来的时候，把草甸、林子、河道一起埋进了沙里。它太大，也太深，谁也拔不动，于是就成了地基。</p>
+<p><strong>他把她的墓，砌在了那件毁掉她世界的东西上。</strong></p>
 <h3>二、酒桌</h3>
 <p>很多年前，这里还不是沙。</p>
 <p>那时候这片地方叫「瓦力·韦杰」，是他们三个人一起建的乐园。花神管欢宴，赤王管权威，树王管生命。每到夜里，三个人就在同一张桌子边坐下，喝酒，吵架，辩一些谁也说服不了谁的道理。</p>
@@ -2243,6 +2471,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>天使有一条规矩，从出生就刻在身上：<strong>不能与人类相爱。</strong> 一旦爱上，形体就会散。</p>
 <p>她们里有一部分人没守住这条规矩。她们爱上了人，也护着人——在天地打仗的那几年，她们站在人这边，替人挡，替人求，替人把不该给的东西给了出去。</p>
 <p>天理发怒了。</p>
+<p><strong>包庇人类的天使被剥去名讳与形骸，失去了与天空的联系，也失去了教化的能力。</strong> 她们不再能回应祈祷，不再能开口说话。她们还剩下一点本能：看见宝物，就飞过去，替人引路。</p>
 <p>那就是今天随处可见的<strong>仙灵</strong>——那些飘在山林里、引着你去找宝箱的小东西。</p>
 <p>花神是她们的后裔。</p>
 <p>她没有退化。她只是回不去了。</p>
@@ -2278,6 +2507,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>是一根钉子。</p>
 <p>钉子插进地里，把草甸和林子一起埋进沙里。乐土上的风忽然大起来，黄沙漫天，几天之内吞掉了整片绿。</p>
 <p>赤王从蔽天的风沙里走回来。</p>
+<p><strong>花的女主人，再也没有出现过。</strong></p>
 <h3>七、阿如</h3>
 <p>他在沙里造了一座城，叫<strong>阿如</strong>。</p>
 <p>他要造一个不会再有悲伤的世界：没有死亡，没有离别，没有谁会被天理罚成一只不会说话的小东西。他把这套图纸叫作<strong>黄金梦乡</strong>。</p>
@@ -2288,6 +2518,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>于是他改了图纸。他一条一条地划掉自己定下的规矩：</p>
 <blockquote><p>摘除七之轮转，因为深秘的叙事会被阻断。</p><p>摘除恐惧与哀伤，因此要消除生死的隔阂。</p><p>摘除日月与重量，因为不应有时空的藩篱。</p><p>摘除规定、裁决、施恩的原初之理，这样她便不会为同族所受的责罚而害怕。</p><p>摘除飞禽、走兽、游鱼，龙与人，其数为七的僧王，这样谁都无法窃取智慧。</p></blockquote>
 <p>他划掉的每一条，都是在给一个人腾位置。</p>
+<p><strong>那座城最后没有盖完。</strong> 他把自己埋进了迷宫深处，去碰那些不该碰的东西；三个进谗言的人围着他转；等他再出来的时候，人已经不太像人了。</p>
 <p>最后，他和树王联手，把禁忌知识从世界上清掉了。</p>
 <p>代价是他自己。</p>
 <p>有人说，他骗草龙王把自己吞了下去。也有人说，他只是走进了沙里，再没出来。</p>
@@ -2296,13 +2527,15 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>不大。一圈白石，几道水渠，几棵长得不太好的棕榈。风从门里穿过去，把池子里的水吹出一层皱。</p>
 <p>工匠们退到外面。他一个人走进去，把门带上。</p>
 <p>门里没有尸体。坛子是空的。</p>
+<p><strong>他给她造的是一座没有人的墓。</strong> 因为他不承认她死了——或者说，他承认，但他要留一个地方，让那件事看起来像是还没有发生。</p>
 <p>那扇门后来一直关着。</p>
 <p>沙从门缝里灌进去，一年一年，把台阶埋了。</p>
 <hr>
+<p><strong>第一天到这里。</strong></p>
 <p>这一天讲的是一个人怎么把爱变成一场灾难：他替她讨一笔她从来没让他讨的债，用整片土地做抵押，最后连自己也赔了进去。</p>
 <p>沙漠的第一层就这么厚：<strong>天理罚了天使，天使的后代想讨回来，于是有了三王、有了桥、有了钉子、有了沙。</strong> 后面的所有人——婕德、利露帕尔、那些在沙里活了上千年的人——都站在这层沙上。</p>
 <hr>
-<h2 id='d2'>第 2 天：她杀了养大她的部族</h2>
+<h2 id='p008-d2'>第 2 天：她杀了养大她的部族</h2>
 <h3>一、沙里的孩子</h3>
 <p>婕德生在沙里。</p>
 <p>她记事早。最早的一件事，是母亲的手——那双手上有墨，洗不干净，指甲缝里是黑的。母亲叫<strong>优菲</strong>，是外来的人，会读一种很老的文字。</p>
@@ -2318,6 +2551,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>散的原因，就是优菲。</p>
 <p>萨梅尔要那篇祷文。不是要纸，是要“能开门”这件事。他找了很久，最后决定：把这个外来女人当“病灶”切掉。</p>
 <p>他杀她的时候，用的是刀，很快。</p>
+<p><strong>他连一句为什么都没说。</strong></p>
 <p>父亲回来的时候，屋里已经没人了。</p>
 <p>那天晚上，他把女儿抱上马，头也不回地离开了塔尼特。</p>
 <h3>三、两个男人</h3>
@@ -2344,6 +2578,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>他笑着说了这句话，然后整个人开始融进那座遗迹里——不是死，是<strong>升</strong>：他的身体变成了机关的一部分，声音变成了从墙里传出来的回音。</p>
 <p>哲伯莱勒冲上去。</p>
 <p>那一场打得很短。父亲把斧子劈进了萨梅尔的胸口，萨梅尔的手也穿进了父亲的胸口。两个人一起倒下去，倒在那座已经“活”过来的陵里。</p>
+<p><strong>他们同归于尽。</strong></p>
 <p>婕德跑过去的时候，只捡到一把斧子。</p>
 <h3>五、塔尼特</h3>
 <p>父亲死后，婕德去了塔尼特。</p>
@@ -2355,6 +2590,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>她替芭别尔做了很多事。第一件，是清洗八位长老。</p>
 <p>——八个人，一个晚上，理由各不相同：有人“通外”，有人“不敬”，有人“老了”。婕德一个个去，一个个办完，回来复命。</p>
 <p>芭别尔摸着她的头说：好孩子。</p>
+<p><strong>那时候婕德真的以为，自己终于有家了。</strong></p>
 <h3>六、绿洲</h3>
 <p>后来他们去找“镇灵之母”。</p>
 <p>那东西被装在一只透明瓶子里，瓶子里有光，光里有声音。芭别尔要它，阿萨里格要它，所有人都要它。</p>
@@ -2387,19 +2623,23 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>有一件事是确定的：她和旅行者告别的时候，很平静。</p>
 <p>她没有哭，也没有笑。她把那把斧子背在背上——那是她父亲的——然后往沙里走。</p>
 <p>沙把她的脚印填平了。</p>
+<p><strong>就像很多年前，另一个人的脚印被填平一样。</strong></p>
 <hr>
+<p><strong>第二天到这里。</strong></p>
 <p>这一天讲的是一个女孩怎么把“家”变成“仇”：她想要一个能待的地方，于是去了杀母者所在的部族；她想要被当成家人，于是成了那把最顺手的刀；她替主母杀光了所有挡路的人，最后发现，那把刀迟早也会被扔掉。</p>
+<p><strong>她不是天生的恶人。她是一层层被造出来的。</strong></p>
 <p>第三天，换一个人。</p>
 <p>一个被装在瓶子里、分成了七份、在沙里等了几千年的东西。</p>
 <hr>
 <blockquote><p><strong>第 3 天预告</strong>：她曾是一个王国最信任的声音。她一句话，毁了一座城；赤王把她劈成七块，装进七只瓶子。而她一直在等一个人来问她：你想不想出去？</p></blockquote>
 <hr>
-<h2 id='d3'>第 3 天：她被切成七块，装进七只瓶子</h2>
+<h2 id='p008-d3'>第 3 天：她被切成七块，装进七只瓶子</h2>
 <h3>一、睡莲里生出来的东西</h3>
 <p>花神造镇灵的时候，用的是睡莲。</p>
 <p>不是随便一朵。她走过荒地，脚跟磨破，血滴进沙里，沙里长出溪，溪边生出夜一样蓝的睡莲。她坐在莲边，把自己的声音分了一点出去——那点声音落进莲心，莲就开了。</p>
 <p>开出来的东西，是<strong>镇灵</strong>。</p>
 <p>她们不是人，也不是神。她们是“语言”本身：会唱歌，会斟酒，会说话，会在一句话里放进让人心软的东西。花神在的时候，她们是宴会上的乐师和侍女；花神不在了，她们还剩下一样本事——</p>
+<p><strong>说话。</strong></p>
 <p>在所有的镇灵里，最大的一位，叫<strong>利露帕尔</strong>。</p>
 <p>她是“镇灵之母”。后来的人这么叫她，因为她是第一个，也是最强的一个。</p>
 <h3>二、赤王的命令</h3>
@@ -2418,6 +2658,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>——书里写得很简单，一句话：</p>
 <blockquote><p><strong>奥尔玛兹曾是利露帕尔的爱人，他因镇灵的爱而从牧羊人成为人中之王。</strong></p></blockquote>
 <p>“因镇灵的爱”。不是“因镇灵的辅佐”，也不是“因镇灵的力量”。是爱。</p>
+<p><strong>一个会说话的东西，爱上了一个不会说话的人。</strong></p>
 <h3>四、居尔城</h3>
 <p>有了她，奥尔玛兹什么都有了。</p>
 <p>她去替他说话。她走进一个个部落，坐在帐篷里，跟族长喝一碗酒，说几句话；说完，那个部落就愿意出兵了。她替他把散沙一样的人聚起来，告诉他该打谁、该跟谁结盟、什么时候动手。</p>
@@ -2425,6 +2666,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>然后他们建了一座城，叫<strong>居尔城</strong>。</p>
 <p>奥尔玛兹做了居尔城的首任藩王。他认赤王做“大宗主”，向周围的部族、城邦、属州要奴隶，用奴隶修宫殿、修神殿、修朝拜赤王的高台。</p>
 <p>城越来越大。</p>
+<p><strong>利露帕尔看着它变大，也看着它变。</strong></p>
 <h3>五、“他令我失望了”</h3>
 <p>有一句话，被刻在石头上，留了下来：</p>
 <blockquote><p><strong>我曾以为奥尔玛兹将为沙漠带来全新的秩序，令沙海的渺小世界告别奴役，但他令我失望了。</strong></p></blockquote>
@@ -2433,6 +2675,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>但不管是说的，这句话都成立。</p>
 <p>因为居尔城建起来之后，奥尔玛兹做的事，和他推翻的那个人做的事，一模一样：<strong>要奴隶，修宫阙，让所有人抬头看他的塔。</strong></p>
 <p>她自己就是那个替他把人聚起来的人。她说的每一句话，都变成了他塔上的一块砖。</p>
+<p><strong>她把他从一个放羊的人，说成了一个王。然后这个王，变成了他曾经反对的东西。</strong></p>
 <h3>六、那场大宴</h3>
 <p>后来有一场大宴。</p>
 <p>书上写得很细，细到有点残忍：</p>
@@ -2440,8 +2683,10 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>三百个人，一夜之间，死在一罐蜜糖里。</p>
 <p>而传说是这么说的：<strong>是利露帕尔干的。</strong></p>
 <p>“那个把奥尔玛兹全家用蜜糖溺死的凶灵。”——后来的人这样叫她。婕德第一次听到这个名字的时候，说的就是这句话。</p>
+<p><strong>可书里写得很清楚：下毒的人是希琳。</strong></p>
 <p>那为什么所有人都说是她？</p>
 <p>因为她是那个“会说话的东西”。一座城死了三百个人，总得有一个名字来背这件事；而她是全城最会说话、也最像“妖物”的那一个。</p>
+<p><strong>没有人愿意相信，一个放羊出身的人，是被自己人毒死的。他们更愿意相信，是一个不是人的东西，用甜的东西害了他。</strong></p>
 <h3>七、七份</h3>
 <p>赤王回来了。</p>
 <p>他是从很远的地方回来的。回来的时候，居尔城已经烧了半边，奥尔玛兹的三百个儿子躺在一间大殿里，蜜糖凝在地上，黑得像血。</p>
@@ -2455,6 +2700,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>她被关了多久？</p>
 <p>没人算得清。</p>
 <p>几千年里，瓶子在不同的地方：埋在沙里，藏在殿里，被当作宝物转手，被当作垃圾扔掉。有人把她捞起来，想知道她是什么；有人听见瓶子里的声音，吓得把瓶子砸了——瓶子没碎，声音还在。</p>
+<p><strong>她一直在等。</strong></p>
 <p>等有人来问她一个问题：你想不想出去？</p>
 <h3>九、她醒来</h3>
 <p>后来真的有人来了。</p>
@@ -2472,6 +2718,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>她愣了很久，然后说了那句谁听了都心里一紧的话：</p>
 <blockquote><p><strong>契约取消了。我想……我自由了？</strong></p></blockquote>
 <p>她说得很小心，像怕说错了就没了。</p>
+<p><strong>一个活了几千年的东西，第一次不知道“自由”该怎么用。</strong></p>
 <h3>十一、最后一次</h3>
 <p>她最后做了一件事。</p>
 <p>她没有回沙漠。她跟着一个叫<strong>尼可</strong>的人，去了蒙德。</p>
@@ -2481,18 +2728,22 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>那个女孩叫<strong>柯莱</strong>。</p>
 <p>她听完，什么也没要。她说：她给了我启示，那就已经足够了。</p>
 <p>利露帕尔看了她很久，然后走了。</p>
+<p><strong>这一次，她没有回瓶子，也没有回沙漠。她只是走了。</strong></p>
 <hr>
+<p><strong>第三天到这里。</strong></p>
 <p>这一天讲的是一个“语言”怎么毁掉一座城、又怎么被一座城毁掉：她替一个牧羊人说话，把他从沙窝里说成了王；王变成了他曾经反对的样子；一座城死了三百个人，所有人却把罪名安在她头上；赤王把她切成七块，装进七只瓶子，一关几千年。</p>
+<p><strong>她不是凶手。她是那个“最好怪的人”。</strong></p>
 <p>而她最后做的事，不是报仇，不是清算——是走了几千里路，去看一眼主人留下的最后一点痕迹，然后说：我很高兴。</p>
 <p>第四天，回到那座没盖完的城。</p>
 <hr>
 <blockquote><p><strong>第 4 天预告</strong>：赤王留下的东西，一直在沙里等着。它叫“阿如”，也叫“黄金梦乡”——一个用知识造出来的世界，门是开着的，进去的人，从来没有回来过。</p></blockquote>
 <hr>
-<h2 id='d4'>第 4 天：守墓的村子，决定不再守了</h2>
+<h2 id='p008-d4'>第 4 天：守墓的村子，决定不再守了</h2>
 <h3>一、村口</h3>
 <p>阿如村在沙海的边上。</p>
 <p>再往里走，就是赤王陵。村子不大，几十户人家，一口井，几棵椰枣树，墙是沙色的，和沙分不清。商队从这儿过，歇脚、补水、换骆驼，然后往更深的沙里去。</p>
 <p>村口总有一个人坐着。</p>
+<p><strong>坎蒂丝</strong>。她坐在那块被晒得发白的石头上，腿上横着一杆长枪，眼睛一只是琥珀色，一只是浅蓝。过路的人都知道，那是赤王后裔的眼睛。</p>
 <p>有人问她守什么。</p>
 <p>她说：<strong>「阿如村乃是赤王后裔最后的安歇之所。」</strong></p>
 <p>这句话她说了很多年。说到后来，村里的小孩都会背了。</p>
@@ -2501,6 +2752,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>她守的是一个“最后”。赤王的血脉传到今天，只剩下这个村子；村里的人一年比一年少，年轻人往城里走，老人一个接一个地没。她算过，照这个速度，再过几十年，这个村子就会变成一片空房子。</p>
 <p>到那一天，她就是最后一个守墓人。</p>
 <p>她想过很多次，那天来了要做什么。</p>
+<p><strong>她没想到的是：她等不到那天，村子先等不下去了。</strong></p>
 <h3>三、学者</h3>
 <p>教令院的人来过很多次。</p>
 <p>年轻的学者想进陵，想写论文，想出名。他们带着尺子、拓包、记录本，站在村口，说“这是全须弥的遗产”。</p>
@@ -2517,9 +2769,11 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>赤王造的。他造它的时候说，这是给众生的乐园：没有死亡，没有离别，没有谁会被天理罚成一只不会说话的小东西。进去的人，要在门口念一段祷文。</p>
 <p>哲伯莱勒说过那段祷文的条件：</p>
 <blockquote><p><strong>「献上正确祷文的人将获准进入黄金梦乡，但这将是有去无回的旅途。」</strong></p></blockquote>
+<p><strong>“有去无回”不是威胁，是说明。</strong> 那不是一扇门，是一张收据——你交出去的东西，不退了。</p>
 <p>这些年，还是有人去。</p>
 <p>有的为了见死去的亲人，有的为了躲债，有的什么也不为，只是想知道门后面是什么。他们念完祷文，走进去。</p>
 <p>门不关。门一直开着。</p>
+<p><strong>只是没有人从里面走出来过。</strong></p>
 <p>最近的一个，叫萨梅尔。他进去的时候笑着，说要让赤王留下的东西认他做主人。</p>
 <p>他没再出来。</p>
 <h3>五、奶奶</h3>
@@ -2541,6 +2795,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>坎蒂丝说：不挖，也快没了。</p>
 <p>两个人坐了很久。</p>
 <p>最后索赫尔站起来，把椅子搬回屋里。</p>
+<p><strong>他没有说同意。他只是不再坐在门口了。</strong></p>
 <h3>七、开村</h3>
 <p>那一年，阿如村开了。</p>
 <p>不是把陵打开——陵一直关着，谁也没进去。开的是村子：商队可以常驻，学者可以登记进村，孩子可以去雨林上学，走的人可以回来。</p>
@@ -2552,13 +2807,16 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <h3>八、墓</h3>
 <p>陵还在那儿。</p>
 <p>沙一年一年往门口堆，堆到后来，门只剩一半露在外面。</p>
+<p><strong>里面没有人，外面的人也不再问里面有什么了。</strong></p>
 <hr>
+<p><strong>第四天到这里。</strong></p>
 <p>这一天没有神，没有怪物，也没有谁死。只有一个村子，守了几百年的一座墓，和一句说了几百年的话。</p>
+<p><strong>“守着过去”听上去很崇高，可它是要有人付账的</strong>——付账的是那些没有学上、没有水喝、没有明天的小孩。</p>
 <p>坎蒂丝最后做的决定，不是“不守了”，是<strong>换一种守法</strong>：把墓留在沙里，把人留在活人的世界里。</p>
 <p>第五天，往沙海北边走。</p>
 <p>那里还有一片沙漠，另一套神话，和一群不肯死的人。</p>
 <hr>
-<h2 id='d5'>第 5 天：一个小东西，想当勇者</h2>
+<h2 id='p008-d5'>第 5 天：一个小东西，想当勇者</h2>
 <h3>一、北边</h3>
 <p>沙海往北，沙变了颜色。</p>
 <p>不是金黄，是灰的，像烧过。再往里走，地陷下去，陷成一个巨大的坑——<strong>荼泥黑渊</strong>。坑底没有水，只有黑，和黑里透出来的一点青光。</p>
@@ -2568,6 +2826,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <h3>二、花灵</h3>
 <p>五百年前，这里不是这样。</p>
 <p>五百年前那场灾厄烧过整片土地，烧完之后，剩下两样东西：<strong>甘露</strong>，和一只叫<strong>西摩格</strong>的鸟。甘露落在土里，西摩格的羽毛落在甘露上，于是长出了一群小东西——</p>
+<p><strong>花灵。</strong></p>
 <p>巴掌大，会飞，翅膀像花瓣，说话像小孩，骄傲得不行。</p>
 <p>它们是这片土地自己长出来的“修复程序”：哪里有污秽，它们就去净化；哪里断了，它们就去接。它们不种地、不盖房、不记事，只做一件事——<strong>让这片地还能住人。</strong></p>
 <p>五百年来，它们一直在做这件事。</p>
@@ -2594,6 +2853,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>不是画面，是<strong>记忆</strong>——这棵树存下来的记忆：</p>
 <p>荒莽的群山里，勇士们拿着各色武器，身后是一线排开的花灵。黑云压过来，他们没有退。 漆黑的渊底，巨大的机械亮着微光，在黑火里护着逃难的人。 无边的荒原上，一个蒙面的剑士，一个独臂的贤者，背对着背，站在灵光里，对着潮水一样涌来的魔物。</p>
 <p>最后，所有的光收成一个小小的点，从树底升上去，把漆黑的天点着了。</p>
+<p><strong>那是五百年前那一战。</strong></p>
 <p>打赢了。代价是打的人全留在了那儿——勇士的血、机械的残骸、元祖的花灵。他们的意志没有散，顺着灵光回到母树里，变成雨，落下来。</p>
 <p>斯露莎看完，很久没说话。</p>
 <p>然后她说：原来花灵是这么来的。</p>
@@ -2603,6 +2863,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>污秽不肯走。它们从花心里涌出来，变成怪物。</p>
 <p>那一场打得很久。</p>
 <p>斯露莎一直在旁边喊：左边！上面！小心！——她打不过那些东西，可她不肯躲。她的翅膀被烧掉一半，还在喊。</p>
+<p><strong>她真的把自己当勇者。</strong></p>
 <h3>七、小与大</h3>
 <p>祭水之仪完成的时候，天亮了。</p>
 <p>不是太阳出来，是灵光升上去，把天照亮了。整片荒石苍漠，一点一点，从灰变回土色。</p>
@@ -2611,17 +2872,24 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>派蒙说：你差点就没命了。</p>
 <p>她说：那也算勇者。</p>
 <hr>
+<p><strong>第五天到这里。</strong></p>
 <p>这一天讲的是“小”：一群巴掌大的东西，守着一片大得看不见边的地。</p>
 <p>五百年前，是元祖的花灵和凡人一起把灾厄挡下来的；五百年后，来收拾残局的还是花灵和凡人。<strong>神在的时候，人求神；神睡了，人才发现，地一直是自己在守。</strong></p>
 <p>明天是最后一天。</p>
 <p>不讲新的人，把前面五个人的账，一起算一算。</p>
 <hr>
-<h2 id='d6'>第 6 天：这片沙里，到底埋了什么</h2>
+<h2 id='p008-d6'>第 6 天：这片沙里，到底埋了什么</h2>
 <h3>一、五个人</h3>
 <p>这五天，讲了五个人。</p>
+<p><strong>赤王</strong>：他替花神讨一笔她没让他讨的债，用整片土地做抵押。他造了阿如，造了黄金梦乡，最后发现他要的不是乐园，是三个人再坐回那张桌子。他把命赔了进去。</p>
+<p><strong>婕德</strong>：她要一个家。她去了杀母者的部族，成了最顺手的刀，最后把那个部族杀了。她得到了自由，也得到了一辈子的通缉。</p>
+<p><strong>利露帕尔</strong>：她曾是一个王国最信任的声音，一句话毁了一座城。赤王把她劈成七块装进瓶子，她在沙里等了几千年，等到女主人死了、契约废了，才终于说：我自由了。</p>
+<p><strong>坎蒂丝</strong>：她守一座已经死掉的王族的墓。守到最后她发现，墓没塌，村子先撑不住了。她把村门打开，把墓留在沙里。</p>
+<p><strong>斯露莎</strong>：一个巴掌大的花灵，非说自己是勇者。她的神睡了，她就自己去把神叫醒。</p>
 <p>五个人，五种“放不下”：放不下一个人、放不下一个家、放不下一句承诺、放不下一座墓、放不下一片地。</p>
 <h3>二、一条线</h3>
 <p>把五个人串起来，是一条很长的因果：</p>
+<p><strong>天理罚了天使</strong> → 天使退化成仙灵 → 仙灵的后代花神流落沙漠 → 花神为赤王打开天空与深渊的门 → 花神死，天钉落下，草甸成沙 → 赤王造阿如，失败，死 → 沙里长出新的国家和新的人 → 他们各自去讨各自的债。</p>
 <p>这条线的起点在天上，终点在沙里。<strong>中间每一个环节，都是上一个人的“好意”变成下一个人的灾难。</strong></p>
 <h3>三、旧账</h3>
 <p>沙漠这条线，跟我们已经写过的几篇是通着的：</p>
@@ -2633,9 +2901,11 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <h3>五、最后</h3>
 <p>沙漠这一篇，说到底讲的是一个字：<strong>留</strong>。</p>
 <p>赤王想留住一个人，婕德想留住一个家，利露帕尔想留住一句承诺，坎蒂丝想留住一座墓，斯露莎想留住一片地。</p>
+<p><strong>没有一个人留住了。</strong></p>
 <p>但他们留下的东西——城、刀、瓶子、村口那块石头、一朵开了的花——都还在沙里。<strong>沙不记人，沙只记形状。</strong></p>
 <p>所以这片沙才这么厚：它不是沙，是五千年里所有“没留住”的东西，一层一层压出来的。</p>
 <hr>
+<p><strong>沙漠写完了。</strong></p>
 <p>五个人，一条线，一片沙。</p>
 <p>下次开新篇，我们往北走——去至冬，那也是一个雪的国家，也在等一个人替它把话说完。</p>
 <hr>
@@ -2643,18 +2913,27 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <ul><li><strong>镇灵 = 花神以睡莲所造、权能为「语言」、花神死后转效忠赤王</strong>：《须弥》页与花神相关文本。</li><li><strong>利露帕尔 = 「镇灵之母」「睡莲之女」、受赤王之命寻找并辅佐凡人之王</strong>：《向导笔记·人物》。</li><li><strong>奥尔玛兹 = 牧羊人，因镇灵之爱成为人中之王</strong>：《居尔城的记忆》利露帕尔原话。</li><li><strong>推翻暴君胡瓦斯特拉、建居尔城、任首任藩王、认赤王为大宗主、索取奴隶建宫阙</strong>：《沙上楼阁史话》（《须弥》页引）。</li><li><strong>「我曾以为奥尔玛兹将为沙漠带来全新的秩序……但他令我失望了」</strong>：《万国诸卷拾遗·须弥》碑文（<strong>说话者未署名</strong>）。</li><li><strong>大宴与蜜糖</strong>：《希鲁伊与希琳的故事》「希琳将蝎毒滴入蜜糖，呈予藩王奥尔玛兹与他的三百名子嗣……只有基斯拉与希琳幸存」。</li><li><strong>「用蜜糖溺死的凶灵」 = 利露帕尔的传说形象</strong>：《流沙如泪的神殿》婕德台词。</li><li><strong>绝罚：神魂分七份，交七位贤者分别藏于不同处</strong>：《元能尖碑》（《须弥》页引）。</li><li><strong>「一万万分之一」的力量</strong>：《魔瓶镇灵·利露帕尔》物品介绍。</li><li><strong>「她已经不在这里了，他骗了我们，骗了我们所有人」「契约取消了。我想…我自由了？」</strong>：《永恒的葱茏之梦》。</li><li><strong>6.6 尾声见柯莱</strong>：《你的往事如一座花园》。</li></ul>
 <ul><li><strong>3.1 黄金梦乡</strong>：博尼法兹委托、纳赫蒂加尔与提尔扎德失踪、舍身步道陷坑、奔奔与赤沙石板、秘仪圣殿、赤王陵、圣显厅三重试炼、萨梅尔「升入阿如」。</li><li><strong>「献上正确祷文的人将获准进入黄金梦乡，但这将是有去无回的旅途」</strong>：《热砂之梦》哲伯莱勒。</li><li><strong>「我必须……把我自己所见的一切都如实记录下来」</strong>：提尔扎德，《热砂之梦》。</li><li><strong>黄金梦乡的定义（构想层／保存在阿如内部／任务名）</strong>：《向导笔记·知识》。</li><li><strong>旧语新知</strong>：索赫尔、卡兰塔里、「二重证据」、渡厄厅与衡准大厅。</li><li><strong>阿如村</strong>：坎蒂丝（「阿如村乃是赤王后裔最后的安歇之所」）、库尔苏姆（「对消失的东西抱有执念，是不切实际的疯狂行为」）、伊萨克。</li><li><strong>3.6 善恶的赫瓦雷纳</strong>：彼时漫天异彩、锋刃林游增记（米希尔）、觉醒的正声（拉沙鲁／四鼓）、如是灵光悉示现（花冠／灵光绝唱／那先朱那叛变）、集·苦·灭（荼诃遗迹重炮）、蒂尔·亚什特的赞歌（荼泥黑渊／万种母树／染境／三枚慈心／祭水之仪）。</li><li><strong>花灵≠镇灵</strong>：花灵为五百年前甘露与西摩格所生；镇灵为花神以睡莲所造。</li><li><strong>6.6 第九、十幕</strong>：世界树被博士以「死」侵入、纳西妲昏迷、学者撤缄默之殿、民众撤阿如村、求阿佩普借绿洲之心、无智镇灵沙暴、利露帕尔平息；教令院改造阿如重启虚空、火神之心、击杀博士、纳西妲烧树七天七夜、阿如接任世界树、七柱出狱（赫里沙夫「将我等从阿如这牢狱中放出的，正是须弥的子民」）。</li><li><strong>尾声</strong>：利露帕尔随尼可见柯莱后心愿了结。</li></ul>
 <ul><li><strong>阿如村与坎蒂丝</strong>：「阿如村乃是赤王后裔最后的安歇之所」（坎蒂丝）；村中库尔苏姆、伊萨克。</li><li><strong>索赫尔与「二重证据」</strong>：《旧语新知》——教令院老学者索赫尔只认「进过赤王陵的证据」，卡兰塔里被赶回。</li><li><strong>斯露莎与花灵</strong>：《善恶的赫瓦雷纳》线（彼时漫天异彩 → 荼泥黑渊 → 万种母树）；花灵为五百年前甘露与西摩格所生，<strong>与镇灵不是同一物种</strong>。</li><li><strong>阿如的三张脸</strong>：赤王死前＝没盖完的乐园；3.x＝牢狱（七柱被封）；6.6＝接任世界树。</li></ul>
+<p><strong>我的推断 / 小说化（第 4–6 天）</strong>：①坎蒂丝在村口坐着的日常、索赫尔赶人的细节、斯露莎「想当勇者」的自我定位，是按原文性格写的小说化；②第 6 天把全篇收成「五个人、一条线」是我的结构选择。</p>
+<p><strong>查不到 / 有争议（第 4–6 天）</strong>：①6.6 阿如接任世界树之后的长期代价，官方未写；②七柱搬去缄默之殿后的后果未写；③婕德自立佣兵团后的结局未给。</p>
+<p><strong>我的推断 / 小说化</strong>：①「利露帕尔在瓶子里等了几千年、被转手、被砸」的具体经历是我写的，原文只说被封印、被唤醒；②「第一次见奥尔玛兹时他正挖羊羔」是小说化；③「她把他从牧羊人&#x27;说成&#x27;了王」是我的概括，原文是「因镇灵的爱而从牧羊人成为人中之王」；④一个活了几千年的东西第一次不知道自由怎么用是我的解读。</p>
+<p><strong>查不到 / 有争议</strong>：①投毒的<strong>主谋</strong>是谁，官方文本只写希琳下毒，<strong>未明说利露帕尔是否参与</strong>；民间传说把罪名安在她头上——我的处理是书里写希琳、传说说是她，两者并列；②「奥尔玛兹令我失望了」的说话者未署名；③利露帕尔被封印的<strong>具体年数</strong>无文本；④她最后是否消散——6.6 尾声她随尼可离开、心愿了结，<strong>用词是离开与了结，不是明确的死</strong>。</p>
+<p><strong>我的推断 / 小说化</strong>：①赤王与花神的<strong>酒桌、摊牌、桥</strong>的具体场景与对白，是我按原文逻辑写的（原文只有结论与零星引文）；②「她走的那天」「他手心的疤」「坛子是空的」等细节是我的；③优菲教婕德唱的那支歌、屋里的场景、斧子的来历，是我的小说化；④「八长老一个晚上清完」是按任务结构压缩的，原文分散在多段；⑤&quot;三个进谗言的人&quot;我未点名，因为原文此处含糊。</p>
+<p><strong>查不到 / 有争议</strong>：①三道谜题<strong>谜面</strong>无文本；②「赤王与树王联手清禁忌知识」见于 BWIKI 编辑整理，<strong>未获 3.2 原文逐字支撑</strong>（写作时按&quot;官方大意&quot;处理，未写成原话）；③花神之死<strong>两说并存</strong>，官方未裁定；④婕德&quot;八长老&quot;只查到八个名字；⑤婕德佣兵团的名字、奔奔的来历，均查不到。</p>
+<p><strong>资料源</strong>：BWIKI（<code>_资料\008-沙漠书\</code> 的 <code>A-*</code> 68 页 / <code>B-*</code> 47 页 / <code>C-*</code> 30 页 / <code>D-*</code> 53 页 / <code>E-*</code> 36 页 + <code>资料卡-总.md</code>）。</p>
 <hr></details>
 <details><summary>名字与彩蛋</summary><ul><li><strong>阿赫玛尔</strong>：阿拉伯语“红”。赤王 = “赤”砂之王，<strong>名字就是颜色</strong>。</li><li><strong>娜布·玛莉卡塔</strong>：Nabu 是两河流域的书写与智慧之神——<strong>一个被造的光，起了书写之神的名字</strong>。</li><li><strong>帕蒂莎兰</strong>：波斯语系花名，近“天堂之花”。</li><li><strong>阿如</strong>：阿拉伯语“乐园／伊甸”。赤王给那台机器起的名字，直译就是“paradise”。</li><li><strong>婕德</strong>（Jeht）：在沙漠语里常被读作“慷慨、尊贵”。<strong>一个被当刀养大的人，名字的意思是“尊贵”。</strong></li><li><strong>芭别尔</strong>（Babel）：与“巴别塔”同源——<strong>一个想把自己的话变成神的话的人</strong>，起名叫“巴别”。</li><li><strong>「猎鹰」</strong>：现实里的猎鹰要“熬”——蒙眼、断食、让它认主。塔尼特养孩子的方法，和熬鹰一模一样。</li></ul>
 <hr></details>
 <details><summary>现实对照</summary><p>这两天讲的是同一种失败，只是方向相反。</p>
+<p><strong>赤王</strong>是“我替你把世界修好”——他从没问过对方要不要。他把爱变成工程，把工程变成抵押，最后拿整片土地和自己的命去填。</p>
+<p><strong>婕德</strong>是“我只想有个家”——她明知道那个部族杀了她母亲，还是去了；明知道猎鹰是刀，还是当了。因为<strong>“被需要”这件事，比“正确”更让人上瘾</strong>。</p>
 <p>现实里这两种人都不少见：一种用“为你好”替所有人做决定；一种为了留在某个群体里，替它做最脏的事。<strong>他们的共同点是——都以为自己在爱。</strong></p></details></section>
 <section id='p009' style='margin-top:2.5rem'><div class='kicker'>至冬卷 · 009</div>
 <h1>至冬</h1>
 <div class='mt' style='color:var(--muted);font-size:.86rem'>至冬 · 至冬堡 / 白冕宫 / 新基捷城 / 如翼之峰（7.0–7.3） | 第 1–3 天已写完，其余待写</div>
 <blockquote><p>区域：至冬 · 古兽冰原 / 白桦雪葬地 / 永凝冻土 / 焰羽谷 / 霜殛寒峰 / 新基捷城 / 如翼之峰（7.0–7.3） · 分 <strong>10 天</strong>读（9 天剧情 + 1 天收束日）· <strong>讲稿体</strong> · 写作日期：2026-12-19（第 1 天）· 12-20（第 2 天）</p></blockquote>
-<div class='chips'><a class='chip' href='#d1'>第 1 天</a><a class='chip' href='#d2'>第 2 天</a><a class='chip' href='#d3'>第 3 天</a></div>
+<div class='chips'><a class='chip' href='#p009-d1'>第 1 天</a><a class='chip' href='#p009-d2'>第 2 天</a><a class='chip' href='#p009-d3'>第 3 天</a></div>
 <hr>
-<h2 id='d1'>第 1 天：雪国之前</h2>
+<h2 id='p009-d1'>第 1 天：雪国之前</h2>
 <h3>为什么讲这一段</h3>
 <p>至冬是第七章的舞台，也是「反主」那条线最后要走到的地方之一。</p>
 <p>可要讲至冬，得先把时间往回倒六千多年：那时候还没有雪，有一座黄金城；城里的人想造一个空着的神位——而那个位子空着，是因为一条龙<strong>走了</strong>。</p>
@@ -2685,6 +2964,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>那时候的至冬还不叫雪国。它有草甸、有矿石、有城。城的名字叫<strong>亥珀波瑞亚</strong>，人们也称它「<strong>终北</strong>」。</p>
 <p>尼伯龙根“被毁灭之后”——《至冬》页的原话——「<strong>原初之人</strong>」的座位<strong>空悬</strong>了。</p>
 <p>这个「原初之人」，还有一个名字：<strong>那菈延</strong>；以须弥古语写来，读作「<strong>偃卧大洋</strong>」。</p>
+<p><strong>注意：它不是一个种族，也不是“第一个人类”。它更像是一个“位格”</strong>——官方另一处说得很直白：成为「原初之人」，就是「拥有了<strong>超越者之位</strong>」，届时「<strong>世界的变革就将产生</strong>」。</p>
 <p>亥珀波瑞亚人看见了机会：造一个“能企及尼伯龙根曾拥有的权柄”的「原初之人」，<strong>制造自己的神明</strong>。</p>
 <p>他们用的材料，是<strong>原初冰龙的血肉</strong>。</p>
 <p>（那只冰龙是不是尼伯龙根本龙，文本在同一段紧挨着写，但<strong>没有一句直接说“就是”</strong>——这里只能算偏向成立的推断。）</p>
@@ -2698,6 +2978,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <blockquote><p>若是胆敢再凝视他人的眼瞳，将本应属于众生的怜爱献予一人，那得赐于高天的瑰美形体便要溃散成风……直至那堕落者的残躯<strong>蜷成仙灵</strong>。</p></blockquote>
 <p>仙灵，就是退化的天使。</p>
 <p>——现在讲那件事。</p>
+<p><strong>记述者</strong>里有一位，违背了“不可干涉观察对象”的律则：他把自己的意识<strong>宿进一个少年的身躯</strong>，走进黄金城。少年在终北的银树下，遇到了「<strong>最初的天使</strong>」。</p>
 <p>他向她说了自己的来历，唱给她听“从未见证的美梦”。</p>
 <p>于是：</p>
 <blockquote><p>以爱为名的永恒星冕伴着心间陌生的悸动<strong>骤然迸裂</strong>，王座的主宰为她设下的<strong>桎梏顷刻如蛛网裂散</strong>。</p></blockquote>
@@ -2716,6 +2997,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <blockquote><p><strong>自创造以来，从没有如此多的天使聚在一处。</strong></p></blockquote>
 <p>大地最古老的巨兽也来赴会。</p>
 <p>——这一场叛乱的结果，是<strong>天钉</strong>：光耀的精金塔像无花果树般倾倒；极北冰原上凡有血气的城邑，被幽蓝的晶钉尽行毁灭；妖精尖啸着化为银白的冰雾。</p>
+<p><strong>黄金城一夜之间没了，没入「影域」。</strong></p>
 <p>（那位天使长与「最初的天使」是不是同一位，<strong>官方没有明说</strong>；文本里也没有她的名字。我们只知道她被叫作“一度被视作晨星的长女”。）</p>
 <h3>六、白沙皇</h3>
 <p>那个“没有造完的神”，在一千年后醒了。</p>
@@ -2724,12 +3006,16 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>他从冰龙的尸骸里醒来——那个地方后来叫「<strong>冰映之镜宫</strong>」。</p>
 <p>他醒来的时候，亥珀波瑞亚已经被影域吞没，雪原上只剩下一群妖精——<strong>他们以为他是某种格外强大的同类。</strong></p>
 <p>于是他做了三件事。</p>
+<p><strong>第一，建城。</strong> 他建了全至冬第一座城——<strong>基捷</strong>（第 417 纪，约 <strong>三千一百七十年前</strong>），仿着妖灵先祖的习俗修。以基捷为中心，一个同盟长了出来，叫「<strong>苍星王廷</strong>」；百年之间，它的经济与政体都变了个样。</p>
+<p><strong>第二，打仗。</strong> 北边的兽怪联盟由「<strong>饮血者</strong>」穆斯季斯莱沃王统领，率着熊、狼、牛、水妖四族来打基捷。皇帝迎战，在基捷山麓、冰湖与平原三战三胜，亲手杀了穆斯季斯莱沃王。</p>
 <p>打完，他做了一件让后世记住他的事：<strong>把战死者的尸首收回来，送回各自氏族安葬。</strong> 他说：</p>
 <blockquote><p><strong>他们不是王，不是诞生自神圣的血脉，不是应当为王的，而我是苍星的继承者，是全体妖灵的庇护主。</strong></p></blockquote>
 <p>余下的妖灵氏族都来觐见。从这一天起，他<strong>自称为「白沙皇」</strong>。</p>
 <p>他还建了一支亲卫，叫「<strong>冬契军</strong>」——其中大多是风仙。</p>
+<p><strong>第三，开门。</strong> 他从终北的故墟回来以后，沉默了很久，在白桦林深处一个人想了很久。然后，他<strong>向一度被他拒绝的人类，打开了自己的门</strong>。</p>
 <p>那是人类第一次被接纳进这个妖精的国度。他迁都<strong>至冬堡</strong>；在白桦林与高炉旁边修了<strong>白冕宫</strong>——他的私行宫，他在那儿见人类，也在那儿听他们说话。</p>
 <p>他还做了一样更要紧的东西。</p>
+<p><strong>克什尼克之炬</strong>——这是他在冰原底下修的一座巨大的火炉。它的燃料，是<strong>克什尼克晶矿</strong>。那火不许熄，因为它要给这片永冻的土烧出一点可以喘气的地方。</p>
 <p>而它背后的愿望，原文写得很干净：</p>
 <blockquote><p>他要<strong>建立一个不依赖于天理也能独立存续的国度</strong>。</p></blockquote>
 <p>——冰原上的这个王国，从此不再叫“苍星王廷”。他把它的名字改成了「<strong>至冬</strong>」：</p>
@@ -2743,6 +3029,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>他成了<strong>初代冰神</strong>，位列尘世七执政。</p>
 <p>他的称号，是「<strong>慈爱之神</strong>」。</p>
 <p>——可这里要停一下，说清神之心是什么。</p>
+<p><strong>神之心，是第三降临者的遗骨。</strong> 七枚神之心，是用一个从世界之外来的人的尸身，拆成七块做的。</p>
 <p>那位第三降临者，当年自愿的：<strong>用自己被拆成七块，换天理复活一个人。</strong></p>
 <p>——这个人是安娜丝塔夏。这是下一篇的故事。</p>
 <h3>八、五百年前</h3>
@@ -2752,19 +3039,23 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>可至冬的故事没有停。</p>
 <p>因为后来七点三的文本告诉我们：<strong>他的躯壳，其实还活着。</strong></p>
 <p>那些从白冕宫长出来的白桦树，不是树——是「<strong>沙皇白桦</strong>」，是他从未真正死去的躯壳向外渴求、不断生长的<strong>神经</strong>。</p>
+<p><strong>一个“没有造完的神”，死了五百年，还在长。</strong></p>
 <h3>九、那条龙回来了——但已经是后面的事</h3>
 <p>最后补一句时间线，不然容易乱：</p>
+<p><strong>尼伯龙根是后来才回来的。</strong></p>
 <p>他离开的时候说要去星海找答案；回来的时候，「<strong>被漆黑的世界染蚀</strong>」——原文这样写——于是他和天理爆发了战争，那就是「<strong>葬火之战</strong>」。</p>
 <p>那一战里，三月女神内部分裂（有人想追随他，有人怕世界破碎），尼伯龙根把三姐妹囚进「月亮倒影」的月宫；天理打碎了恒月与虹月，霜月被抛到天外。</p>
 <p>——所以按顺序：<strong>黄金城覆灭在前，那条龙回来在后</strong>。至于葬火之战与白沙皇醒来谁先谁后，文本没有给精确年份。</p>
 <hr>
+<p><strong>第一天到这里。</strong></p>
 <p>这一天的地基比原先想的深：星海来的记述者请走一条龙，龙拒绝了，留下月亮和三个守夜人；天理来了，世界换了主人；六千年，一座城想填一个空位子，用冰龙的血肉造神；造神失败，雪落下来；天使里最老的那一位为“爱”变成第一个反叛者，把创生的权能交到凡人手里，凡人造出了妖灵；天使长聚众举旗，天钉落下，黄金城覆灭；一千年后，那个没造完的“原初之人”从冰躯中醒来，建基捷、败兽怪、自称白沙皇，给冰原下点了一把不灭的火；两千年前，他接过“无辜者的遗骨”与“天授的神座”，成了初代冰神，把“苍星王廷”改名为“至冬”——<strong>一个人类与妖精共同行走的国度</strong>；五百年前替天理去坎瑞亚战死——<strong>而他的身子，还在长。</strong></p>
 <p>后面的所有人——女皇、愚人众、阿克西妮娅、那个“灰眸”——都站在这层雪上。</p>
 <hr>
 <blockquote><p><strong>第 2 天预告</strong>：初代冰神战死之后，至冬换了一个女皇。她曾经是宫廷里送信的人，后来被天理抹掉过一次——又回来，带着一群执行官，和一句“反抗天理”的誓。</p></blockquote>
 <hr>
-<h2 id='d2'>第 2 天：冰霜里诞生的精灵</h2>
+<h2 id='p009-d2'>第 2 天：冰霜里诞生的精灵</h2>
 <h3>一、她的名字</h3>
+<p><strong>安娜丝塔夏·费奥多罗夫娜·雪奈茨娜娅</strong>。</p>
 <p>「雪奈茨娜娅」——至冬话里，这个姓的意思是“雪之女”。她后来的头衔比名字还长：「全至冬的女皇，苍星永恒的统御者，妖灵诸氏族与北境子民诸世系的庇护主，诸冬的圣者，恩慈与赦罪的君王……」，以及一个又短又重的称号——「<strong>坎瑞亚之母</strong>」。</p>
 <p>她现在的身份是<strong>魔神</strong>、<strong>冰之女皇</strong>；称号「霜冕昭苏」；“神之眼”那一栏，写的是「<strong>神之心</strong>」。</p>
 <p>而她的起点，只是一句话：</p>
@@ -2774,15 +3065,18 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>官方介绍里写：<strong>追随莫诺马赫、加入苍星王廷</strong>的那段时间，“曾如至冬的极光般温柔而美好，却也会在某一日的清晨如极光般隐去”。</p>
 <p>那时候莫诺马赫还年轻，还是个“尚未成为整个雪原之主的英雄”。他有个毛病——原文叫“<strong>总向周围人倾诉太多的习性</strong>”。</p>
 <p>所以，当那位“尚未化作人型的冰雪的精灵”送他一件礼物时，他很惊讶：<strong>他从未记得自己跟她说过</strong>——没说过自己在“如翼的山峰之中、似冰雪般的卵中”诞生的事，也没说过那一天的日期。</p>
+<p><strong>她却把这件礼物做成了一枚“蛋”。</strong></p>
 <p>宫廷里的妖精们不懂：为什么送给皇帝的礼物要做成这样？他们只会往上面堆宝珠和工艺。</p>
 <blockquote><p><strong>唯有王座上的皇帝与冰雪的精灵知晓这饰品背后的含义。</strong></p><p><strong>重要的从来不是仪式，而是仪式中具有的往昔的真意。</strong></p></blockquote>
 <p>——那枚蛋到底是什么意思，原文没说。但有一件事够奇怪了：<strong>她记得他说过的话，他自己不记得。</strong></p>
 <h3>三、第三降临者</h3>
 <p>在讲第二件礼物之前，得先讲一个名字。</p>
+<p><strong>第三降临者</strong>。</p>
 <p>他是从世界之外来的。霜月之子的祷歌里，把他称作「<strong>冬日的陌客·萨勒莱宁</strong>」——「霜与冬日的伴侣」「愉快善心的美男子」。祷歌里写他“乘着星间的骏马，跨过希汐的荒岛和阴暗多雾的波赫尤拉”，去向一位姑娘求婚。</p>
 <p>——那位姑娘，就是安娜丝塔夏。</p>
 <p>后来发生的事，说法来自莱茵多特。她说：是<strong>安娜丝塔夏与第三降临者一起打开了深渊之门</strong>。（她也说，这是她“在天空岛查阅记录”得到的“自己的视角”；她还说，背后有白沙皇的“唆使”。<strong>白沙皇“唆使”这一条，是她的单方面说法。</strong>）</p>
 <p>深渊的灾祸因此而起。</p>
+<p><strong>天理杀了安娜丝塔夏。</strong></p>
 <p>于是第三降临者做了一件事，这件事在至冬的所有故事里都算最重的一件：</p>
 <p>他<strong>登上天空岛，与天理谈判</strong>。他开出的价码是自己的命——</p>
 <blockquote><p>因为他的体质与提瓦特的人界力无比亲和，甚至可以增幅那些元素力量，这成为了第三降临者谈条件的资本。<strong>只要天理答应将安娜丝塔夏复活，并承诺永远不对他的子嗣——也就是后来的坎瑞亚人——下手，他甘愿自己的尸身被拆解成七块</strong>，用来被天理所构建的统治体系所利用。</p></blockquote>
@@ -2793,12 +3087,19 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>只有一个人还记得他。<strong>遁入影域的白沙皇</strong>，把这些重新转述给了复活的安娜丝塔夏。</p>
 <h3>四、那几件礼物，和那一夜</h3>
 <p>接下来的四块原文，来自四件“凛雪帝皇”系列的武器突破素材，每块只有两三行。我把它们按时间摆开；哪句是原文、哪句是我的推断，都标出来。</p>
+<p><strong>第一件礼物（《复生》《庆仪》）。</strong> 就是前面那枚蛋——他还没当上皇帝的时候，她送的。</p>
+<p><strong>第二件礼物（《悲恤》）。</strong> 在白沙皇把第三降临者的真相讲给她听之后：</p>
 <blockquote><p>在<strong>真相如苦水泛起波澜的夜晚</strong>，<strong>已然不似从前的她</strong>为王座之上的友人筹备的礼物。</p><p>两人之间都觉得，那应该是他们<strong>最后一次</strong>如此交谈。</p></blockquote>
 <p>这里“<strong>已然不似从前的她</strong>”五个字，是原文。</p>
+<p><strong>然后是决裂。</strong> 原文只有一句，没有解释：</p>
 <blockquote><p>因为在那以后，他们从前同行的道路就因<strong>其中一人的软弱与另一人的愤怒</strong>分崩离析。</p></blockquote>
 <p>——<strong>谁软弱、谁愤怒，原文没有点名。</strong></p>
 <p>【我的推断】她听完真相，知道自己的死、自己的复活，都是另一个人的命换的；知道自己的记忆被人动过手。这份怒指向天理，很自然。而白沙皇呢——他知道了这一切，后来却接下了天理的“天授的神座”，当上了七执政之一。一个人替天理坐进神座，另一个人要“向天理举起叛旗”——我猜，这就是那句“一人的软弱与另一人的愤怒”。</p>
+<p><strong>这一步是推断。</strong> 原文一个字没接。</p>
+<p><strong>她离开。</strong> “阿克西妮娅进入宫廷时，安娜丝塔夏已经<strong>离去许久了</strong>”——她走了，不在王庭里了。</p>
+<p><strong>最后一件礼物（《辞决》）。</strong> 时间是“<strong>在战争的前夕</strong>”——后来我们知道，那就是坎瑞亚灾变的前夜：</p>
 <blockquote><p>在战争的前夕，<strong>不知何时也不知如何出现在桌上之物</strong>。</p><p>他知道那是他<strong>久未得见的友人</strong>亲手所制。</p><p>天地原如，他在此时才恍然：这就是<strong>一切厄难的开端，一切欲望的苦果，一切毁灭的先兆</strong>。</p></blockquote>
+<p><strong>这句话是什么意思，那件礼物是什么，原文都没说。</strong></p>
 <p>——然后白沙皇去了坎瑞亚。他没有回来。</p>
 <h3>五、她的血脉来了坎瑞亚——但坎瑞亚不是她的国</h3>
 <p>这里要停一下，因为“坎瑞亚之母”这四个字很容易读错。</p>
@@ -2831,6 +3132,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <blockquote><p><strong>既已以身入局，成败之外，别无归途。</strong></p></blockquote>
 <p>——她不相信自己的记忆。所以后来，她每天都要把当天的记忆存进一种叫「<strong>誊录棱晶</strong>」的石头里。</p>
 <h3>七、五百年前，女皇登基</h3>
+<p><strong>五百年前</strong>，她加冕了。这一年是至冬历「<strong>第七百九十九纪的第一年</strong>」四月，她成了<strong>全至冬的女皇</strong>。</p>
 <p>第一年，很多人没有来。</p>
 <blockquote><p>许多妖精王公并没有前往至冬堡觐见，<strong>达洛格莱德氏族与至冬堡断绝往来</strong>。</p></blockquote>
 <p>第二年冬天，出事了：</p>
@@ -2838,6 +3140,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>第三年，她出兵了——<strong>以“攻打自治军”的名义</strong>。沿途强占卓沃戈列、伏尔霍凡、切纳雷卡三个氏族的领地；以“<strong>怠惰失察、纵容叛乱</strong>”的罪名夺掉王公们的头衔，改由<strong>非世袭的官吏</strong>接管。</p>
 <p>还有一处很关键：</p>
 <blockquote><p>与莫诺马赫皇帝不同，她<strong>没有集结冬契军</strong>，而是组建起一支被称作「<strong>愚人众</strong>」的队伍，去占领妖精王公们的领地。</p></blockquote>
+<p><strong>「愚人众」这个名字，是从这里来的。</strong> 它最初是一支用来收权的<strong>新军</strong>——白沙皇那支以风仙为主的“冬契军”，她不用了。</p>
 <p>接下来的三个月，她做了两件事：</p>
 <ul><li><strong>三月十日</strong>：她向贝洛沃迪港派出使者，安抚自治军——只要交出“煽动者”，其余一概赦免。他们同意了，所以<strong>贝洛沃迪港没有被夷平</strong>。</li><li><strong>三月二十三日</strong>：她向那些<strong>仍未来觐见</strong>的妖精王公派出使者，要他们<strong>交出所有权力</strong>，可保留贵族名誉头衔。原文说，许多王公在答复前就去世了，余下的<strong>全部同意</strong>。</li></ul>
 <p>卓沃戈列大公拒不交权，谴责她“谋反”，率军与愚人众交战而死。</p>
@@ -2853,12 +3156,13 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>还有一样东西，叫「<strong>严冬计划</strong>」——那不是一场战役，而是<strong>限时能源政策的统称</strong>：省下能源，供军械宫做研究。它拖得太久、开销太大，底下早就有了怨气；几百年来改来改去，最后在战后被评议会<strong>正式终止</strong>。</p>
 <p>——这些事，留到后面。</p>
 <hr>
+<p><strong>第二天到这里。</strong></p>
 <p>这一天讲的是一个人怎么<strong>变成</strong>女皇：一个从冰霜里诞生的精灵，做过一枚彩蛋送人，爱过一个从世界之外来的人；那个人为了她，被天理拆成了七块，做成七枚神之心；她活过来、忘了他、被人把世界树上的痕迹都抹了，只有一位老朋友在影域里还记得他的样子，把真相一字一句讲给她听；她听完，不再相信自己记得的任何事——<strong>然后把过去整个放下，去当这个国家的王。</strong></p>
 <p>她后来做的事，都是从这个“放下”里来的。</p>
 <hr>
 <blockquote><p><strong>第 3 天预告</strong>：至冬的雪原上，一千年前还有一位雪孃王公。她为了死去的女儿，要办一场永不结束的婚礼——婚礼上的每一个新郎，都会被杀死一次。</p></blockquote>
 <hr>
-<h2 id='d3'>第 3 天：赫斯珀利德斯之馆的婚礼</h2>
+<h2 id='p009-d3'>第 3 天：赫斯珀利德斯之馆的婚礼</h2>
 <h3>一、今天要拿的第二块东西</h3>
 <p>前两天的至冬历史先放一放，回到“现在”。</p>
 <p>旅行者在雪原上捡到过一副眼镜，它叫「<strong>灰眸</strong>」。它会说话，可它记不得自己是谁、从哪来——只有一个念头：<strong>把从前的躯体找回来</strong>。</p>
@@ -2874,6 +3178,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>得到爱之后，<strong>对方的灵魂就被拿走了</strong>。这就是为什么——“诸多以雪精为主角的爱情故事终究以<strong>悲剧收尾</strong>”。</p>
 <p>它们的先祖、「血王女」莫蕾芙娜还留下过一条祖训：</p>
 <blockquote><p><strong>引领众雪精的主人，须有完全的灵魂。</strong></p></blockquote>
+<p><strong>先代王公要有完整的魂；而完整的魂，靠爱换来。</strong></p>
 <h3>三、拉莉莎的事</h3>
 <p>上一任王公候选人是拉莉莎——馆里的人都记得她，说她是雪精里最美的。</p>
 <p>她有过一场婚礼。婚礼上，她的爱人<strong>反悔了</strong>。</p>
@@ -2888,6 +3193,8 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>她不想再等一个“爱她的人”。她想做的，是把这条规矩整个掀掉：</p>
 <blockquote><p>为了解放被这荒谬之「爱」捆缚住的同族，<strong>为了死去的友人拉莉莎</strong>。</p></blockquote>
 <p>她会想到这个办法，是因为她见过一个人：<strong>阿克西妮娅</strong>。</p>
+<p><strong>阿克西妮娅</strong>——白沙皇在影域废墟里捡到的华发婴孩，当作女儿养大；后来是宫廷的「小丑」，又创立了组织「<strong>谧源所</strong>」。她造过两样东西：一副会说话的眼镜「<strong>灰眸</strong>」，和一个叫「<strong>雏原人</strong>」的造物。</p>
+<p><strong>雏原人</strong>，原文说它是——</p>
 <blockquote><p>为了「<strong>令生命可以超越生命</strong>」而被制造而出的「雏形」造物。</p></blockquote>
 <p>它是一条“<strong>钥匙</strong>”：抹去意识后，要融进白沙皇的身体里，让白沙皇变成真正的「原初之人」。后来它被<strong>切成了三份</strong>——三块卵石，各分给一人。</p>
 <p>帕芙琳娜分到的那一块，叫「<strong>冰结如心的卵石</strong>」。</p>
@@ -2897,12 +3204,15 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>因为见过雏原人，帕芙琳娜想到了一个“绕过爱”的办法。</p>
 <p>她做了三件事：</p>
 <ol><li>与<strong>卡谢伊、阿尔维斯</strong>联手，把阿克西妮娅<strong>放逐到影域</strong>，三人<strong>瓜分了雏原人的身躯</strong>；</li><li>用<strong>臻冰</strong>，给那截雏原人的身体重塑了一具形骸——一个金发少年，名叫<strong>伊科尔</strong>。他有一张<strong>和青年白沙皇一模一样的脸</strong>；</li><li>建起自己的“婚礼”：<strong>循环的仪式</strong>。</li></ol>
+<p><strong>这个“婚礼”是什么？</strong></p>
 <p>雪精的「婚礼仪式」本来就是“从所爱之人那里<strong>取得灵魂</strong>”的办法；帕芙琳娜把它改成了<strong>抽取力量</strong>的办法：</p>
 <ul><li>她当“新娘”，伊科尔当“新郎”；</li><li>在典礼上，她<strong>刺穿</strong>伊科尔的身体；</li><li>从这一刺里，<strong>抽取</strong>那份原初之人的力量；</li><li>然后钟声再响，这一天<strong>洗回开头</strong>；</li><li><strong>再来一遍。</strong></li></ul>
 <p>为什么要一遍又一遍？原文给了理由：</p>
 <blockquote><p>正因为其原本是<strong>不完整的生命</strong>，所以<strong>只能不断循环进行仪式</strong>以抽取「他」的力量……</p><p>她没有办法一下子就抽取掉我肉体碎片中的力量。</p></blockquote>
 <p>这样攒下来，是为了什么——</p>
 <blockquote><p>这些受她庇护的雪精，她要<strong>扭转理法</strong>，为他们<strong>吹进灵魂</strong>。</p></blockquote>
+<p><strong>她的目标：让雪精以后生下来，灵魂就是完整的。</strong></p>
+<p><strong>所以一遍遍的婚礼，不是在谈恋爱，也不是在“结婚”——那是一台抽水机。</strong> 她反复杀新郎，是为了让族里以后不用再杀人。原文还有一句：这种循环，“对她的精神与意志来说也是无限的折磨和痛苦”。</p>
 <h3>六、婚礼现场</h3>
 <p>请柬是捡来的，钟是馆里的。</p>
 <p>阿格拉娅（在门口迎客的雪精）说：仪式在<strong>钟响八下</strong>之后开始。</p>
@@ -2910,6 +3220,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <blockquote><p>「<strong>爱是灵魂真正的食粮。</strong>」</p><p>「我们自诞生起，就是没有灵魂的存在，因为渴求灵魂才追求爱。」</p><p>「自今日起，没有灵魂的过去将会终结，而<strong>神所赐予的开端</strong>即将到来。」</p></blockquote>
 <p>然后她<strong>刺穿了伊科尔</strong>。</p>
 <p>旅行者发现：钟又响了，自己又回到了这一天的开头。</p>
+<p><strong>这一整天，是一个被人为设下的循环。</strong></p>
 <h3>七、馆里的另一个人：阿格拉娅</h3>
 <p>这座天天重来的馆子里，还住着另一对恋人。</p>
 <p>雪精<strong>阿格拉娅</strong>，和一个人族男子<strong>梅诗金</strong>。</p>
@@ -2928,13 +3239,16 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <blockquote><p>「最终，她在无数次淬炼与升华的过程中<strong>迷失</strong>了……甚至忘记了，<strong>我愿意做这一切，并不需要枷锁</strong>。」</p></blockquote>
 <p>翻成白话：</p>
 <ul><li>他和帕芙琳娜<strong>原本是同一伙人</strong>：都想让雪精不再被“爱”绑死。</li><li><strong>他是自愿的</strong>：我说过，我愿意当那个代价。</li><li>可是后来她变了——“她忘记了，我本来就是愿意的，<strong>不需要你把我锁起来</strong>”。</li></ul>
+<p><strong>他不是被绑来的新郎；他以前是自愿的。后来她不肯放手，他也就走不了了。</strong></p>
 <h3>九、收场</h3>
 <p>阿克西妮娅来了。</p>
 <p>她从影域里出来，把帕芙琳娜也拽进了影域。两个老同僚有账要算。她走之前同旅行者说了几句话，大意是：<strong>爱得再深，也只能爱得了身边那几个人</strong>；她问，「如果你能用你的爱拯救世界，那你一定会这样做，可没人有这样伟大的爱。」</p>
 <p>帕芙琳娜的回话是：</p>
 <blockquote><p>「<strong>她的族人是我的责任，我的负担……</strong>」</p><p>「<strong>爱与被爱者总是互为负担。</strong>」</p></blockquote>
 <p>——这些是两人观念上的对话，<strong>不是剧情的关键</strong>。</p>
+<p><strong>结果就一句话：仪式被阻止了，循环被打破，帕芙琳娜败了，留下那枚结晶——「灰眸」被分出去的力量，又拿回来了一块。</strong></p>
 <hr>
+<p><strong>第三天到这里。</strong></p>
 <p>这一天讲的是一个“为爱而生”的种族被“爱”绑死的故事：雪精生来没有完整的灵魂，只能靠夺走爱人的灵魂来补自己；王公帕芙琳娜不肯认这条规矩，把族里最古老的那个“婚礼仪式”，改成了一台<strong>杀死新郎、循环抽水</strong>的机器——<strong>她爱她的族人，爱到把爱变成了枷锁。</strong></p>
 <p>而馆里另一对人（阿格拉娅与梅诗金）说明了她这条路走到尽头是什么样子：<strong>循环能留住的只有爱和一天，留不住的是人。</strong></p>
 <hr>
@@ -2942,13 +3256,19 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <hr>
 <details><summary>考据与出处</summary><ul><li><strong>记述者（星间旅者）与始源之龙尼伯龙根的邀约、拒绝、重逢之誓</strong>：《深廊终曲》，见《天使》页引。</li><li><strong>尼伯龙根升起三轮空月；三月女神的使命是维系世界直到他归来</strong>：《至冬》页「空月升起」引《晨星与月的晓歌》《真实之月》。</li><li><strong>第一降临者 = 三月口中的「高天的主宰」，「天理」是葬火之战后的称呼</strong>：《至冬》页「天理到来」。</li><li><strong>三月接受「秩序」、三月与晨星共治；人类诞生</strong>：《至冬》页「三月与晨星」引《终北的夜行诗》。</li><li><strong>「原初之人」 = 「那菈延」，须弥古语作「偃卧大洋」；尼伯龙根被毁灭后座位空悬</strong>：《至冬》页。</li><li><strong>「拥有了超越者之位，世界的变革就将产生」</strong>：《至冬》页（雏原人段落）。</li><li><strong>用原初冰龙的血肉造原初之人；失控后至冬成「原初之冰的圣土」、结出克什尼克晶矿</strong>：同上。</li><li><strong>天使是天理所造、被授予「去爱这地上的众生」的使命</strong>：《浮槃歌卷》《天使》页。</li><li><strong>「若是胆敢再凝视他人的眼瞳……」→ 退化成仙灵</strong>：《深廊终曲》，见《天使》页。</li><li><strong>记述者意识宿于少年之躯、黄金城银树下与「最初的天使」相遇、桎梏裂散、倾吐创生之事</strong>：《至冬》页「少年与最初的天使」引《深廊终曲》《天之美赐》。</li><li><strong>妖灵 = 「进化后的人之子」；在巨兽遗骸上以禁忌锻造；霜月之光的血肉；不是人类的奴仆</strong>：《某位高贵之人的笔记》《至冬》页。</li><li><strong>天钉的原因：「对一些生灵追寻力量的行为，有着近乎偏执的敌意甚至恐惧」</strong>：《真实之月》，见《至冬》页「天钉」。</li><li><strong>天使长「一度被视作晨星的长女」、聚众举旗、宣言及「自创造以来从没有如此多的天使聚在一处」</strong>：《天之美赐》（圣遗物，月之七）；《至冬》页「迁灭之时·举起叛旗」。</li><li><strong>黄金城覆灭、精金塔倾倒、妖精化为冰雾</strong>：《至冬》页「黄金城覆灭」引《纺月的夜歌》。</li><li><strong>白沙皇 = 实验遗腹子、光之巨人「斯瓦罗德」、化为人形妖精、自冰映之镜宫醒来、醒来时被当作强大的妖精</strong>：《至冬》页「莫诺马赫诞生」。</li><li><strong>基捷城（第 417 纪，约 3170 年前）、苍星王廷、仿妖灵先祖习俗</strong>：《苍星妖灵史略》，见《至冬》页。</li><li><strong>兽怪联盟之战（第 428 纪）：穆斯季斯莱沃王、三战、收回尸首安葬、那句“他们不是王…”、「白沙皇」之称自此始</strong>：《苍星妖灵史略》《至冬》页。</li><li><strong>冬契军（多为风仙）</strong>：《至冬》页「冬契军」引《舞空羽骑士》。</li><li><strong>从终北故墟归来后沉默、向人类开门、迁都至冬堡、建白冕宫、接见人类</strong>：《至冬》页「迁都至冬堡」「白冕宫」引《苍星妖灵史略》《血染荒城》。</li><li><strong>克什尼克之炬（晶矿为燃料）与「不依赖于天理也能独立存续的国度」、克什尼克之炬让人类在极寒中开辟世界</strong>：《至冬》页「克什尼克之炬」引 7.0 前瞻、向导笔记。</li><li><strong>改国名「至冬」：永冻之原不再独属于妖精，而是人类与妖精共同行走的国度</strong>：《至冬》页「更改国名」引《一边是宫殿一边是陵阙》。</li><li><strong>魔神战争结束（两千年前）；受「无辜者的遗骨（神之心）」与「天授的神座（冰神之位）」，位列尘世七执政</strong>：《至冬》页「白沙皇成为冰神」。</li><li><strong>神之心 = 第三降临者的遗骨（七枚）</strong>：《至冬》页「神之心」「星之楔」。</li><li><strong>五百年前应坎瑞亚之召战死、遗体归白冕宫；「沙皇白桦」是其神经</strong>：7.3 文本。</li><li><strong>尼伯龙根「被漆黑的世界染蚀」回归、葬火之战、三月被囚、恒月虹月碎、霜月出天外</strong>：《至冬》页「葬火之战」。</li></ul>
 <ul><li><strong>女皇全名、种族魔神、称号「霜冕昭苏」、「神之心」栏、坎瑞亚之母</strong>：《安娜丝塔夏》角色页（7.3 实装）。</li><li><strong>「于冰霜之中诞生的精灵」；追随莫诺马赫、加入苍星王廷的“极光般”岁月</strong>：同上官方介绍。</li><li><strong>冰雪的精灵的礼物（彩蛋，原型法贝热蛋）；「重要的从来不是仪式，而是仪式中具有的往昔的真意」</strong>：《凛雪帝皇的辞决》系列材料，见《至冬》页「冰雪的精灵与彩蛋」。</li><li><strong>第三降临者 = 祷歌中的「冬日的陌客·萨勒莱宁」</strong>：《终北祷歌集》其十六。</li><li><strong>坎瑞亚人 = 安娜丝塔夏与第三降临者的血脉融合</strong>：《往冥府的安魂歌》。</li><li><strong>开深渊之门、天理杀死安娜丝塔夏、以尸身七块换复活、诅咒、抹记忆与世界树痕迹、白沙皇转述</strong>：莱茵多特《于饯别之时散落的黑羽》（<strong>她的单方视角</strong>）＋《往冥府的安魂歌》。</li><li><strong>神之心 = 第三降临者遗骨</strong>：《终幕礼》（丝柯克、那维莱特）。</li><li><strong>真相之夜、最后一次交谈、「一人的软弱与另一人的愤怒」、灾变前夕桌上之物</strong>：《凛雪帝皇的辞决》系列材料。</li><li><strong>复活后风雪中徘徊数百年、不信记忆与感情、抛弃过往</strong>：角色页官方介绍。</li><li><strong>誊录棱晶（她每天存记忆）</strong>：《白夜似梦初醒》。</li><li><strong>第七百九十九纪第一年四月加冕；达洛格莱德氏族断绝往来；第三年攻打自治军、夺王公头衔、组建「愚人众」</strong>：《苍星妖灵史略》，见《至冬》页。</li><li><strong>收集七枚神之心 = 开启第三降临者留下的封印、向天理举叛旗</strong>：《安娜丝塔夏》页「北陆图书馆·神之心」。</li><li><strong>严冬计划 = 限时能源政策统称；7.1 暂停、7.3 战后评议会公告终止</strong>：《向导笔记》。</li></ul>
+<p><strong>我的推断 / 写法说明（第 2 天）</strong>：①“把过去整个放下”是我对官方“抛弃了自己的过往，选择只活在当下”的概括；②“只有白沙皇还记得他”是按原文“只有遁入影域的白沙皇才留有关于他的一些记忆”写的；③“那枚蛋 = 她的第二个礼物”中的“第二个”是我的串联——原文分两处写，中间隔了很久；④“她做过一枚彩蛋送人”的“送人”，指献给皇帝的礼物；⑤“彩蛋/法贝热”的对应是 BWIKI 注释里的原型说明。</p>
+<p><strong>查不到 / 有争议（第 2 天）</strong>：①“白沙皇唆使”仅见莱茵多特单方口述，<strong>BWIKI 亦提醒不可作定论</strong>；②第三降临者的“本名”未给，萨勒莱宁是祷歌的叫法；③“极光般的岁月”具体多久未写；④女皇登基前后是否还有别的王公反应，文本只记了达洛格莱德一个氏族。</p>
 <ul><li><strong>「所有坎瑞亚人皆是冰之女皇的子胤」</strong>：7.0 前瞻特别节目，见《坎瑞亚》页。</li><li><strong>坎瑞亚无神国度的建立（葬火之战后，第一文明遗民，须弥地底）；赤月王朝 → 黑日王朝；末代君主伊尔明；贤者海洛塔帝劝其引入深渊；皮耶罗为首的保守派</strong>：《坎瑞亚》页。</li><li><strong>七神是「被天理征召」赴坎瑞亚，白沙皇带基捷城勇士战死</strong>：《至冬》页「白沙皇的陨落」引《纺夜天镜》等。</li><li><strong>坎瑞亚灾变触发第三降临者的诅咒，天理陷入沉睡</strong>：《往冥府的安魂歌》，见《至冬》页。</li><li><strong>「坎瑞亚人被天理降下不公的惩罚，使冰之女皇对天理怀有私仇」</strong>：《至冬》页引《苍白之火》《足迹》等。</li><li><strong>799 纪第 2 年贝洛沃迪港人类宣布自治、卓沃戈列大公出兵未胜；第 3 年收权细节（三月十日招抚自治军、三月二十三日要王公交权）</strong>：《苍星妖灵史略》。</li><li><strong>女皇魔神名「瓦沙嘉」、权能「慈爱」，她不认可也不打算使用</strong>：《白夜似梦初醒》。</li><li><strong>「女皇性情大变，不再爱着人们，也不再被人们爱着」</strong>：《至冬》页。</li></ul>
 <ul><li><strong>《爱憎的赫斯珀利德斯》系列（7.0，5 个任务）</strong>：穿过象牙之门 / 无魂者之屋 / 太阳的金苹果 / 暮色苍茫，晚钟敲响 / 普洛克路斯忒斯的寝床。</li><li><strong>「灰眸」 = 阿克西妮娅所造的眼镜形设备（格赖埃之眼），其中是雏原人／原初之人的意识；遗失记忆，只想找回躯体</strong>：《曾为灵魂的木舟》《她的宫殿正坍塌向风雪》等。</li><li><strong>雪精受造时没有血肉、灵魂残缺；女性称雪孃；祖训「引领众雪精的主人，须有完全的灵魂」；雪精靠「仪式」从所爱之人处取得灵魂</strong>：《爱憎的赫斯珀利德斯》原文。</li><li><strong>拉莉莎：婚礼上爱人反悔，她杀了他，自己因誓言丧命；落雷也被她卷起的风雪冻住</strong>：同上。</li><li><strong>帕芙琳娜与卡谢伊、阿尔维斯放逐阿克西妮娅；她分得「冰结如心的卵石」；用臻冰重塑伊科尔；循环婚礼；封锁领地</strong>：《一边是宫殿一边是陵阙》《爱憎的赫斯珀利德斯》等。</li><li><strong>伊科尔：雏原人力量载体、帕芙琳娜的「新郎」，与青年白沙皇同脸</strong>：《爱憎的赫斯珀利德斯》《至冬》页。</li><li><strong>阿格拉娅与梅诗金：人类会老死、雪精每天忘掉他的死</strong>：《万国诸卷拾遗/至冬·蒙灰旅人的记录》。</li><li><strong>阿克西妮娅评价「个体的爱太过狭隘」等</strong>：《爱憎的赫斯珀利德斯》。</li><li><strong>「钟响八下」「冰结如心的卵石」「冰结如心的卵石」等</strong>：任务原文。</li></ul>
 <ul><li><strong>「雪精只能通过人类的爱，即通过剥夺他者的灵魂，令自己完整；雪精爱情故事多以悲剧收尾」</strong>：《至冬》页「妖精种类·雪精」引《爱憎的赫斯珀利德斯》。</li><li><strong>拉莉莎「因誓言而丧命」——誓言内容、生效方式官方未写（留白）</strong>；「她为此失掉了灵魂和生命」为帕芙琳娜台词的转述。</li><li><strong>「这些受她庇护的雪精，她要扭转理法，为他们吹进灵魂」</strong>：《穿过象牙之门》帕芙琳娜台词（灰眸转述）。</li><li><strong>阿格拉娅忘记的是「他的死」，不是「他们相爱」</strong>：《万国诸卷拾遗/至冬·蒙灰旅人的记录》原话是「每日循环的公馆让阿格拉娅忘记了他的死」。</li></ul>
+<p><strong>我的推断 / 写法说明</strong>：①“一座城换了一个没有造完的神”“长钉”的双关是我的概括；②原初冰龙是否即尼伯龙根本龙，文本同段紧挨但未直接点名——<strong>我标为推断</strong>；③天使长与「最初的天使」是否同一人，官方未明说；④葬火之战与白沙皇醒来的先后，文本没给年份；⑤“记述者—尼伯龙根—三月—天理—天使”这条线是我按《至冬》页年表顺序重排的；⑥第 1 天的“三件事”分层（建城／打仗／开门）是我为了方便读做的整理，<strong>原文不是这么编号的</strong>。</p>
+<p><strong>查不到 / 有争议</strong>：①原初冰龙的名字与来历未给全；②亥珀波瑞亚的具体位置；③「原初之人」实验的具体年份（只有“六千年”量级）；④天使长的名字；⑤白沙皇的魔神名（可能是「巴纳巴斯」，官方未明确，另有漫画台词旁证）；⑥“兽怪联盟”与“和平协定”的签订年份只有“第 428 纪”这一层。</p>
+<p><strong>资料源</strong>：<code>_资料\009-至冬\</code> 的 <code>C-*</code> 26 页 + <code>C-资料卡-至冬设定与历史.md</code> + <code>资料卡-总.md</code>，另 <code>A-自查-至冬.txt</code>。</p>
 <hr></details>
 <details><summary>名字与彩蛋</summary><ul><li><strong>亥珀波瑞亚（Hyperborea）</strong>：希腊神话里“北风之外”的极北乐土。<strong>一个叫“极北”的城，最后被钉在冰里。</strong></li><li><strong>莫诺马赫（Monomakh）</strong>：莫斯科大公之名，意为“独斗者”。<strong>一个被造出来的“独斗者”，最后一个人躺在冰原上。</strong></li><li><strong>白沙皇</strong>：俄语里“белый”既是白，也是“光”。<strong>他的雪与光，用的是同一个词。</strong></li><li><strong>斯瓦罗德（Svarog）</strong>：斯拉夫神话里的天父、铁匠神。<strong>一个被人造出来的“神”，借了造物之神的姓。</strong></li><li><strong>基捷（Китеж）</strong>：俄罗斯传说中的“隐形之城”，据说会在危险时沉入湖底。<strong>这一座城，后来真的一度被影域吞了。</strong></li><li><strong>克什尼克之炬</strong>：一个在冰原底下烧着的东西——<strong>至冬的“灯”，是拿会长的矿烧的。</strong></li><li><strong>白冕宫</strong>：冕是王冠；<strong>先叫行宫，后来变成陵阙。</strong></li><li><strong>冬契军</strong>：“冬契”——冬天签的契。<strong>一支亲卫的名字，第一次听会以为是商业合同。</strong></li></ul>
 <hr></details>
-<details><summary>现实对照</summary><p>更值得记的是那两件事：<strong>最初的天使</strong>为了爱一个人，把造物的知识交了出去；<strong>天使长</strong>带着一群天使要“废黜天上的王位”。他们败了，天钉落下，城没了。而天理的理由写在书里：<strong>凡是想变得太强的东西，都要被钉住。</strong></p>
+<details><summary>现实对照</summary><p><strong>有人在冰原上造“神”，最后造出一片雪。</strong> 这不是神话独有的事。</p>
+<p>更值得记的是那两件事：<strong>最初的天使</strong>为了爱一个人，把造物的知识交了出去；<strong>天使长</strong>带着一群天使要“废黜天上的王位”。他们败了，天钉落下，城没了。而天理的理由写在书里：<strong>凡是想变得太强的东西，都要被钉住。</strong></p>
 <p>可那位继任的冰神，做的事正好相反：他用一把火炉，<strong>想把这个国家变成“不依赖于天理也能独立存续”的地方</strong>。这就是至冬的“慈爱”与别的国度的“神爱”最不一样的地方——<strong>不靠天上的，靠自己烧一把火。</strong></p>
 <p>——也因此，五百年后，那个国家的女皇会把“反抗天理”写成誓言。</p></details></section>
 <div class="foot">提瓦特志 · 夜话</div>
