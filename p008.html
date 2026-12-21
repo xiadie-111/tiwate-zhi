@@ -15,12 +15,13 @@ body{margin:0;background:var(--bg);color:var(--fg);
  font:17px/1.95 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
 a{color:var(--accent)}
 .wrap{max-width:44rem;margin:0 auto;padding:0 1.1rem 4rem}
-.bar{position:sticky;top:0;z-index:9;backdrop-filter:blur(8px);background:color-mix(in srgb,var(--bg) 86%,transparent);
+.bar{position:sticky;top:0;z-index:9;backdrop-filter:blur(8px);background:var(--bg);background:color-mix(in srgb,var(--bg) 86%,transparent);
  border-bottom:1px solid var(--line);padding:.6rem 1.1rem;font-size:.92rem}
 .bar a{text-decoration:none}
 .kicker{color:var(--muted);font-size:.85rem;letter-spacing:.08em}
 h1{font-size:1.5rem;line-height:1.45;margin:1.4rem 0 .5rem;letter-spacing:.01em}
 h2{font-size:1.2rem;margin:2.2rem 0 .7rem;padding-top:.9rem;border-top:1px solid var(--line)}
+h2[id]{scroll-margin-top:4.5rem}
 h3{font-size:1.06rem;margin:1.6rem 0 .5rem;color:var(--accent)}
 h4{font-size:1rem;margin:1.4rem 0 .4rem}
 p{margin:.7rem 0}
@@ -39,22 +40,23 @@ th{background:var(--quote);white-space:nowrap}
 .card .nm{font-size:1.1rem;font-weight:700;margin:.15rem 0 .3rem;color:var(--accent)}
 .card .mt{font-size:.85rem;color:var(--muted)}
 .chips{margin:.6rem 0 1.2rem;display:flex;flex-wrap:wrap;gap:.4rem}
-.chip{font-size:.85rem;border:1px solid var(--line);border-radius:999px;padding:.15rem .65rem;text-decoration:none;color:var(--fg);background:var(--card)}
+.chip{font-size:.85rem;border:1px solid var(--line);border-radius:999px;padding:.45rem .8rem;min-height:2.75rem;display:inline-flex;align-items:center;text-decoration:none;color:var(--fg);background:var(--card)}
 .chip.on{background:var(--accent);color:#fff;border-color:var(--accent)}
 details{border:1px solid var(--line);border-radius:10px;padding:.6rem .9rem;margin:.9rem 0;background:var(--card)}
 summary{cursor:pointer;font-weight:700;color:var(--accent)}
 .foot{color:var(--muted);font-size:.8rem;margin-top:3rem;border-top:1px solid var(--line);padding-top:1rem}
 #upd{position:fixed;left:50%;transform:translateX(-50%);bottom:1rem;background:var(--accent);color:#fff;
  border:0;border-radius:999px;padding:.6rem 1.1rem;font-size:.9rem;box-shadow:0 6px 20px rgba(0,0,0,.2);display:none;z-index:99}
+@media (prefers-color-scheme:dark){.chip.on,#upd{color:#0b1220}}
 </style>
 </head>
 <body>
-<div class='bar'><a href='index.html'>← 全部篇目</a></div>
+<div class='bar'><a href='index.html'>← 全部篇目</a> · <a href='p007.html'>← 山中好长日</a> · <a href='p009.html'>至冬 →</a></div>
 <div class="wrap">
 <div class='kicker'>须弥卷 · 008</div>
 <h1>沙漠书（黄金梦乡 / 旧语新知 / 比勒琪丝的哀歌 / 善恶的赫瓦雷纳）</h1>
 <div class='mt' style='color:var(--muted);font-size:.86rem'>须弥 · 大赤沙海 / 千壑沙地 / 荒石苍漠（3.1–3.6，含 6.6 补全） | 全篇已写完（共 6 天：5 剧情 + 1 收束日）</div>
-<blockquote><p>区域：须弥 · 大赤沙海 / 千壑沙地 / 荒石苍漠（3.1–3.6；6.6 主线补全） · 建议分 <strong>6 天</strong>读（5 天剧情 + 1 天收束日）· 按人讲，不按任务讲 · 写作日期：2026-11-04（第 1–2 天）· 11-05（第 3 天）· 11-23（第 4–6 天）· 11-23（第 4–6 天）</p></blockquote>
+<blockquote><p>区域：须弥 · 大赤沙海 / 千壑沙地 / 荒石苍漠（3.1–3.6；6.6 主线补全） · 建议分 <strong>6 天</strong>读（5 天剧情 + 1 天收束日）· 按人讲，不按任务讲 · 写作日期：2026-11-04（第 1–2 天）· 11-05（第 3 天）· 11-23（第 4–6 天）</p></blockquote>
 <div class='chips'><a class='chip' href='#d1'>第 1 天</a><a class='chip' href='#d2'>第 2 天</a><a class='chip' href='#d3'>第 3 天</a><a class='chip' href='#d4'>第 4 天</a><a class='chip' href='#d5'>第 5 天</a><a class='chip' href='#d6'>第 6 天</a></div>
 <hr>
 <h2 id='d1'>第 1 天：他抱着她的灰，走进沙里</h2>
@@ -71,6 +73,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>图纸上写着名字：<strong>永恒绿洲</strong>。</p>
 <p>园子的地基，是一根钉子。</p>
 <p>那根钉子从天上落下来的时候，把草甸、林子、河道一起埋进了沙里。它太大，也太深，谁也拔不动，于是就成了地基。</p>
+<p><strong>他把她的墓，砌在了那件毁掉她世界的东西上。</strong></p>
 <h3>二、酒桌</h3>
 <p>很多年前，这里还不是沙。</p>
 <p>那时候这片地方叫「瓦力·韦杰」，是他们三个人一起建的乐园。花神管欢宴，赤王管权威，树王管生命。每到夜里，三个人就在同一张桌子边坐下，喝酒，吵架，辩一些谁也说服不了谁的道理。</p>
@@ -86,6 +89,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>天使有一条规矩，从出生就刻在身上：<strong>不能与人类相爱。</strong> 一旦爱上，形体就会散。</p>
 <p>她们里有一部分人没守住这条规矩。她们爱上了人，也护着人——在天地打仗的那几年，她们站在人这边，替人挡，替人求，替人把不该给的东西给了出去。</p>
 <p>天理发怒了。</p>
+<p><strong>包庇人类的天使被剥去名讳与形骸，失去了与天空的联系，也失去了教化的能力。</strong> 她们不再能回应祈祷，不再能开口说话。她们还剩下一点本能：看见宝物，就飞过去，替人引路。</p>
 <p>那就是今天随处可见的<strong>仙灵</strong>——那些飘在山林里、引着你去找宝箱的小东西。</p>
 <p>花神是她们的后裔。</p>
 <p>她没有退化。她只是回不去了。</p>
@@ -121,6 +125,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>是一根钉子。</p>
 <p>钉子插进地里，把草甸和林子一起埋进沙里。乐土上的风忽然大起来，黄沙漫天，几天之内吞掉了整片绿。</p>
 <p>赤王从蔽天的风沙里走回来。</p>
+<p><strong>花的女主人，再也没有出现过。</strong></p>
 <h3>七、阿如</h3>
 <p>他在沙里造了一座城，叫<strong>阿如</strong>。</p>
 <p>他要造一个不会再有悲伤的世界：没有死亡，没有离别，没有谁会被天理罚成一只不会说话的小东西。他把这套图纸叫作<strong>黄金梦乡</strong>。</p>
@@ -131,6 +136,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>于是他改了图纸。他一条一条地划掉自己定下的规矩：</p>
 <blockquote><p>摘除七之轮转，因为深秘的叙事会被阻断。</p><p>摘除恐惧与哀伤，因此要消除生死的隔阂。</p><p>摘除日月与重量，因为不应有时空的藩篱。</p><p>摘除规定、裁决、施恩的原初之理，这样她便不会为同族所受的责罚而害怕。</p><p>摘除飞禽、走兽、游鱼，龙与人，其数为七的僧王，这样谁都无法窃取智慧。</p></blockquote>
 <p>他划掉的每一条，都是在给一个人腾位置。</p>
+<p><strong>那座城最后没有盖完。</strong> 他把自己埋进了迷宫深处，去碰那些不该碰的东西；三个进谗言的人围着他转；等他再出来的时候，人已经不太像人了。</p>
 <p>最后，他和树王联手，把禁忌知识从世界上清掉了。</p>
 <p>代价是他自己。</p>
 <p>有人说，他骗草龙王把自己吞了下去。也有人说，他只是走进了沙里，再没出来。</p>
@@ -139,9 +145,11 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>不大。一圈白石，几道水渠，几棵长得不太好的棕榈。风从门里穿过去，把池子里的水吹出一层皱。</p>
 <p>工匠们退到外面。他一个人走进去，把门带上。</p>
 <p>门里没有尸体。坛子是空的。</p>
+<p><strong>他给她造的是一座没有人的墓。</strong> 因为他不承认她死了——或者说，他承认，但他要留一个地方，让那件事看起来像是还没有发生。</p>
 <p>那扇门后来一直关着。</p>
 <p>沙从门缝里灌进去，一年一年，把台阶埋了。</p>
 <hr>
+<p><strong>第一天到这里。</strong></p>
 <p>这一天讲的是一个人怎么把爱变成一场灾难：他替她讨一笔她从来没让他讨的债，用整片土地做抵押，最后连自己也赔了进去。</p>
 <p>沙漠的第一层就这么厚：<strong>天理罚了天使，天使的后代想讨回来，于是有了三王、有了桥、有了钉子、有了沙。</strong> 后面的所有人——婕德、利露帕尔、那些在沙里活了上千年的人——都站在这层沙上。</p>
 <hr>
@@ -161,6 +169,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>散的原因，就是优菲。</p>
 <p>萨梅尔要那篇祷文。不是要纸，是要“能开门”这件事。他找了很久，最后决定：把这个外来女人当“病灶”切掉。</p>
 <p>他杀她的时候，用的是刀，很快。</p>
+<p><strong>他连一句为什么都没说。</strong></p>
 <p>父亲回来的时候，屋里已经没人了。</p>
 <p>那天晚上，他把女儿抱上马，头也不回地离开了塔尼特。</p>
 <h3>三、两个男人</h3>
@@ -187,6 +196,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>他笑着说了这句话，然后整个人开始融进那座遗迹里——不是死，是<strong>升</strong>：他的身体变成了机关的一部分，声音变成了从墙里传出来的回音。</p>
 <p>哲伯莱勒冲上去。</p>
 <p>那一场打得很短。父亲把斧子劈进了萨梅尔的胸口，萨梅尔的手也穿进了父亲的胸口。两个人一起倒下去，倒在那座已经“活”过来的陵里。</p>
+<p><strong>他们同归于尽。</strong></p>
 <p>婕德跑过去的时候，只捡到一把斧子。</p>
 <h3>五、塔尼特</h3>
 <p>父亲死后，婕德去了塔尼特。</p>
@@ -198,6 +208,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>她替芭别尔做了很多事。第一件，是清洗八位长老。</p>
 <p>——八个人，一个晚上，理由各不相同：有人“通外”，有人“不敬”，有人“老了”。婕德一个个去，一个个办完，回来复命。</p>
 <p>芭别尔摸着她的头说：好孩子。</p>
+<p><strong>那时候婕德真的以为，自己终于有家了。</strong></p>
 <h3>六、绿洲</h3>
 <p>后来他们去找“镇灵之母”。</p>
 <p>那东西被装在一只透明瓶子里，瓶子里有光，光里有声音。芭别尔要它，阿萨里格要它，所有人都要它。</p>
@@ -230,8 +241,11 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>有一件事是确定的：她和旅行者告别的时候，很平静。</p>
 <p>她没有哭，也没有笑。她把那把斧子背在背上——那是她父亲的——然后往沙里走。</p>
 <p>沙把她的脚印填平了。</p>
+<p><strong>就像很多年前，另一个人的脚印被填平一样。</strong></p>
 <hr>
+<p><strong>第二天到这里。</strong></p>
 <p>这一天讲的是一个女孩怎么把“家”变成“仇”：她想要一个能待的地方，于是去了杀母者所在的部族；她想要被当成家人，于是成了那把最顺手的刀；她替主母杀光了所有挡路的人，最后发现，那把刀迟早也会被扔掉。</p>
+<p><strong>她不是天生的恶人。她是一层层被造出来的。</strong></p>
 <p>第三天，换一个人。</p>
 <p>一个被装在瓶子里、分成了七份、在沙里等了几千年的东西。</p>
 <hr>
@@ -243,6 +257,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>不是随便一朵。她走过荒地，脚跟磨破，血滴进沙里，沙里长出溪，溪边生出夜一样蓝的睡莲。她坐在莲边，把自己的声音分了一点出去——那点声音落进莲心，莲就开了。</p>
 <p>开出来的东西，是<strong>镇灵</strong>。</p>
 <p>她们不是人，也不是神。她们是“语言”本身：会唱歌，会斟酒，会说话，会在一句话里放进让人心软的东西。花神在的时候，她们是宴会上的乐师和侍女；花神不在了，她们还剩下一样本事——</p>
+<p><strong>说话。</strong></p>
 <p>在所有的镇灵里，最大的一位，叫<strong>利露帕尔</strong>。</p>
 <p>她是“镇灵之母”。后来的人这么叫她，因为她是第一个，也是最强的一个。</p>
 <h3>二、赤王的命令</h3>
@@ -261,6 +276,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>——书里写得很简单，一句话：</p>
 <blockquote><p><strong>奥尔玛兹曾是利露帕尔的爱人，他因镇灵的爱而从牧羊人成为人中之王。</strong></p></blockquote>
 <p>“因镇灵的爱”。不是“因镇灵的辅佐”，也不是“因镇灵的力量”。是爱。</p>
+<p><strong>一个会说话的东西，爱上了一个不会说话的人。</strong></p>
 <h3>四、居尔城</h3>
 <p>有了她，奥尔玛兹什么都有了。</p>
 <p>她去替他说话。她走进一个个部落，坐在帐篷里，跟族长喝一碗酒，说几句话；说完，那个部落就愿意出兵了。她替他把散沙一样的人聚起来，告诉他该打谁、该跟谁结盟、什么时候动手。</p>
@@ -268,6 +284,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>然后他们建了一座城，叫<strong>居尔城</strong>。</p>
 <p>奥尔玛兹做了居尔城的首任藩王。他认赤王做“大宗主”，向周围的部族、城邦、属州要奴隶，用奴隶修宫殿、修神殿、修朝拜赤王的高台。</p>
 <p>城越来越大。</p>
+<p><strong>利露帕尔看着它变大，也看着它变。</strong></p>
 <h3>五、“他令我失望了”</h3>
 <p>有一句话，被刻在石头上，留了下来：</p>
 <blockquote><p><strong>我曾以为奥尔玛兹将为沙漠带来全新的秩序，令沙海的渺小世界告别奴役，但他令我失望了。</strong></p></blockquote>
@@ -276,6 +293,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>但不管是说的，这句话都成立。</p>
 <p>因为居尔城建起来之后，奥尔玛兹做的事，和他推翻的那个人做的事，一模一样：<strong>要奴隶，修宫阙，让所有人抬头看他的塔。</strong></p>
 <p>她自己就是那个替他把人聚起来的人。她说的每一句话，都变成了他塔上的一块砖。</p>
+<p><strong>她把他从一个放羊的人，说成了一个王。然后这个王，变成了他曾经反对的东西。</strong></p>
 <h3>六、那场大宴</h3>
 <p>后来有一场大宴。</p>
 <p>书上写得很细，细到有点残忍：</p>
@@ -283,8 +301,10 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>三百个人，一夜之间，死在一罐蜜糖里。</p>
 <p>而传说是这么说的：<strong>是利露帕尔干的。</strong></p>
 <p>“那个把奥尔玛兹全家用蜜糖溺死的凶灵。”——后来的人这样叫她。婕德第一次听到这个名字的时候，说的就是这句话。</p>
+<p><strong>可书里写得很清楚：下毒的人是希琳。</strong></p>
 <p>那为什么所有人都说是她？</p>
 <p>因为她是那个“会说话的东西”。一座城死了三百个人，总得有一个名字来背这件事；而她是全城最会说话、也最像“妖物”的那一个。</p>
+<p><strong>没有人愿意相信，一个放羊出身的人，是被自己人毒死的。他们更愿意相信，是一个不是人的东西，用甜的东西害了他。</strong></p>
 <h3>七、七份</h3>
 <p>赤王回来了。</p>
 <p>他是从很远的地方回来的。回来的时候，居尔城已经烧了半边，奥尔玛兹的三百个儿子躺在一间大殿里，蜜糖凝在地上，黑得像血。</p>
@@ -298,6 +318,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>她被关了多久？</p>
 <p>没人算得清。</p>
 <p>几千年里，瓶子在不同的地方：埋在沙里，藏在殿里，被当作宝物转手，被当作垃圾扔掉。有人把她捞起来，想知道她是什么；有人听见瓶子里的声音，吓得把瓶子砸了——瓶子没碎，声音还在。</p>
+<p><strong>她一直在等。</strong></p>
 <p>等有人来问她一个问题：你想不想出去？</p>
 <h3>九、她醒来</h3>
 <p>后来真的有人来了。</p>
@@ -315,6 +336,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>她愣了很久，然后说了那句谁听了都心里一紧的话：</p>
 <blockquote><p><strong>契约取消了。我想……我自由了？</strong></p></blockquote>
 <p>她说得很小心，像怕说错了就没了。</p>
+<p><strong>一个活了几千年的东西，第一次不知道“自由”该怎么用。</strong></p>
 <h3>十一、最后一次</h3>
 <p>她最后做了一件事。</p>
 <p>她没有回沙漠。她跟着一个叫<strong>尼可</strong>的人，去了蒙德。</p>
@@ -324,8 +346,11 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>那个女孩叫<strong>柯莱</strong>。</p>
 <p>她听完，什么也没要。她说：她给了我启示，那就已经足够了。</p>
 <p>利露帕尔看了她很久，然后走了。</p>
+<p><strong>这一次，她没有回瓶子，也没有回沙漠。她只是走了。</strong></p>
 <hr>
+<p><strong>第三天到这里。</strong></p>
 <p>这一天讲的是一个“语言”怎么毁掉一座城、又怎么被一座城毁掉：她替一个牧羊人说话，把他从沙窝里说成了王；王变成了他曾经反对的样子；一座城死了三百个人，所有人却把罪名安在她头上；赤王把她切成七块，装进七只瓶子，一关几千年。</p>
+<p><strong>她不是凶手。她是那个“最好怪的人”。</strong></p>
 <p>而她最后做的事，不是报仇，不是清算——是走了几千里路，去看一眼主人留下的最后一点痕迹，然后说：我很高兴。</p>
 <p>第四天，回到那座没盖完的城。</p>
 <hr>
@@ -336,6 +361,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>阿如村在沙海的边上。</p>
 <p>再往里走，就是赤王陵。村子不大，几十户人家，一口井，几棵椰枣树，墙是沙色的，和沙分不清。商队从这儿过，歇脚、补水、换骆驼，然后往更深的沙里去。</p>
 <p>村口总有一个人坐着。</p>
+<p><strong>坎蒂丝</strong>。她坐在那块被晒得发白的石头上，腿上横着一杆长枪，眼睛一只是琥珀色，一只是浅蓝。过路的人都知道，那是赤王后裔的眼睛。</p>
 <p>有人问她守什么。</p>
 <p>她说：<strong>「阿如村乃是赤王后裔最后的安歇之所。」</strong></p>
 <p>这句话她说了很多年。说到后来，村里的小孩都会背了。</p>
@@ -344,6 +370,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>她守的是一个“最后”。赤王的血脉传到今天，只剩下这个村子；村里的人一年比一年少，年轻人往城里走，老人一个接一个地没。她算过，照这个速度，再过几十年，这个村子就会变成一片空房子。</p>
 <p>到那一天，她就是最后一个守墓人。</p>
 <p>她想过很多次，那天来了要做什么。</p>
+<p><strong>她没想到的是：她等不到那天，村子先等不下去了。</strong></p>
 <h3>三、学者</h3>
 <p>教令院的人来过很多次。</p>
 <p>年轻的学者想进陵，想写论文，想出名。他们带着尺子、拓包、记录本，站在村口，说“这是全须弥的遗产”。</p>
@@ -360,9 +387,11 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>赤王造的。他造它的时候说，这是给众生的乐园：没有死亡，没有离别，没有谁会被天理罚成一只不会说话的小东西。进去的人，要在门口念一段祷文。</p>
 <p>哲伯莱勒说过那段祷文的条件：</p>
 <blockquote><p><strong>「献上正确祷文的人将获准进入黄金梦乡，但这将是有去无回的旅途。」</strong></p></blockquote>
+<p><strong>“有去无回”不是威胁，是说明。</strong> 那不是一扇门，是一张收据——你交出去的东西，不退了。</p>
 <p>这些年，还是有人去。</p>
 <p>有的为了见死去的亲人，有的为了躲债，有的什么也不为，只是想知道门后面是什么。他们念完祷文，走进去。</p>
 <p>门不关。门一直开着。</p>
+<p><strong>只是没有人从里面走出来过。</strong></p>
 <p>最近的一个，叫萨梅尔。他进去的时候笑着，说要让赤王留下的东西认他做主人。</p>
 <p>他没再出来。</p>
 <h3>五、奶奶</h3>
@@ -384,6 +413,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>坎蒂丝说：不挖，也快没了。</p>
 <p>两个人坐了很久。</p>
 <p>最后索赫尔站起来，把椅子搬回屋里。</p>
+<p><strong>他没有说同意。他只是不再坐在门口了。</strong></p>
 <h3>七、开村</h3>
 <p>那一年，阿如村开了。</p>
 <p>不是把陵打开——陵一直关着，谁也没进去。开的是村子：商队可以常驻，学者可以登记进村，孩子可以去雨林上学，走的人可以回来。</p>
@@ -395,8 +425,11 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <h3>八、墓</h3>
 <p>陵还在那儿。</p>
 <p>沙一年一年往门口堆，堆到后来，门只剩一半露在外面。</p>
+<p><strong>里面没有人，外面的人也不再问里面有什么了。</strong></p>
 <hr>
+<p><strong>第四天到这里。</strong></p>
 <p>这一天没有神，没有怪物，也没有谁死。只有一个村子，守了几百年的一座墓，和一句说了几百年的话。</p>
+<p><strong>“守着过去”听上去很崇高，可它是要有人付账的</strong>——付账的是那些没有学上、没有水喝、没有明天的小孩。</p>
 <p>坎蒂丝最后做的决定，不是“不守了”，是<strong>换一种守法</strong>：把墓留在沙里，把人留在活人的世界里。</p>
 <p>第五天，往沙海北边走。</p>
 <p>那里还有一片沙漠，另一套神话，和一群不肯死的人。</p>
@@ -411,6 +444,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <h3>二、花灵</h3>
 <p>五百年前，这里不是这样。</p>
 <p>五百年前那场灾厄烧过整片土地，烧完之后，剩下两样东西：<strong>甘露</strong>，和一只叫<strong>西摩格</strong>的鸟。甘露落在土里，西摩格的羽毛落在甘露上，于是长出了一群小东西——</p>
+<p><strong>花灵。</strong></p>
 <p>巴掌大，会飞，翅膀像花瓣，说话像小孩，骄傲得不行。</p>
 <p>它们是这片土地自己长出来的“修复程序”：哪里有污秽，它们就去净化；哪里断了，它们就去接。它们不种地、不盖房、不记事，只做一件事——<strong>让这片地还能住人。</strong></p>
 <p>五百年来，它们一直在做这件事。</p>
@@ -437,6 +471,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>不是画面，是<strong>记忆</strong>——这棵树存下来的记忆：</p>
 <p>荒莽的群山里，勇士们拿着各色武器，身后是一线排开的花灵。黑云压过来，他们没有退。 漆黑的渊底，巨大的机械亮着微光，在黑火里护着逃难的人。 无边的荒原上，一个蒙面的剑士，一个独臂的贤者，背对着背，站在灵光里，对着潮水一样涌来的魔物。</p>
 <p>最后，所有的光收成一个小小的点，从树底升上去，把漆黑的天点着了。</p>
+<p><strong>那是五百年前那一战。</strong></p>
 <p>打赢了。代价是打的人全留在了那儿——勇士的血、机械的残骸、元祖的花灵。他们的意志没有散，顺着灵光回到母树里，变成雨，落下来。</p>
 <p>斯露莎看完，很久没说话。</p>
 <p>然后她说：原来花灵是这么来的。</p>
@@ -446,6 +481,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>污秽不肯走。它们从花心里涌出来，变成怪物。</p>
 <p>那一场打得很久。</p>
 <p>斯露莎一直在旁边喊：左边！上面！小心！——她打不过那些东西，可她不肯躲。她的翅膀被烧掉一半，还在喊。</p>
+<p><strong>她真的把自己当勇者。</strong></p>
 <h3>七、小与大</h3>
 <p>祭水之仪完成的时候，天亮了。</p>
 <p>不是太阳出来，是灵光升上去，把天照亮了。整片荒石苍漠，一点一点，从灰变回土色。</p>
@@ -454,6 +490,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>派蒙说：你差点就没命了。</p>
 <p>她说：那也算勇者。</p>
 <hr>
+<p><strong>第五天到这里。</strong></p>
 <p>这一天讲的是“小”：一群巴掌大的东西，守着一片大得看不见边的地。</p>
 <p>五百年前，是元祖的花灵和凡人一起把灾厄挡下来的；五百年后，来收拾残局的还是花灵和凡人。<strong>神在的时候，人求神；神睡了，人才发现，地一直是自己在守。</strong></p>
 <p>明天是最后一天。</p>
@@ -462,9 +499,15 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <h2 id='d6'>第 6 天：这片沙里，到底埋了什么</h2>
 <h3>一、五个人</h3>
 <p>这五天，讲了五个人。</p>
+<p><strong>赤王</strong>：他替花神讨一笔她没让他讨的债，用整片土地做抵押。他造了阿如，造了黄金梦乡，最后发现他要的不是乐园，是三个人再坐回那张桌子。他把命赔了进去。</p>
+<p><strong>婕德</strong>：她要一个家。她去了杀母者的部族，成了最顺手的刀，最后把那个部族杀了。她得到了自由，也得到了一辈子的通缉。</p>
+<p><strong>利露帕尔</strong>：她曾是一个王国最信任的声音，一句话毁了一座城。赤王把她劈成七块装进瓶子，她在沙里等了几千年，等到女主人死了、契约废了，才终于说：我自由了。</p>
+<p><strong>坎蒂丝</strong>：她守一座已经死掉的王族的墓。守到最后她发现，墓没塌，村子先撑不住了。她把村门打开，把墓留在沙里。</p>
+<p><strong>斯露莎</strong>：一个巴掌大的花灵，非说自己是勇者。她的神睡了，她就自己去把神叫醒。</p>
 <p>五个人，五种“放不下”：放不下一个人、放不下一个家、放不下一句承诺、放不下一座墓、放不下一片地。</p>
 <h3>二、一条线</h3>
 <p>把五个人串起来，是一条很长的因果：</p>
+<p><strong>天理罚了天使</strong> → 天使退化成仙灵 → 仙灵的后代花神流落沙漠 → 花神为赤王打开天空与深渊的门 → 花神死，天钉落下，草甸成沙 → 赤王造阿如，失败，死 → 沙里长出新的国家和新的人 → 他们各自去讨各自的债。</p>
 <p>这条线的起点在天上，终点在沙里。<strong>中间每一个环节，都是上一个人的“好意”变成下一个人的灾难。</strong></p>
 <h3>三、旧账</h3>
 <p>沙漠这条线，跟我们已经写过的几篇是通着的：</p>
@@ -476,9 +519,11 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <h3>五、最后</h3>
 <p>沙漠这一篇，说到底讲的是一个字：<strong>留</strong>。</p>
 <p>赤王想留住一个人，婕德想留住一个家，利露帕尔想留住一句承诺，坎蒂丝想留住一座墓，斯露莎想留住一片地。</p>
+<p><strong>没有一个人留住了。</strong></p>
 <p>但他们留下的东西——城、刀、瓶子、村口那块石头、一朵开了的花——都还在沙里。<strong>沙不记人，沙只记形状。</strong></p>
 <p>所以这片沙才这么厚：它不是沙，是五千年里所有“没留住”的东西，一层一层压出来的。</p>
 <hr>
+<p><strong>沙漠写完了。</strong></p>
 <p>五个人，一条线，一片沙。</p>
 <p>下次开新篇，我们往北走——去至冬，那也是一个雪的国家，也在等一个人替它把话说完。</p>
 <hr>
@@ -486,11 +531,20 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <ul><li><strong>镇灵 = 花神以睡莲所造、权能为「语言」、花神死后转效忠赤王</strong>：《须弥》页与花神相关文本。</li><li><strong>利露帕尔 = 「镇灵之母」「睡莲之女」、受赤王之命寻找并辅佐凡人之王</strong>：《向导笔记·人物》。</li><li><strong>奥尔玛兹 = 牧羊人，因镇灵之爱成为人中之王</strong>：《居尔城的记忆》利露帕尔原话。</li><li><strong>推翻暴君胡瓦斯特拉、建居尔城、任首任藩王、认赤王为大宗主、索取奴隶建宫阙</strong>：《沙上楼阁史话》（《须弥》页引）。</li><li><strong>「我曾以为奥尔玛兹将为沙漠带来全新的秩序……但他令我失望了」</strong>：《万国诸卷拾遗·须弥》碑文（<strong>说话者未署名</strong>）。</li><li><strong>大宴与蜜糖</strong>：《希鲁伊与希琳的故事》「希琳将蝎毒滴入蜜糖，呈予藩王奥尔玛兹与他的三百名子嗣……只有基斯拉与希琳幸存」。</li><li><strong>「用蜜糖溺死的凶灵」 = 利露帕尔的传说形象</strong>：《流沙如泪的神殿》婕德台词。</li><li><strong>绝罚：神魂分七份，交七位贤者分别藏于不同处</strong>：《元能尖碑》（《须弥》页引）。</li><li><strong>「一万万分之一」的力量</strong>：《魔瓶镇灵·利露帕尔》物品介绍。</li><li><strong>「她已经不在这里了，他骗了我们，骗了我们所有人」「契约取消了。我想…我自由了？」</strong>：《永恒的葱茏之梦》。</li><li><strong>6.6 尾声见柯莱</strong>：《你的往事如一座花园》。</li></ul>
 <ul><li><strong>3.1 黄金梦乡</strong>：博尼法兹委托、纳赫蒂加尔与提尔扎德失踪、舍身步道陷坑、奔奔与赤沙石板、秘仪圣殿、赤王陵、圣显厅三重试炼、萨梅尔「升入阿如」。</li><li><strong>「献上正确祷文的人将获准进入黄金梦乡，但这将是有去无回的旅途」</strong>：《热砂之梦》哲伯莱勒。</li><li><strong>「我必须……把我自己所见的一切都如实记录下来」</strong>：提尔扎德，《热砂之梦》。</li><li><strong>黄金梦乡的定义（构想层／保存在阿如内部／任务名）</strong>：《向导笔记·知识》。</li><li><strong>旧语新知</strong>：索赫尔、卡兰塔里、「二重证据」、渡厄厅与衡准大厅。</li><li><strong>阿如村</strong>：坎蒂丝（「阿如村乃是赤王后裔最后的安歇之所」）、库尔苏姆（「对消失的东西抱有执念，是不切实际的疯狂行为」）、伊萨克。</li><li><strong>3.6 善恶的赫瓦雷纳</strong>：彼时漫天异彩、锋刃林游增记（米希尔）、觉醒的正声（拉沙鲁／四鼓）、如是灵光悉示现（花冠／灵光绝唱／那先朱那叛变）、集·苦·灭（荼诃遗迹重炮）、蒂尔·亚什特的赞歌（荼泥黑渊／万种母树／染境／三枚慈心／祭水之仪）。</li><li><strong>花灵≠镇灵</strong>：花灵为五百年前甘露与西摩格所生；镇灵为花神以睡莲所造。</li><li><strong>6.6 第九、十幕</strong>：世界树被博士以「死」侵入、纳西妲昏迷、学者撤缄默之殿、民众撤阿如村、求阿佩普借绿洲之心、无智镇灵沙暴、利露帕尔平息；教令院改造阿如重启虚空、火神之心、击杀博士、纳西妲烧树七天七夜、阿如接任世界树、七柱出狱（赫里沙夫「将我等从阿如这牢狱中放出的，正是须弥的子民」）。</li><li><strong>尾声</strong>：利露帕尔随尼可见柯莱后心愿了结。</li></ul>
 <ul><li><strong>阿如村与坎蒂丝</strong>：「阿如村乃是赤王后裔最后的安歇之所」（坎蒂丝）；村中库尔苏姆、伊萨克。</li><li><strong>索赫尔与「二重证据」</strong>：《旧语新知》——教令院老学者索赫尔只认「进过赤王陵的证据」，卡兰塔里被赶回。</li><li><strong>斯露莎与花灵</strong>：《善恶的赫瓦雷纳》线（彼时漫天异彩 → 荼泥黑渊 → 万种母树）；花灵为五百年前甘露与西摩格所生，<strong>与镇灵不是同一物种</strong>。</li><li><strong>阿如的三张脸</strong>：赤王死前＝没盖完的乐园；3.x＝牢狱（七柱被封）；6.6＝接任世界树。</li></ul>
+<p><strong>我的推断 / 小说化（第 4–6 天）</strong>：①坎蒂丝在村口坐着的日常、索赫尔赶人的细节、斯露莎「想当勇者」的自我定位，是按原文性格写的小说化；②第 6 天把全篇收成「五个人、一条线」是我的结构选择。</p>
+<p><strong>查不到 / 有争议（第 4–6 天）</strong>：①6.6 阿如接任世界树之后的长期代价，官方未写；②七柱搬去缄默之殿后的后果未写；③婕德自立佣兵团后的结局未给。</p>
+<p><strong>我的推断 / 小说化</strong>：①「利露帕尔在瓶子里等了几千年、被转手、被砸」的具体经历是我写的，原文只说被封印、被唤醒；②「第一次见奥尔玛兹时他正挖羊羔」是小说化；③「她把他从牧羊人&#x27;说成&#x27;了王」是我的概括，原文是「因镇灵的爱而从牧羊人成为人中之王」；④一个活了几千年的东西第一次不知道自由怎么用是我的解读。</p>
+<p><strong>查不到 / 有争议</strong>：①投毒的<strong>主谋</strong>是谁，官方文本只写希琳下毒，<strong>未明说利露帕尔是否参与</strong>；民间传说把罪名安在她头上——我的处理是书里写希琳、传说说是她，两者并列；②「奥尔玛兹令我失望了」的说话者未署名；③利露帕尔被封印的<strong>具体年数</strong>无文本；④她最后是否消散——6.6 尾声她随尼可离开、心愿了结，<strong>用词是离开与了结，不是明确的死</strong>。</p>
+<p><strong>我的推断 / 小说化</strong>：①赤王与花神的<strong>酒桌、摊牌、桥</strong>的具体场景与对白，是我按原文逻辑写的（原文只有结论与零星引文）；②「她走的那天」「他手心的疤」「坛子是空的」等细节是我的；③优菲教婕德唱的那支歌、屋里的场景、斧子的来历，是我的小说化；④「八长老一个晚上清完」是按任务结构压缩的，原文分散在多段；⑤&quot;三个进谗言的人&quot;我未点名，因为原文此处含糊。</p>
+<p><strong>查不到 / 有争议</strong>：①三道谜题<strong>谜面</strong>无文本；②「赤王与树王联手清禁忌知识」见于 BWIKI 编辑整理，<strong>未获 3.2 原文逐字支撑</strong>（写作时按&quot;官方大意&quot;处理，未写成原话）；③花神之死<strong>两说并存</strong>，官方未裁定；④婕德&quot;八长老&quot;只查到八个名字；⑤婕德佣兵团的名字、奔奔的来历，均查不到。</p>
+<p><strong>资料源</strong>：BWIKI（<code>_资料\008-沙漠书\</code> 的 <code>A-*</code> 68 页 / <code>B-*</code> 47 页 / <code>C-*</code> 30 页 / <code>D-*</code> 53 页 / <code>E-*</code> 36 页 + <code>资料卡-总.md</code>）。</p>
 <hr></details>
 <details><summary>名字与彩蛋</summary><ul><li><strong>阿赫玛尔</strong>：阿拉伯语“红”。赤王 = “赤”砂之王，<strong>名字就是颜色</strong>。</li><li><strong>娜布·玛莉卡塔</strong>：Nabu 是两河流域的书写与智慧之神——<strong>一个被造的光，起了书写之神的名字</strong>。</li><li><strong>帕蒂莎兰</strong>：波斯语系花名，近“天堂之花”。</li><li><strong>阿如</strong>：阿拉伯语“乐园／伊甸”。赤王给那台机器起的名字，直译就是“paradise”。</li><li><strong>婕德</strong>（Jeht）：在沙漠语里常被读作“慷慨、尊贵”。<strong>一个被当刀养大的人，名字的意思是“尊贵”。</strong></li><li><strong>芭别尔</strong>（Babel）：与“巴别塔”同源——<strong>一个想把自己的话变成神的话的人</strong>，起名叫“巴别”。</li><li><strong>「猎鹰」</strong>：现实里的猎鹰要“熬”——蒙眼、断食、让它认主。塔尼特养孩子的方法，和熬鹰一模一样。</li></ul>
 <hr></details>
 <details><summary>现实对照</summary><p>这两天讲的是同一种失败，只是方向相反。</p>
-<p>现实里这两种人都不少见：一种用“为你好”替所有人做决定；一种为了留在某个群体里，替它做最脏的事。<strong>他们的共同点是——都以为自己在爱。</strong></p></details>
+<p><strong>赤王</strong>是“我替你把世界修好”——他从没问过对方要不要。他把爱变成工程，把工程变成抵押，最后拿整片土地和自己的命去填。</p>
+<p><strong>婕德</strong>是“我只想有个家”——她明知道那个部族杀了她母亲，还是去了；明知道猎鹰是刀，还是当了。因为<strong>“被需要”这件事，比“正确”更让人上瘾</strong>。</p>
+<p>现实里这两种人都不少见：一种用“为你好”替所有人做决定；一种为了留在某个群体里，替它做最脏的事。<strong>他们的共同点是——都以为自己在爱。</strong></p></details><p style='margin-top:2rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.9rem'><a href='index.html'>← 全部篇目</a> · <a href='p007.html'>← 山中好长日</a> · <a href='p009.html'>至冬 →</a></p>
 <div class="foot">提瓦特志 · 夜话</div>
 </div>
 <button id="upd">有新内容，点我刷新</button>
@@ -498,7 +552,8 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 (function(){
   var base = null;
   function poll(){
-    fetch('/version',{cache:'no-store'}).then(function(r){return r.text()}).then(function(v){
+    if(document.visibilityState && document.visibilityState !== 'visible') return;
+    fetch('version.txt',{cache:'no-store'}).then(function(r){return r.text()}).then(function(v){
       v = (v||'').trim();
       if(!v) return;
       if(base === null){ base = v; return; }   // 首次只记基线，不弹
@@ -510,6 +565,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
   }
   setTimeout(poll, 1500);
   setInterval(poll, 20000);
+  document.addEventListener('visibilitychange', function(){ if(!document.hidden) poll(); });
   var b = document.getElementById('upd');
   if(b){ b.onclick = function(){ location.reload(); }; }
 })();
