@@ -632,6 +632,11 @@ html[data-fs="l"] body{font-size:19px}
     }
     if(!found) return;
     doc.body.classList.add('only-day');
+    var achips = doc.querySelectorAll('.chips .chip[data-day]');
+    for(var ci = 0; ci < achips.length; ci++){
+      var cd = achips[ci].getAttribute('data-day');
+      achips[ci].setAttribute('href', '?day=' + cd + '#d' + cd);
+    }
     var bar = doc.getElementById('onlybar');
     if(!bar){ bar = doc.createElement('div'); bar.id = 'onlybar'; bar.className = 'onlybar'; doc.body.insertBefore(bar, doc.body.firstChild); }
     var h = '正在只看：第 ' + n + ' 天 · <a href="?">查看整篇</a>';
@@ -659,8 +664,9 @@ html[data-fs="l"] body{font-size:19px}
       var box = boxes[j], n = box.getAttribute('data-day'), done = mine[n];
       if(done){
         var nxt = parseInt(n, 10) + 1;
+        var only = doc.body.classList.contains('only-day');
         var h = '<span class="done">已记录：' + done.slice(5) + ' 读完</span>';
-        if(doc.getElementById('d' + nxt)) h += '<a class="btn" href="#d' + nxt + '">去第 ' + nxt + ' 天 →</a>';
+        if(doc.getElementById('d' + nxt)) h += '<a class="btn" href="' + (only ? '?day=' + nxt + '#d' + nxt : '#d' + nxt) + '">去第 ' + nxt + ' 天 →</a>';
         else h += '<span class="muted">这是本篇已写完的最后一天。</span>';
         box.innerHTML = h;
       } else {
