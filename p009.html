@@ -4,6 +4,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#1f4e79">
 <title>至冬</title>
+<script>try{var t=localStorage.getItem('twz_theme');if(t&&t!=='auto')document.documentElement.setAttribute('data-theme',t);var f=localStorage.getItem('twz_fs');if(f)document.documentElement.setAttribute('data-fs',f);}catch(e){}</script>
 <style>
 :root{--fg:#222;--muted:#6b7280;--bg:#fbfaf7;--card:#fff;--line:#e6e2da;--accent:#1f4e79;--quote:#f2f4f8}
 @media (prefers-color-scheme:dark){
@@ -48,18 +49,45 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 #upd{position:fixed;left:50%;transform:translateX(-50%);bottom:1rem;background:var(--accent);color:#fff;
  border:0;border-radius:999px;padding:.6rem 1.1rem;font-size:.9rem;box-shadow:0 6px 20px rgba(0,0,0,.2);display:none;z-index:99}
 @media (prefers-color-scheme:dark){.chip.on,#upd{color:#0b1220}}
+.daydate{color:var(--muted);font-size:.8rem;margin:.3rem 0 0}
+.day-actions{margin:.8rem 0 1.6rem}
+.related{margin:.6rem 0;font-size:.85rem;color:var(--muted)}
+.related .rk{font-weight:700;color:var(--accent)}
+.btn{display:inline-block;font-size:.88rem;line-height:1.4;padding:.5rem .9rem;border-radius:999px;border:1px solid var(--accent);background:transparent;color:var(--accent);cursor:pointer;text-decoration:none}
+.btn:hover{background:var(--accent);color:#fff}
+.done{color:var(--muted);font-size:.85rem;margin-right:.4rem}
+.muted{color:var(--muted)}
+.chip.todo{opacity:.55}
+.chip.read{background:var(--quote);border-color:var(--accent)}
+.tools{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem;padding:.35rem 1.1rem;font-size:.8rem;border-bottom:1px solid var(--line);color:var(--muted)}
+.tools button{font:inherit;padding:.3rem .55rem;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--fg);cursor:pointer}
+.tools .tl{margin-left:.3rem}
+.onlybar{padding:.5rem 1rem;font-size:.85rem;background:var(--quote);border-bottom:1px solid var(--line);text-align:center}
+.only-day section.day{display:none}
+.only-day section.day.show{display:block}
+html[data-fs="s"] body{font-size:15.5px}
+html[data-fs="l"] body{font-size:19px}
+:root[data-theme="dark"]{--fg:#e8e6e1;--muted:#9aa3ad;--bg:#16181c;--card:#1d2026;--line:#2c313a;--accent:#8fb8e0;--quote:#20242b}
+:root[data-theme="light"]{--fg:#222;--muted:#6b7280;--bg:#fbfaf7;--card:#fff;--line:#e6e2da;--accent:#1f4e79;--quote:#f2f4f8}
+:root[data-theme="dark"] .chip.on,:root[data-theme="dark"] #upd{color:#0b1220}
+.card.main{border-color:var(--accent)}
+.card.main .nm a{text-decoration:none}
+.searchbar{margin:.8rem 0 .2rem}
+#q{width:100%;font:inherit;font-size:.95rem;padding:.6rem .8rem;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg)}
+#filters button{font:inherit;cursor:pointer}
 </style>
 </head>
 <body>
 <div class='bar'><a href='index.html'>← 全部篇目</a> · <a href='p008.html'>← 沙漠书（黄金梦乡 / 旧语新知 / 比勒琪丝的哀歌 / 善恶的赫瓦雷纳）</a></div>
 <div class="wrap">
-<div class='kicker'>至冬卷 · 009</div>
+<div class='tools'><span class='tl'>字号</span><button type='button' data-fs='s'>小</button><button type='button' data-fs='m'>中</button><button type='button' data-fs='l'>大</button><span class='tl'>主题</span><button type='button' data-theme='auto'>跟随系统</button><button type='button' data-theme='light'>纸白</button><button type='button' data-theme='dark'>夜话</button><span class='tl'><button type='button' data-only='1'>只看这一天</button></span></div><div class='kicker'>至冬卷 · 009</div>
 <h1>至冬</h1>
-<div class='mt' style='color:var(--muted);font-size:.86rem'>至冬 · 至冬堡 / 白冕宫 / 新基捷城 / 如翼之峰（7.0–7.3） | 第 1–3 天已写完，其余待写</div>
-<blockquote><p>区域：至冬 · 古兽冰原 / 白桦雪葬地 / 永凝冻土 / 焰羽谷 / 霜殛寒峰 / 新基捷城 / 如翼之峰（7.0–7.3） · 分 <strong>10 天</strong>读（9 天剧情 + 1 天收束日）· <strong>讲稿体</strong> · 写作日期：2026-12-19（第 1 天）· 12-20（第 2 天）</p></blockquote>
-<div class='chips'><a class='chip' href='#d1'>第 1 天</a><a class='chip' href='#d2'>第 2 天</a><a class='chip' href='#d3'>第 3 天</a></div>
+<div class='mt' style='color:var(--muted);font-size:.86rem'>至冬 · 至冬堡 / 白冕宫 / 新基捷城 / 如翼之峰（7.0–7.3） | 第 1–3 天已写完，其余待写<span id='read-stat'></span></div>
+<blockquote><p>区域：至冬 · 古兽冰原 / 白桦雪葬地 / 永凝冻土 / 焰羽谷 / 霜殛寒峰 / 新基捷城 / 如翼之峰（7.0–7.3） · 分 <strong>10 天</strong>读（9 天剧情 + 1 天收束日）· <strong>讲稿体</strong> · 写作日期：2026-12-19（第 1 天）· 12-20（第 2 天）· 12-21（第 3 天）</p></blockquote>
+<div class='chips'><a class='chip' data-day='1' href='#d1'>第 1 天</a><a class='chip' data-day='2' href='#d2'>第 2 天</a><a class='chip' data-day='3' href='#d3'>第 3 天</a><span class='chip todo'>第 4 天 · 待写</span><span class='chip todo'>第 5 天 · 待写</span><span class='chip todo'>第 6 天 · 待写</span><span class='chip todo'>第 7 天 · 待写</span><span class='chip todo'>第 8 天 · 待写</span><span class='chip todo'>第 9 天 · 待写</span><span class='chip todo'>第 10 天 · 待写</span></div>
 <hr>
-<h2 id='d1'>第 1 天：雪国之前</h2>
+<section class='day' data-n='1' id='d1'>
+<h2>第 1 天：雪国之前</h2>
 <h3>为什么讲这一段</h3>
 <p>至冬是第七章的舞台，也是「反主」那条线最后要走到的地方之一。</p>
 <p>可要讲至冬，得先把时间往回倒六千多年：那时候还没有雪，有一座黄金城；城里的人想造一个空着的神位——而那个位子空着，是因为一条龙<strong>走了</strong>。</p>
@@ -179,7 +207,12 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <hr>
 <blockquote><p><strong>第 2 天预告</strong>：初代冰神战死之后，至冬换了一个女皇。她曾经是宫廷里送信的人，后来被天理抹掉过一次——又回来，带着一群执行官，和一句“反抗天理”的誓。</p></blockquote>
 <hr>
-<h2 id='d2'>第 2 天：冰霜里诞生的精灵</h2>
+<div class='daydate'>写于 2026-12-19</div>
+<div class='related'><span class='rk'>旧事重提</span> <a href='p002.html#d1'>天钉 · 002《层岩巨渊》第 1 天</a> · <a href='p008.html#d1'>天钉 · 008《沙漠书》第 1 天</a></div>
+<div class='day-actions' data-day='1'></div>
+</section>
+<section class='day' data-n='2' id='d2'>
+<h2>第 2 天：冰霜里诞生的精灵</h2>
 <h3>一、她的名字</h3>
 <p><strong>安娜丝塔夏·费奥多罗夫娜·雪奈茨娜娅</strong>。</p>
 <p>「雪奈茨娜娅」——至冬话里，这个姓的意思是“雪之女”。她后来的头衔比名字还长：「全至冬的女皇，苍星永恒的统御者，妖灵诸氏族与北境子民诸世系的庇护主，诸冬的圣者，恩慈与赦罪的君王……」，以及一个又短又重的称号——「<strong>坎瑞亚之母</strong>」。</p>
@@ -288,7 +321,12 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <hr>
 <blockquote><p><strong>第 3 天预告</strong>：至冬的雪原上，一千年前还有一位雪孃王公。她为了死去的女儿，要办一场永不结束的婚礼——婚礼上的每一个新郎，都会被杀死一次。</p></blockquote>
 <hr>
-<h2 id='d3'>第 3 天：赫斯珀利德斯之馆的婚礼</h2>
+<div class='daydate'>写于 2026-12-20</div>
+<div class='related'><span class='rk'>旧事重提</span> <a href='p004.html#d4'>坎瑞亚的灾厄 · 004《水仙十字》第 4 天</a> · <a href='p006.html#d2'>漆黑的灾厄 · 006《神樱大祓》第 2 天</a></div>
+<div class='day-actions' data-day='2'></div>
+</section>
+<section class='day' data-n='3' id='d3'>
+<h2>第 3 天：赫斯珀利德斯之馆的婚礼</h2>
 <h3>一、今天要拿的第二块东西</h3>
 <p>前两天的至冬历史先放一放，回到“现在”。</p>
 <p>旅行者在雪原上捡到过一副眼镜，它叫「<strong>灰眸</strong>」。它会说话，可它记不得自己是谁、从哪来——只有一个念头：<strong>把从前的躯体找回来</strong>。</p>
@@ -380,6 +418,10 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <hr>
 <blockquote><p><strong>第 4 天预告</strong>：焰羽谷的奥古洛夫镇。那里的人不吃不睡，也从不死去——因为镇外的医生，要让整座镇子“永远地活着”。</p></blockquote>
 <hr>
+<div class='daydate'>写于 2026-12-21</div>
+<div class='related'><span class='rk'>旧事重提</span> <a href='#d1'>白沙皇 · 009《至冬》第 1 天</a></div>
+<div class='day-actions' data-day='3'></div>
+</section>
 <details><summary>考据与出处</summary><ul><li><strong>记述者（星间旅者）与始源之龙尼伯龙根的邀约、拒绝、重逢之誓</strong>：《深廊终曲》，见《天使》页引。</li><li><strong>尼伯龙根升起三轮空月；三月女神的使命是维系世界直到他归来</strong>：《至冬》页「空月升起」引《晨星与月的晓歌》《真实之月》。</li><li><strong>第一降临者 = 三月口中的「高天的主宰」，「天理」是葬火之战后的称呼</strong>：《至冬》页「天理到来」。</li><li><strong>三月接受「秩序」、三月与晨星共治；人类诞生</strong>：《至冬》页「三月与晨星」引《终北的夜行诗》。</li><li><strong>「原初之人」 = 「那菈延」，须弥古语作「偃卧大洋」；尼伯龙根被毁灭后座位空悬</strong>：《至冬》页。</li><li><strong>「拥有了超越者之位，世界的变革就将产生」</strong>：《至冬》页（雏原人段落）。</li><li><strong>用原初冰龙的血肉造原初之人；失控后至冬成「原初之冰的圣土」、结出克什尼克晶矿</strong>：同上。</li><li><strong>天使是天理所造、被授予「去爱这地上的众生」的使命</strong>：《浮槃歌卷》《天使》页。</li><li><strong>「若是胆敢再凝视他人的眼瞳……」→ 退化成仙灵</strong>：《深廊终曲》，见《天使》页。</li><li><strong>记述者意识宿于少年之躯、黄金城银树下与「最初的天使」相遇、桎梏裂散、倾吐创生之事</strong>：《至冬》页「少年与最初的天使」引《深廊终曲》《天之美赐》。</li><li><strong>妖灵 = 「进化后的人之子」；在巨兽遗骸上以禁忌锻造；霜月之光的血肉；不是人类的奴仆</strong>：《某位高贵之人的笔记》《至冬》页。</li><li><strong>天钉的原因：「对一些生灵追寻力量的行为，有着近乎偏执的敌意甚至恐惧」</strong>：《真实之月》，见《至冬》页「天钉」。</li><li><strong>天使长「一度被视作晨星的长女」、聚众举旗、宣言及「自创造以来从没有如此多的天使聚在一处」</strong>：《天之美赐》（圣遗物，月之七）；《至冬》页「迁灭之时·举起叛旗」。</li><li><strong>黄金城覆灭、精金塔倾倒、妖精化为冰雾</strong>：《至冬》页「黄金城覆灭」引《纺月的夜歌》。</li><li><strong>白沙皇 = 实验遗腹子、光之巨人「斯瓦罗德」、化为人形妖精、自冰映之镜宫醒来、醒来时被当作强大的妖精</strong>：《至冬》页「莫诺马赫诞生」。</li><li><strong>基捷城（第 417 纪，约 3170 年前）、苍星王廷、仿妖灵先祖习俗</strong>：《苍星妖灵史略》，见《至冬》页。</li><li><strong>兽怪联盟之战（第 428 纪）：穆斯季斯莱沃王、三战、收回尸首安葬、那句“他们不是王…”、「白沙皇」之称自此始</strong>：《苍星妖灵史略》《至冬》页。</li><li><strong>冬契军（多为风仙）</strong>：《至冬》页「冬契军」引《舞空羽骑士》。</li><li><strong>从终北故墟归来后沉默、向人类开门、迁都至冬堡、建白冕宫、接见人类</strong>：《至冬》页「迁都至冬堡」「白冕宫」引《苍星妖灵史略》《血染荒城》。</li><li><strong>克什尼克之炬（晶矿为燃料）与「不依赖于天理也能独立存续的国度」、克什尼克之炬让人类在极寒中开辟世界</strong>：《至冬》页「克什尼克之炬」引 7.0 前瞻、向导笔记。</li><li><strong>改国名「至冬」：永冻之原不再独属于妖精，而是人类与妖精共同行走的国度</strong>：《至冬》页「更改国名」引《一边是宫殿一边是陵阙》。</li><li><strong>魔神战争结束（两千年前）；受「无辜者的遗骨（神之心）」与「天授的神座（冰神之位）」，位列尘世七执政</strong>：《至冬》页「白沙皇成为冰神」。</li><li><strong>神之心 = 第三降临者的遗骨（七枚）</strong>：《至冬》页「神之心」「星之楔」。</li><li><strong>五百年前应坎瑞亚之召战死、遗体归白冕宫；「沙皇白桦」是其神经</strong>：7.3 文本。</li><li><strong>尼伯龙根「被漆黑的世界染蚀」回归、葬火之战、三月被囚、恒月虹月碎、霜月出天外</strong>：《至冬》页「葬火之战」。</li></ul>
 <ul><li><strong>女皇全名、种族魔神、称号「霜冕昭苏」、「神之心」栏、坎瑞亚之母</strong>：《安娜丝塔夏》角色页（7.3 实装）。</li><li><strong>「于冰霜之中诞生的精灵」；追随莫诺马赫、加入苍星王廷的“极光般”岁月</strong>：同上官方介绍。</li><li><strong>冰雪的精灵的礼物（彩蛋，原型法贝热蛋）；「重要的从来不是仪式，而是仪式中具有的往昔的真意」</strong>：《凛雪帝皇的辞决》系列材料，见《至冬》页「冰雪的精灵与彩蛋」。</li><li><strong>第三降临者 = 祷歌中的「冬日的陌客·萨勒莱宁」</strong>：《终北祷歌集》其十六。</li><li><strong>坎瑞亚人 = 安娜丝塔夏与第三降临者的血脉融合</strong>：《往冥府的安魂歌》。</li><li><strong>开深渊之门、天理杀死安娜丝塔夏、以尸身七块换复活、诅咒、抹记忆与世界树痕迹、白沙皇转述</strong>：莱茵多特《于饯别之时散落的黑羽》（<strong>她的单方视角</strong>）＋《往冥府的安魂歌》。</li><li><strong>神之心 = 第三降临者遗骨</strong>：《终幕礼》（丝柯克、那维莱特）。</li><li><strong>真相之夜、最后一次交谈、「一人的软弱与另一人的愤怒」、灾变前夕桌上之物</strong>：《凛雪帝皇的辞决》系列材料。</li><li><strong>复活后风雪中徘徊数百年、不信记忆与感情、抛弃过往</strong>：角色页官方介绍。</li><li><strong>誊录棱晶（她每天存记忆）</strong>：《白夜似梦初醒》。</li><li><strong>第七百九十九纪第一年四月加冕；达洛格莱德氏族断绝往来；第三年攻打自治军、夺王公头衔、组建「愚人众」</strong>：《苍星妖灵史略》，见《至冬》页。</li><li><strong>收集七枚神之心 = 开启第三降临者留下的封印、向天理举叛旗</strong>：《安娜丝塔夏》页「北陆图书馆·神之心」。</li><li><strong>严冬计划 = 限时能源政策统称；7.1 暂停、7.3 战后评议会公告终止</strong>：《向导笔记》。</li></ul>
 <p><strong>我的推断 / 写法说明（第 2 天）</strong>：①“把过去整个放下”是我对官方“抛弃了自己的过往，选择只活在当下”的概括；②“只有白沙皇还记得他”是按原文“只有遁入影域的白沙皇才留有关于他的一些记忆”写的；③“那枚蛋 = 她的第二个礼物”中的“第二个”是我的串联——原文分两处写，中间隔了很久；④“她做过一枚彩蛋送人”的“送人”，指献给皇帝的礼物；⑤“彩蛋/法贝热”的对应是 BWIKI 注释里的原型说明。</p>
@@ -396,30 +438,168 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <details><summary>现实对照</summary><p><strong>有人在冰原上造“神”，最后造出一片雪。</strong> 这不是神话独有的事。</p>
 <p>更值得记的是那两件事：<strong>最初的天使</strong>为了爱一个人，把造物的知识交了出去；<strong>天使长</strong>带着一群天使要“废黜天上的王位”。他们败了，天钉落下，城没了。而天理的理由写在书里：<strong>凡是想变得太强的东西，都要被钉住。</strong></p>
 <p>可那位继任的冰神，做的事正好相反：他用一把火炉，<strong>想把这个国家变成“不依赖于天理也能独立存续”的地方</strong>。这就是至冬的“慈爱”与别的国度的“神爱”最不一样的地方——<strong>不靠天上的，靠自己烧一把火。</strong></p>
-<p>——也因此，五百年后，那个国家的女皇会把“反抗天理”写成誓言。</p></details><p style='margin-top:2rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.9rem'><a href='index.html'>← 全部篇目</a> · <a href='p008.html'>← 沙漠书（黄金梦乡 / 旧语新知 / 比勒琪丝的哀歌 / 善恶的赫瓦雷纳）</a></p>
+<p>——也因此，五百年后，那个国家的女皇会把“反抗天理”写成誓言。</p></details><script>window.__TWZ_STORY__ = {"no": "009", "name": "至冬", "written": 3};</script><p style='margin-top:2rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.9rem'><a href='index.html'>← 全部篇目</a> · <a href='p008.html'>← 沙漠书（黄金梦乡 / 旧语新知 / 比勒琪丝的哀歌 / 善恶的赫瓦雷纳）</a></p>
 <div class="foot">提瓦特志 · 夜话</div>
 </div>
 <button id="upd">有新内容，点我刷新</button>
 <script>
 (function(){
+  var doc = document, root = doc.documentElement;
+  var ls = null;
+  try { ls = window.localStorage; } catch(e) { ls = null; }
+  function lsGet(k){ try { return ls ? ls.getItem(k) : null; } catch(e) { return null; } }
+  function lsSet(k, v){ try { if(ls) ls.setItem(k, v); } catch(e) {} }
+  function loadProg(){ try { return JSON.parse(lsGet('twz_progress') || '{}') || {}; } catch(e) { return {}; } }
+  function saveProg(p){ lsSet('twz_progress', JSON.stringify(p)); }
+  function pad(n){ return (n < 10 ? '0' : '') + n; }
+  function todayStr(){ var d = new Date(); return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()); }
+  var prog = loadProg();
+
+  function setTheme(v){ if(v === 'auto') root.removeAttribute('data-theme'); else root.setAttribute('data-theme', v); lsSet('twz_theme', v); }
+  function setFs(v){ root.setAttribute('data-fs', v); lsSet('twz_fs', v); }
+
+  function daySections(){ return doc.querySelectorAll('section.day'); }
+  function applyOnly(n){
+    var secs = daySections(), found = false;
+    if(!secs.length) return;
+    for(var i = 0; i < secs.length; i++){
+      var ok = secs[i].getAttribute('data-n') === String(n);
+      if(ok) found = true;
+      if(ok) secs[i].classList.add('show'); else secs[i].classList.remove('show');
+    }
+    if(!found) return;
+    doc.body.classList.add('only-day');
+    var bar = doc.getElementById('onlybar');
+    if(!bar){ bar = doc.createElement('div'); bar.id = 'onlybar'; bar.className = 'onlybar'; doc.body.insertBefore(bar, doc.body.firstChild); }
+    var h = '正在只看：第 ' + n + ' 天 · <a href="?">查看整篇</a>';
+    if(doc.getElementById('d' + (n - 1))) h += ' · <a href="?day=' + (n - 1) + '#d' + (n - 1) + '">← 第 ' + (n - 1) + ' 天</a>';
+    if(doc.getElementById('d' + (n + 1))) h += ' · <a href="?day=' + (n + 1) + '#d' + (n + 1) + '">第 ' + (n + 1) + ' 天 →</a>';
+    bar.innerHTML = h;
+  }
+  var qm = /[?&]day=(\d+)/.exec(location.search);
+  if(qm) applyOnly(parseInt(qm[1], 10));
+
+  function paint(){
+    if(!window.__TWZ_STORY__) return;
+    var st = window.__TWZ_STORY__, mine = prog[st.no] || {};
+    var chips = doc.querySelectorAll('.chips .chip[data-day]');
+    for(var i = 0; i < chips.length; i++){
+      var c = chips[i], cn = c.getAttribute('data-day');
+      if(mine[cn]){ c.classList.add('read'); if(c.innerHTML.indexOf('✓') < 0) c.innerHTML += ' ✓'; }
+      else { c.classList.remove('read'); c.innerHTML = c.innerHTML.replace(' ✓', ''); }
+    }
+    var cnt = 0; for(var k in mine) if(mine.hasOwnProperty(k)) cnt++;
+    var rs = doc.getElementById('read-stat');
+    if(rs) rs.textContent = ' · 你已读 ' + cnt + ' / ' + st.written + ' 天';
+    var boxes = doc.querySelectorAll('.day-actions');
+    for(var j = 0; j < boxes.length; j++){
+      var box = boxes[j], n = box.getAttribute('data-day'), done = mine[n];
+      if(done){
+        var nxt = parseInt(n, 10) + 1;
+        var h = '<span class="done">已记录：' + done.slice(5) + ' 读完</span>';
+        if(doc.getElementById('d' + nxt)) h += '<a class="btn" href="#d' + nxt + '">去第 ' + nxt + ' 天 →</a>';
+        else h += '<span class="muted">这是本篇已写完的最后一天。</span>';
+        box.innerHTML = h;
+      } else {
+        box.innerHTML = '<button type="button" class="btn" data-read="' + n + '">读完第 ' + n + ' 天</button>';
+      }
+    }
+  }
+
+  doc.addEventListener('click', function(e){
+    var t = e.target;
+    while(t && t !== doc && !t.getAttribute) t = t.parentNode;
+    if(!t || !t.getAttribute) return;
+    if(t.getAttribute('data-theme')) setTheme(t.getAttribute('data-theme'));
+    if(t.getAttribute('data-fs')) setFs(t.getAttribute('data-fs'));
+    if(t.getAttribute('data-only')){
+      var n = null, mm = /^#d(\d+)$/.exec(location.hash);
+      if(mm) n = mm[1];
+      if(!n){
+        var secs = daySections();
+        for(var i = 0; i < secs.length; i++){
+          var r = secs[i].getBoundingClientRect();
+          if(r.bottom > 90){ n = secs[i].getAttribute('data-n'); break; }
+        }
+      }
+      if(n) location.href = '?day=' + n + '#d' + n;
+      return;
+    }
+    if(t.getAttribute('data-read') && window.__TWZ_STORY__){
+      var st = window.__TWZ_STORY__, mine = prog[st.no] || {}, dn = t.getAttribute('data-read');
+      mine[dn] = todayStr(); prog[st.no] = mine; prog.last = st.no + ':' + dn; saveProg(prog);
+      paint();
+    }
+  });
+  paint();
+
+  if(window.__TWZ_STORIES__){
+    var stories = window.__TWZ_STORIES__;
+    function esc(s){ return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
+    var card = doc.getElementById('continue-card');
+    if(card && prog.last){
+      var pp = String(prog.last).split(':'), cno = pp[0], cn = parseInt(pp[1], 10), cs = null;
+      for(var si = 0; si < stories.length; si++) if(stories[si].no === cno) cs = stories[si];
+      if(cs){
+        var nd = null, dj = cs.days || [];
+        for(var j = 0; j < dj.length; j++) if(dj[j].n === cn + 1) nd = dj[j];
+        var hh = '<div class="no">上次读到</div><div class="nm">《' + esc(cs.name) + '》· 第 ' + cn + ' 天</div>';
+        if(nd) hh += '<div class="mt"><a class="btn" href="' + cs.page + '#d' + nd.n + '">继续读第 ' + nd.n + ' 天 →</a> <a href="' + cs.page + '#d' + cn + '">回到第 ' + cn + ' 天</a></div>';
+        else hh += '<div class="mt">这一篇已读到已写完的最后一天。<a href="index.html">回到目录</a></div>';
+        card.innerHTML = hh;
+      }
+    }
+    var q = doc.getElementById('q'), state = { f: 'all', r: 'all', q: '' };
+    var filters = doc.querySelectorAll('[data-filter]');
+    var rfs = doc.querySelectorAll('[data-region-filter]');
+    function shows(){
+      var cards = doc.querySelectorAll('#cards .card[data-no]'), n = 0;
+      for(var i = 0; i < cards.length; i++){
+        var c = cards[i], show = true;
+        if(state.f !== 'all'){
+          var sno = c.getAttribute('data-no'), sp = prog[sno] || {}, rd = 0;
+          for(var k in sp) if(sp.hasOwnProperty(k)) rd++;
+          var wr = parseInt(c.getAttribute('data-written'), 10) || 0;
+          var pl = parseInt(c.getAttribute('data-plan'), 10) || 0;
+          if(state.f === 'unread' && rd > 0) show = false;
+          if(state.f === 'reading' && !(rd > 0 && (!pl || rd < pl))) show = false;
+          if(state.f === 'done' && !(pl && wr >= pl)) show = false;
+        }
+        if(show && state.r !== 'all' && c.getAttribute('data-region') !== state.r) show = false;
+        if(show && state.q && c.getAttribute('data-text').indexOf(state.q) < 0) show = false;
+        c.style.display = show ? '' : 'none';
+        if(show) n++;
+      }
+      var none = doc.getElementById('no-result');
+      if(none) none.style.display = n ? 'none' : 'block';
+    }
+    if(q) q.addEventListener('input', function(){ state.q = (q.value || '').trim().toLowerCase(); shows(); });
+    for(var fi = 0; fi < filters.length; fi++) filters[fi].addEventListener('click', function(){
+      state.f = this.getAttribute('data-filter');
+      for(var i = 0; i < filters.length; i++) filters[i].classList.toggle('on', filters[i] === this);
+      shows();
+    });
+    for(var ri = 0; ri < rfs.length; ri++) rfs[ri].addEventListener('click', function(){
+      state.r = this.getAttribute('data-region-filter');
+      for(var i = 0; i < rfs.length; i++) rfs[i].classList.toggle('on', rfs[i] === this);
+      shows();
+    });
+  }
+
   var base = null;
   function poll(){
-    if(document.visibilityState && document.visibilityState !== 'visible') return;
-    fetch('version.txt',{cache:'no-store'}).then(function(r){return r.text()}).then(function(v){
-      v = (v||'').trim();
-      if(!v) return;
-      if(base === null){ base = v; return; }   // 首次只记基线，不弹
-      if(v !== base){
-        var b = document.getElementById('upd');
-        if(b) b.style.display = 'block';
-      }
+    if(doc.visibilityState && doc.visibilityState !== 'visible') return;
+    fetch('version.txt', {cache: 'no-store'}).then(function(r){ return r.text(); }).then(function(v){
+      v = (v || '').trim(); if(!v) return;
+      if(base === null){ base = v; return; }
+      if(v !== base){ var b = doc.getElementById('upd'); if(b) b.style.display = 'block'; }
     }).catch(function(){});
   }
   setTimeout(poll, 1500);
   setInterval(poll, 20000);
-  document.addEventListener('visibilitychange', function(){ if(!document.hidden) poll(); });
-  var b = document.getElementById('upd');
-  if(b){ b.onclick = function(){ location.reload(); }; }
+  doc.addEventListener('visibilitychange', function(){ if(!doc.hidden) poll(); });
+  var ub = doc.getElementById('upd');
+  if(ub) ub.onclick = function(){ location.reload(); };
 })();
 </script>
 </body></html>
