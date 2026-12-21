@@ -15,12 +15,13 @@ body{margin:0;background:var(--bg);color:var(--fg);
  font:17px/1.95 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
 a{color:var(--accent)}
 .wrap{max-width:44rem;margin:0 auto;padding:0 1.1rem 4rem}
-.bar{position:sticky;top:0;z-index:9;backdrop-filter:blur(8px);background:color-mix(in srgb,var(--bg) 86%,transparent);
+.bar{position:sticky;top:0;z-index:9;backdrop-filter:blur(8px);background:var(--bg);background:color-mix(in srgb,var(--bg) 86%,transparent);
  border-bottom:1px solid var(--line);padding:.6rem 1.1rem;font-size:.92rem}
 .bar a{text-decoration:none}
 .kicker{color:var(--muted);font-size:.85rem;letter-spacing:.08em}
 h1{font-size:1.5rem;line-height:1.45;margin:1.4rem 0 .5rem;letter-spacing:.01em}
 h2{font-size:1.2rem;margin:2.2rem 0 .7rem;padding-top:.9rem;border-top:1px solid var(--line)}
+h2[id]{scroll-margin-top:4.5rem}
 h3{font-size:1.06rem;margin:1.6rem 0 .5rem;color:var(--accent)}
 h4{font-size:1rem;margin:1.4rem 0 .4rem}
 p{margin:.7rem 0}
@@ -39,17 +40,18 @@ th{background:var(--quote);white-space:nowrap}
 .card .nm{font-size:1.1rem;font-weight:700;margin:.15rem 0 .3rem;color:var(--accent)}
 .card .mt{font-size:.85rem;color:var(--muted)}
 .chips{margin:.6rem 0 1.2rem;display:flex;flex-wrap:wrap;gap:.4rem}
-.chip{font-size:.85rem;border:1px solid var(--line);border-radius:999px;padding:.15rem .65rem;text-decoration:none;color:var(--fg);background:var(--card)}
+.chip{font-size:.85rem;border:1px solid var(--line);border-radius:999px;padding:.45rem .8rem;min-height:2.75rem;display:inline-flex;align-items:center;text-decoration:none;color:var(--fg);background:var(--card)}
 .chip.on{background:var(--accent);color:#fff;border-color:var(--accent)}
 details{border:1px solid var(--line);border-radius:10px;padding:.6rem .9rem;margin:.9rem 0;background:var(--card)}
 summary{cursor:pointer;font-weight:700;color:var(--accent)}
 .foot{color:var(--muted);font-size:.8rem;margin-top:3rem;border-top:1px solid var(--line);padding-top:1rem}
 #upd{position:fixed;left:50%;transform:translateX(-50%);bottom:1rem;background:var(--accent);color:#fff;
  border:0;border-radius:999px;padding:.6rem 1.1rem;font-size:.9rem;box-shadow:0 6px 20px rgba(0,0,0,.2);display:none;z-index:99}
+@media (prefers-color-scheme:dark){.chip.on,#upd{color:#0b1220}}
 </style>
 </head>
 <body>
-<div class='bar'><a href='index.html'>← 全部篇目</a></div>
+<div class='bar'><a href='index.html'>← 全部篇目</a> · <a href='p001.html'>← 法厄同们全跳舞</a> · <a href='p003.html'>森林书 →</a></div>
 <div class="wrap">
 <div class='kicker'>璃月卷 · 002</div>
 <h1>层岩巨渊</h1>
@@ -93,6 +95,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>而一直在啃它的那种黑泥，就是深渊想把这根钉子啃开。</p>
 <blockquote><p>还有一条能对上的线索：官方文本里写，附近山谷的先民原本&quot;世居矿山之中&quot;，因为矿坑底下的&quot;深远罪恶&quot;遭了灾，才举族往北迁走；而翘英庄的老人说，祖先是从南方的天坑里迁出来的。（<strong>这说的是不是层岩巨渊，官方没有点名——见文末考据。</strong>）</p></blockquote>
 <p>另外提一句：这片地底埋着的不止一座城。更早的时候，<strong>岩王帝君和若陀龙王在这里打过一场死斗</strong>——今天矿上那片谷地，官方的名字就叫「伏鳌谷古战场」。矿上的老人把那种来得快去得也快的地震，叫「<strong>肉坨的鼻息</strong>」。</p>
+<p><strong>记住这件事：天上掉下来的东西，是被派来罚人的；而它底下埋着的，是一座被罚过的城。</strong></p>
 <hr>
 <h3>三、那个要给地底画地图的女孩</h3>
 <p>矿重开之后，总务司雇了一批人重新探路。里面有个女孩，叫<strong>志琼</strong>。</p>
@@ -116,11 +119,13 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <blockquote><p>金色的城…黑色的高阙…咳咳…！<strong>天上下来的使者们离开了</strong>…</p></blockquote>
 <p>这不是漂亮话，是呓语。但你要注意她说的三样东西：<strong>金色的城，黑色的高阙，天上下来的使者——而且他们&quot;离开了&quot;。</strong></p>
 <p>在这片地底，看见过东西的不止她一个。后来有个叫戚定的矿工也说过类似的话：越靠近那块石头，头越痛，脑袋越乱，&quot;我还依稀见到…不，应该只是产生了幻觉&quot;。</p>
+<p><strong>在地底待久了的人，都会看到一点不该看到的东西。</strong> 至于那是什么，明天讲。</p>
 <hr>
 <h3>六、串世界观：这一段补上了哪几块砖</h3>
 <div class='tw'><table><thead><tr><th>锚点</th><th>为什么重要</th></tr></thead><tbody><tr><td><strong>天上的东西是会掉下来的，而且它是来执法的</strong></td><td>「寒天之钉」全提瓦特只记录到三处。它的职责之一是&quot;<strong>对文明降下判罚</strong>&quot;——不是传说，是可以挖到的实物</td></tr><tr><td><strong>被罚的文明，连方向都会被翻过来</strong></td><td>钉子旁边那座倒转的古城，就是&quot;用了禁忌知识&quot;的下场。这是&quot;天理如何处置文明&quot;的现场证据</td></tr><tr><td><strong>提瓦特的地底里有&quot;正在被腐蚀&quot;的东西</strong></td><td>黑泥（漆黑物质）在啃那根钉子。深渊不是一种气氛，是一种会动手的东西。而它至今没被啃开，是因为那根钉子还插着</td></tr><tr><td><strong>神明选人是这个世界的基本制度</strong></td><td>「神之眼」是神选的标记；志琼没有。这一篇的全部重量，都压在&quot;没被选中的人&quot;身上</td></tr><tr><td><strong>凡人也在往深处走</strong></td><td>岩王帝君已经逝去，璃月正在进入自己的时代。志琼的问题，正是这个时代的问题</td></tr><tr><td><strong>地底给的东西都要收利息</strong></td><td>&quot;许愿石&quot;这个外号本身就是证据：矿工以为许愿能实现，结果是精神失常、失踪、封矿</td></tr></tbody></table></div>
 <hr>
 <h3>这一天的总结</h3>
+<p><strong>层岩巨渊不是一个单纯的矿：它是一处被七星亲手封过、又被人重新挖开的地方。底下立着一根从天上掉下来的「寒天之钉」——它是来判罚的，判的就是它旁边那座倒过来的城；城里的人用了不该用的知识，于是整座城被埋进地下，连方向都是反的。到现在，深渊还在用黑泥一点一点啃那根钉子。矿工只看见石头，管它叫许愿石，围着它许愿，然后一个接一个地失踪。而这一篇真正要讲的人，是一个从矿上出来的女孩——她没有神之眼，也不打算拯救谁，她只是想把没人画过的路画成一张地图，让后人记得她来过。地底给她的回礼，是胸闷、咳嗽，和三个她说不清楚的画面。</strong></p>
 <hr>
 <h2 id='d2'>第 2 天：一个走掉了，一个回来了</h2>
 <h3>一、她病着，而且她说漏过一句话</h3>
@@ -144,6 +149,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <blockquote><p>在英雄与夜叉随岩王帝君征战的遥远时代中，在神灵断岩作山、投石成海的古老年代里，渺小一如我们的凡人，未曾获得神的注视与认可的我们，究竟是怎样的存在呢？</p><p>不甘被遗忘的心情，以及为不被遗忘而拼命做出的微小努力…难道是全无意义的举动吗？</p><p>愚钝如我，相信只有这样，才能激励同我一样的后来者，告诉他们，<strong>一个不被神明遴选的凡人究竟能走多远的路，留下怎样的篇章</strong>。</p></blockquote>
 <p>信的结尾，她没有告别：</p>
 <blockquote><p>我的旅途还远没有结束…我将顺着层岩巨渊深处的通路继续冒险，直到再也走不动为止。</p></blockquote>
+<p><strong>官方到今天都没有给她一个结局。</strong> 她的状态一直停在两个字：失踪。</p>
 <p>沐宁后来的说法是：</p>
 <blockquote><p>搜救队还没有她的消息…但请不要着急，现在还不能着急。</p></blockquote>
 <hr>
@@ -157,6 +163,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>矿工<strong>戚定</strong>失踪了一夜。</p>
 <p>他是爆破组的人，身上总有一股火药味。妻子早就去世了，他一个人把女儿拉扯大，女儿现在在总务司做事。营地清点人数时发现他一夜没回来——上一次有人这样&quot;没回来&quot;，是封矿之前。</p>
 <p>找到他的时候，他正在矿下一边哭一边找东西。</p>
+<p><strong>他在找一只娃娃，手掌那么大。</strong></p>
 <p>那只娃娃是他在飞云商会买的，花了他不少工钱，本来是要送给女儿的。女儿长大后不玩了，他舍不得扔，就一直带在身上当护身符。几年前封矿紧急撤离的时候，那只娃娃不知道落在哪儿了。</p>
 <p>而他从本子上撕下来的一张纸条，写着他这一趟真正想干的事：</p>
 <blockquote><p>…那块石头又出现了，之前封矿一定是那块石头的问题…</p><p>…她进了总务司，用钱的地方多，工作可再也不能像前两年封矿时那样耽误了。</p><p>…<strong>戚定啊戚定，就当是为了女儿，你也要把那块石头给炸了！</strong></p></blockquote>
@@ -175,6 +182,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>路上，几只流血狗围住了她。等旅行者把它们打跑，她一点事都没有，还有点不高兴：</p>
 <blockquote><p>哎呀，你们怎么把它们全都打跑了…它们刚才还在跟我玩呢，嘻嘻，<strong>它们想要抓住我，但是每次都扑了个空</strong>，可好玩了。</p></blockquote>
 <p>娃娃找到了。</p>
+<p><strong>她不见了。</strong></p>
 <p>不是走开，不是躲起来——是<strong>凭空消失</strong>，一点声音都没有。</p>
 <hr>
 <h3>六、回到地面</h3>
@@ -191,15 +199,18 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <div class='tw'><table><thead><tr><th>锚点</th><th>为什么重要</th></tr></thead><tbody><tr><td><strong>「寒天之钉」是天上派下来的执法者</strong></td><td>全提瓦特只记录到三处：龙脊雪山、层岩巨渊地下、夜神之国。它的职责之一是&quot;<strong>对文明降下判罚</strong>&quot;</td></tr><tr><td><strong>被罚的文明会连方向都被翻过来</strong></td><td>层岩巨渊地下那座倒转的古城，就是&quot;用了禁忌知识&quot;的下场。这是&quot;天理如何处置文明&quot;的实物证据</td></tr><tr><td><strong>深渊在啃那根钉子</strong></td><td>黑泥不是气氛，是一种会动手的东西；它想把钉子啃开</td></tr><tr><td><strong>这片地底还是神战的旧战场</strong></td><td>「伏鳌谷古战场」：岩王帝君与若陀龙王死斗之地。矿工把地震叫&quot;肉坨的鼻息&quot;</td></tr><tr><td><strong>神之眼 = 神选，而大多数人没被选</strong></td><td>志琼的全部重量都压在这上面：没有神之眼的凡人，能走多远</td></tr><tr><td><strong>官方的处理方式，是封锁与遗忘</strong></td><td>封矿、磐键、以及沐宁那句&quot;就当什么也没看见&quot;。这和白夜国人不去祭拜那七个孩子，是同一种做法</td></tr></tbody></table></div>
 <hr>
 <h3>这一天的总结</h3>
+<p><strong>这两桩事放在一起看，一个往上走，一个往下走，都没走成。志琼是自愿往里走的：她咳着血画地图，退出了勘探队，留下一封信，问神明视线之外的凡人算不算数，然后消失在层岩巨渊更深处——官方至今只写她&quot;失踪&quot;，搜救队还在找。戚定是被那块石头勾着往里走的：他想炸掉那根害他几年没活干的钉子，好继续给女儿挣钱，结果在矿下哭着找一只几年前就丢掉的娃娃；而地底回应他的方式，是让一个自称戚楠的小女孩替他领路——那个女孩被流血狗扑不中、拿到娃娃就消失，而他真正的女儿，早就是总务司里一个忙得不可开交的大姑娘了。</strong> 一件事被记进了信里，一件事被一句&quot;就当什么也没看见&quot;盖了过去。层岩巨渊底下那根钉子，还在那儿插着。</p>
 <hr>
-<details><summary>考据与出处</summary><ul><li><strong>封矿经过与两种传言</strong>（许愿石 / 老龙王的尾巴）：岚姐、阿旭、铁弘对白（《层岩巨渊寻访记》）；磐键 = 七星布的阵法。</li><li><strong>「寒天之钉」之名，与&quot;夜兰击落、又升起&quot;</strong>：《灵石何故堕此间》过场记录；派蒙那句&quot;和龙脊雪山那个大家伙很像&quot;同出一处。</li><li><strong>天钉三处位置与&quot;对文明降下判罚&quot;</strong>：北陆图书馆「天钉」节，引游戏内文本。</li><li><strong>倒转古城、巨柱岩宫、伏鳌谷</strong>：观景点地理志与过场提示。</li><li><strong>志琼全部引文与那封信；瑾武 / 海迪夫 / 沐宁 / 克里托夫对白</strong>：《九霄之石悬残片》《灵石何故堕此间》《勇气的余晖》《志琼的信》。</li><li><strong>戚定、戚楠的台词与那张纸条</strong>：《巨渊的馈赠》。</li></ul></details>
+<details><summary>考据与出处</summary><ul><li><strong>封矿经过与两种传言</strong>（许愿石 / 老龙王的尾巴）：岚姐、阿旭、铁弘对白（《层岩巨渊寻访记》）；磐键 = 七星布的阵法。</li><li><strong>「寒天之钉」之名，与&quot;夜兰击落、又升起&quot;</strong>：《灵石何故堕此间》过场记录；派蒙那句&quot;和龙脊雪山那个大家伙很像&quot;同出一处。</li><li><strong>天钉三处位置与&quot;对文明降下判罚&quot;</strong>：北陆图书馆「天钉」节，引游戏内文本。</li><li><strong>倒转古城、巨柱岩宫、伏鳌谷</strong>：观景点地理志与过场提示。</li><li><strong>志琼全部引文与那封信；瑾武 / 海迪夫 / 沐宁 / 克里托夫对白</strong>：《九霄之石悬残片》《灵石何故堕此间》《勇气的余晖》《志琼的信》。</li><li><strong>戚定、戚楠的台词与那张纸条</strong>：《巨渊的馈赠》。</li></ul>
+<p><strong>我的推断</strong>：①矿下&quot;戚楠&quot;是什么，官方没点名，而且&quot;她就是已故戚楠&quot;与原文冲突（真戚楠已成年、在总务司）；②志琼与戚定的幻视是否同源，官方没连；③志琼生死，官方只写&quot;失踪&quot;；④&quot;沉玉谷先民来自层岩&quot;有文本旁证（&quot;世居矿山&quot;&quot;举族北迁&quot;&quot;南方天坑&quot;）但官方没点名；⑤天钉来源、是否与雪山同一枚 = 社区推断。</p>
+<p><strong>查不到 / 有争议</strong>：《勇气的余晖》版本（wiki 标 2.6，网传的&quot;2.8 后续&quot;查不到依据）；《踏破层岩》这个任务名不存在；黑岩厂设定被官方改过（本篇用现行文本）。</p></details>
 <details><summary>名字与彩蛋</summary><ul><li><strong>「卢比孔河」</strong>：志琼拿它给自己壮胆。这典故来自恺撒——带兵跨过卢比孔河就是不给自己留退路（&quot;骰子已经掷下&quot;）。好玩的是，她自己并不懂这个典故，还猜过那是不是丘丘语。</li><li><strong>「许愿石」/「愿望石」</strong>：矿工给那根钉子的碎片起的名字。同一个东西，天上来的名字叫寒天之钉，矿下的名字叫愿望石——<strong>一个名字在说它是什么，另一个名字在说人想要它是什么。</strong></li><li><strong>同款钉子</strong>：龙脊雪山上那一根，官方文本写的是&quot;被天降的寒天之钉埋入山体&quot;；层岩巨渊这一根因为底下还有深渊，得常年插着。</li><li><strong>官方没有忘掉她</strong>：4.6 版本追加过头像「志琼的签名」，相关任务写着《层岩巨渊深游记》。</li></ul>
 <hr></details>
 <details><summary>现实对照</summary><p>志琼引的&quot;卢比孔河&quot;，在现实里是&quot;过了这条河就不回头&quot;的意思——恺撒当年带兵跨过去的时候，说的那句是&quot;骰子已经掷下&quot;。</p>
 <p>而她真正做的事，其实更接近另一种人：<strong>测绘员、勘探员、矿上的制图工。</strong> 现实里也有这样一群人，他们给没名字的地方起名字，把走过的地方画下来，然后那些地名会被后来的人用上几十年——只是很少有人知道是谁画的。</p>
 <p>她那封信里问的问题，翻译到今天大概是这样：<strong>没被选中的人，认真活一遍，算不算数。</strong></p>
 <hr>
-<blockquote><p>下一篇：003《森林书》——须弥的雨林里，一群只有孩子看得见的小家伙，用记忆当钱花。</p></blockquote></details>
+<blockquote><p>下一篇：003《森林书》——须弥的雨林里，一群只有孩子看得见的小家伙，用记忆当钱花。</p></blockquote></details><p style='margin-top:2rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.9rem'><a href='index.html'>← 全部篇目</a> · <a href='p001.html'>← 法厄同们全跳舞</a> · <a href='p003.html'>森林书 →</a></p>
 <div class="foot">提瓦特志 · 夜话</div>
 </div>
 <button id="upd">有新内容，点我刷新</button>
@@ -207,7 +218,8 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 (function(){
   var base = null;
   function poll(){
-    fetch('/version',{cache:'no-store'}).then(function(r){return r.text()}).then(function(v){
+    if(document.visibilityState && document.visibilityState !== 'visible') return;
+    fetch('version.txt',{cache:'no-store'}).then(function(r){return r.text()}).then(function(v){
       v = (v||'').trim();
       if(!v) return;
       if(base === null){ base = v; return; }   // 首次只记基线，不弹
@@ -219,6 +231,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
   }
   setTimeout(poll, 1500);
   setInterval(poll, 20000);
+  document.addEventListener('visibilitychange', function(){ if(!document.hidden) poll(); });
   var b = document.getElementById('upd');
   if(b){ b.onclick = function(){ location.reload(); }; }
 })();
