@@ -15,12 +15,13 @@ body{margin:0;background:var(--bg);color:var(--fg);
  font:17px/1.95 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
 a{color:var(--accent)}
 .wrap{max-width:44rem;margin:0 auto;padding:0 1.1rem 4rem}
-.bar{position:sticky;top:0;z-index:9;backdrop-filter:blur(8px);background:color-mix(in srgb,var(--bg) 86%,transparent);
+.bar{position:sticky;top:0;z-index:9;backdrop-filter:blur(8px);background:var(--bg);background:color-mix(in srgb,var(--bg) 86%,transparent);
  border-bottom:1px solid var(--line);padding:.6rem 1.1rem;font-size:.92rem}
 .bar a{text-decoration:none}
 .kicker{color:var(--muted);font-size:.85rem;letter-spacing:.08em}
 h1{font-size:1.5rem;line-height:1.45;margin:1.4rem 0 .5rem;letter-spacing:.01em}
 h2{font-size:1.2rem;margin:2.2rem 0 .7rem;padding-top:.9rem;border-top:1px solid var(--line)}
+h2[id]{scroll-margin-top:4.5rem}
 h3{font-size:1.06rem;margin:1.6rem 0 .5rem;color:var(--accent)}
 h4{font-size:1rem;margin:1.4rem 0 .4rem}
 p{margin:.7rem 0}
@@ -39,17 +40,18 @@ th{background:var(--quote);white-space:nowrap}
 .card .nm{font-size:1.1rem;font-weight:700;margin:.15rem 0 .3rem;color:var(--accent)}
 .card .mt{font-size:.85rem;color:var(--muted)}
 .chips{margin:.6rem 0 1.2rem;display:flex;flex-wrap:wrap;gap:.4rem}
-.chip{font-size:.85rem;border:1px solid var(--line);border-radius:999px;padding:.15rem .65rem;text-decoration:none;color:var(--fg);background:var(--card)}
+.chip{font-size:.85rem;border:1px solid var(--line);border-radius:999px;padding:.45rem .8rem;min-height:2.75rem;display:inline-flex;align-items:center;text-decoration:none;color:var(--fg);background:var(--card)}
 .chip.on{background:var(--accent);color:#fff;border-color:var(--accent)}
 details{border:1px solid var(--line);border-radius:10px;padding:.6rem .9rem;margin:.9rem 0;background:var(--card)}
 summary{cursor:pointer;font-weight:700;color:var(--accent)}
 .foot{color:var(--muted);font-size:.8rem;margin-top:3rem;border-top:1px solid var(--line);padding-top:1rem}
 #upd{position:fixed;left:50%;transform:translateX(-50%);bottom:1rem;background:var(--accent);color:#fff;
  border:0;border-radius:999px;padding:.6rem 1.1rem;font-size:.9rem;box-shadow:0 6px 20px rgba(0,0,0,.2);display:none;z-index:99}
+@media (prefers-color-scheme:dark){.chip.on,#upd{color:#0b1220}}
 </style>
 </head>
 <body>
-<div class='bar'><a href='index.html'>← 全部篇目</a></div>
+<div class='bar'><a href='index.html'>← 全部篇目</a> · <a href='p002.html'>层岩巨渊 →</a></div>
 <div class="wrap">
 <div class='kicker'>稻妻卷 · 001</div>
 <h1>法厄同们全跳舞</h1>
@@ -63,6 +65,9 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>原神大部分支线是<strong>补完一个地方</strong>。这一条补的是<strong>一整段被抹掉的历史</strong>，而且这段历史和主线是同一个级别的设定——做完它，你对&quot;提瓦特是什么&quot;的理解会换一层地基。</p>
 <hr>
 <h3>一、先看名字</h3>
+<p><strong>法厄同（Phaethon）</strong>——希腊神话里太阳神赫利俄斯的儿子。他求父亲让他驾一天太阳车，结果驾驭不住，车偏离轨道，把大地烧焦，最后被宙斯一道雷劈死。</p>
+<p><strong>一个想驾驶太阳、结果把自己烧死的少年。</strong></p>
+<p><strong>许伯利翁（Hyperion）</strong>——法厄同的祖父，上一代太阳神。</p>
 <p>记住这两个名字。<strong>这个故事讲的是一个国家的太阳。</strong></p>
 <hr>
 <h3>二、它原本叫德尔斐·皮托</h3>
@@ -76,12 +81,16 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <hr>
 <h3>三、第一个太阳，是人造的</h3>
 <p>转机来自一个贤人。</p>
+<p><strong>目盲之年</strong>：贤人<strong>阿倍良久</strong>（白夜国的书里写作&quot;阿布拉克&quot;）被开启了神智，他展示了&quot;从手中发出光&quot;的奇迹。人们以他为首领，开始造一样东西。</p>
+<p><strong>目明之年</strong>：它落成了。白夜到来，常夜消散。这个国家的纪年从这一天开始——<strong>日月的元年</strong>。</p>
 <p>那样东西，就是<strong>大日御舆</strong>。</p>
 <p>阿倍良久私下给它的名字是<strong>赫利俄斯</strong>。他自己的解释是：</p>
 <blockquote><p>赫利俄斯即大日御舆，运载「许伯利翁（白夜之光）」的<strong>太阳之车</strong>。</p></blockquote>
 <p>于是这几个名字排一排，就成了希腊神话的一整段家谱：</p>
 <div class='tw'><table><thead><tr><th>名字</th><th>在这里是什么</th></tr></thead><tbody><tr><td><strong>许伯利翁</strong>（Hyperion）</td><td>白夜之光——被车运载的东西</td></tr><tr><td><strong>赫利俄斯</strong>（Helios）</td><td>大日御舆——太阳之车本身</td></tr><tr><td><strong>法厄同</strong>（Phaethon）</td><td><strong>太阳之子</strong>——坐在车上、最后被烧死的孩子</td></tr></tbody></table></div>
 <p>太阳一出，龙嗣立刻溃败——它们亲近黑暗、忌惮光明。白夜之民终于喘上气，也终于有了&quot;白夜国&quot;这个名字：</p>
+<p><strong>自大日御舆建成之后，虽此地只有常世之夜，亦可因分黑白。</strong></p>
+<p><strong>这是整篇最重要的世界观锚点：提瓦特的&quot;太阳&quot;，是可以被造出来的。</strong> 造出来之后，它真的改写了一个族群的命运。</p>
 <hr>
 <h3>四、然后，人心比龙嗣更难对付</h3>
 <p>阿倍良久后来复盘这件事，说得很清楚：一旦安定下来，谁也不知道旁人会生出什么念头。</p>
@@ -92,17 +101,20 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>他们需要一个永远的傀儡。所以到了一定的岁数，孩子就要走一个叫<strong>归日之祭</strong>的仪式——诞辰那天，盛装打扮，兴高采烈地，走进大日御舆的内部。</p>
 <p>久利由卖后来解释这个仪式，说得很平静，也很难听：</p>
 <blockquote><p>太阳之子从大日御舆而出，在被凡尘浊世侵染之前，回归太阳御座。</p><p>…大日御舆温度之高可炽照白夜之国。</p><p>太阳之子中，最后回到引魂之处的，都已经是<strong>残缺魂魄</strong>。</p></blockquote>
+<p><strong>国家用自己造的太阳，把孩子们烧掉了。</strong></p>
 <p>太阳之子一共有<strong>七位</strong>。所以白夜国各处，有<strong>七座御陵墓石</strong>。墓石下面压着他们的<strong>遗服</strong>——因为人已经没有形状可以埋了。</p>
 <hr>
 <h3>五、那七块石头上写了什么</h3>
 <p>那七块石头的第二行是通用文字，写的是这个孩子是什么样的人：</p>
 <div class='tw'><table><thead><tr><th>名字</th><th>石头上写着他/她是个什么样的孩子</th></tr></thead><tbody><tr><td>里栖太御须命</td><td>喜欢照着匠人的样子用黏土塑型，捏宫里的女官像，五官精巧，栩栩如生</td></tr><tr><td>栖令比御命</td><td>小时候生过一场恶疾。病好之后，对医者的事很有心得</td></tr><tr><td>御琉部栖命</td><td>通音律，擅长弦琴，歌喉婉转，唱起颂曲来&quot;声动梁尘&quot;</td></tr><tr><td>伊恩命</td><td>学着做占卜、符箓的事，屡试屡错——<strong>唯独算自己的寿数，分毫不差</strong></td></tr><tr><td>比螺梦门命</td><td>常说这个天之外还有别的世界。当然，被当成妄诞之语</td></tr><tr><td>离可琉命</td><td>喜欢工造，在院子里盖过一座六尺高的小日舆，惟妙惟肖</td></tr><tr><td>依栖目那须命</td><td>一到休沐日就划小船出去，一处处校勘白夜国的舆图</td></tr></tbody></table></div>
+<p><strong>这七条里，没有一条写他们&quot;统治&quot;过什么。</strong></p>
 <p>写的全是他们本来会长成什么样的人——捏泥人的、想当医生的、爱唱歌的、算命的、说天外有天的小孩、造模型的、画地图的。</p>
 <p>而这七个人，最后被这个国家当成了罪人。民怨起来，过错都推给他们。久利由卖说得更不客气：</p>
 <blockquote><p>与其说是不喜欢…不如说是<strong>痛恨</strong>。</p><p>…对于白夜国民而言，他们、太阳之子的无知就是最大的过错。</p><p>人因无知而犯下的罪，确实伤害到了他人，这人真的能被称为是无辜的吗…</p></blockquote>
 <p>这是整个故事里最不安的一段话。<strong>它替加害者说了话，也没有放过受害者</strong>——那些被操纵的孩子，确实做过残忍的事。</p>
 <p>所以七座墓&quot;久未祭拜&quot;。本国人不肯来。久利由卖只能去求一个<strong>外来者</strong>：一个跟这个国家的恩怨毫无关系的旅行者，替她上香。</p>
 <p>还有一件事，回头想会很难受：放在那七座墓前的<strong>珊瑚真珠</strong>，在设定里是<strong>&quot;大御神为了海祇人流的血&quot;</strong>。传说里，大御神正是用这种皓月般的珍珠照亮了渊下宫、把人们领到了地表。</p>
+<p><strong>那个没能赶上救这七个孩子的神，最后是拿自己的血，给这七个孩子上的香。</strong></p>
 <hr>
 <h3>六、久利由卖：一个被禁止开口的人</h3>
 <p>久利由卖是<strong>大日御舆里的女官</strong>，专门照顾太阳之子的起居。</p>
@@ -116,16 +128,19 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <div class='tw'><table><thead><tr><th>锚点</th><th>为什么重要</th></tr></thead><tbody><tr><td><strong>提瓦特的地底埋着一整层被删掉的历史</strong></td><td>白夜国不是特例。层岩巨渊、赤王陵……地底下埋的是同一层逻辑</td></tr><tr><td><strong>&quot;太阳&quot;是可以被制造的</strong></td><td>大日御舆是人造太阳。人造的光、人造的权柄、人造的神——后面很多剧情都从这里长出来</td></tr><tr><td><strong>被删掉的历史，连神名都要倒着写</strong></td><td>时间之执政的真名只能倒写（露塔斯伊）。&quot;不敢直呼其名&quot;在这个世界里是有分量的</td></tr><tr><td><strong>一个民族可以把自己的罪推给孩子</strong></td><td>七个一出生就被选中的孩子，替整个国家背了罪名</td></tr><tr><td><strong>记忆可以当工具用</strong></td><td>御辔上存的是记忆，补全残魂靠的也是记忆（第 2 天讲）</td></tr></tbody></table></div>
 <hr>
 <h3>这一天的总结</h3>
+<p><strong>白夜国的故事，是一个&quot;下沉&quot;的故事：它原本叫德尔斐·皮托，在一场把天地打碎的大战里掉进了无底深渊，没有太阳、没有归路，连祈祷都没人听见；后来一个贤人从手里造出了太阳——大日御舆，也就是&quot;赫利俄斯&quot;，人叫它太阳之车，它载着的东西叫&quot;白夜之光&quot;。太阳让龙嗣溃败，也让这个国家有了名字；可太阳稳定下来之后，一批人开始把人心寄托在这块死物上，推出了&quot;太阳之子&quot;：一出生就被选中的孩子，坐在太阳的座位上，替背后的大人当傀儡。为了让他们永远长不大，国家定了一个仪式叫&quot;归日之祭&quot;——诞辰那天，孩子盛装打扮、兴高采烈地走进大日御舆的内部。那样的孩子一共有七位，所以白夜国各处有七座御陵墓石，墓石下面压着他们的遗服，因为人已经没有形状可以埋了。</strong></p>
 <hr>
 <blockquote><p><strong>第 2 天预告</strong>：这七座墓为什么久无人祭拜、那位女官为什么只能求外乡人来上香，以及——一条从外面掉进来的蛇，为什么要花整整一条命，把整个民族背出这片黑暗。</p></blockquote>
 <hr>
 <h2 id='d2'>第 2 天：那条把整个民族背出黑暗的蛇</h2>
 <h3>一、它来的时候，谁都没有了</h3>
+<p><strong>奥罗巴斯</strong>是魔神战争的失败者。它失去了一切，逃向<strong>暗之外海</strong>，最后落进了这个连天理都懒得看的地方。</p>
 <p>它和渊下宫的第一个照面，记录在《常世国龙蛇传》里：一个小孩跟伙伴打了赌，一个人潜到三隅之外去采龙骨花，在洞里遇到了一条从没见过的大蛇。孩子看着那条庞大诡异的蛇，竟然不觉得怕，反而觉得亲近。</p>
 <p>蛇先开的口：</p>
 <blockquote><p>我乃渎身渎名之蛇神，虽有眷属百千，但所荫蔽之众已无一人。今日落入此界，与你相见，也算有缘。你虽非我民，但终是人子。有何愿望，但说无妨。</p></blockquote>
 <p>孩子回答：</p>
 <blockquote><p>试问，你能做我们渊下之民的神吗？</p></blockquote>
+<p><strong>一个失去了所有子民的神，遇到了一群被世界忘掉的弃民。</strong> 它答应了。</p>
 <blockquote><p>顺便一个细节：白夜国的人<strong>原本就在崇拜一条蛇</strong>——那是他们自己想象出来的神，叫<strong>奥罗巴洛斯</strong>（衔尾蛇）。古早的绘画里，没有珊瑚的蛇叫&quot;奥罗巴洛斯&quot;，有珊瑚的蛇才叫&quot;远吕羽氏&quot;。</p><p><strong>他们先拜了一条不存在的蛇，然后真的有一条蛇掉了下来，还答应了他们。</strong></p></blockquote>
 <hr>
 <h3>二、它做的第一件事，是把自己拆了给孩子们当灯</h3>
@@ -136,6 +151,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>它做的实事还有一长串：用第二眷属&quot;珊瑚虫&quot;转化无序的元素力、遏制渊下宫的圣土化；让人从它身上采集&quot;血枝珊瑚&quot;，植入深海龙蜥，最终选育出能稳定产出珊瑚的龙蜥；组织起对深海龙蜥的全面反击。</p>
 <p>还有最关键的一件：<strong>奥罗巴斯的到来，终结了太阳之子制度。</strong></p>
 <p>请注意这里的时间差，这是整个故事最难受的地方——</p>
+<p><strong>它来得太晚了。</strong> 太阳之子&quot;一共有七位&quot;，而这七位最后都进了御陵墓石。它结束的是制度；那七个已经在太阳里烧完的孩子，它救不到。</p>
 <hr>
 <h3>三、它为什么非要把整个民族带出地面</h3>
 <p>表面上答案很简单：它成了他们的神，它要他们有光。</p>
@@ -149,6 +165,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>把这件事说得最直白的不是书，是一段任务原文：</p>
 <blockquote><p>海祇大御神因为它的厄运，落入了「天之秩序」管辖之外的此处……</p><p>也因为接触了我们，触碰了甚至在它诞生之前的真相。</p><p>于是它被<strong>天京敕令，必须舍身成仁</strong>。此番献头，必须做到<strong>无人怀疑</strong>。</p><p><strong>唯有此法，白夜之民才能被允许活在新的「七之秩序」之下。</strong></p></blockquote>
 <p>&quot;<strong>唯有此法</strong>&quot;——这四个字就是全部答案。</p>
+<p><strong>所以&quot;带他们出去&quot;和&quot;它去死&quot;，不是两件事，是同一件事的两面：它先被判了死刑，然后用自己的这场死，买下了族人回到地面的资格。</strong></p>
 <hr>
 <h3>四、它选定的死法：一场假装的侵略</h3>
 <p>在稻妻的史书《珊瑚宫记》里，这件事只有冷冰冰的一句话：</p>
@@ -169,11 +186,14 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>「神舆之辔」是从<strong>阿倍良久</strong>那里拿到的。他交代得很清楚：这是<strong>证明太阳之子正身的御辔</strong>，他当年把它藏在大日御舆之上，本想着有朝一日递出去、让世人警醒。只是到了今天，已经毫无意义。</p>
 <p>这里有个细节，让这根缰绳更耐人寻味。道具自己的说明写着：</p>
 <blockquote><p>仿造御辔之型所制，为白夜国「太阳之子」权位之象征。<strong>本身不具备特殊的力量。</strong></p></blockquote>
+<p><strong>它不是神器，是一件礼器。</strong> 有人按着传说里那根御辔的样子做了它，让它成为&quot;太阳之子&quot;这个身份的象征物。它本身不带任何力量——<strong>它唯一的力量，来自它被哪七双手摸过。</strong></p>
 <p>它为什么能&quot;安魂&quot;？久利由卖的解释是整段剧情里最精巧的一处：</p>
 <blockquote><p>这御辔经由每位太阳之子之手，其上承载的记忆足以补全残缺魂魄。</p><p>…记忆分为两类，一类是自身之记忆，一类是他人对自身的记忆。</p><p>补全他们存在的，既有御辔之上，太阳之子自身的记忆…也有御辔作为<strong>被白夜国怪罪的孩童们的象征</strong>，承载的<strong>身为罪孽之子的记忆</strong>。</p></blockquote>
 <p>翻译成人话：</p>
 <ul><li>那七个孩子的魂魄被烧残了，光靠久利由卖一个人的记忆补不回来；</li><li>那根缰绳经过每一位太阳之子的手，上面存着<strong>他们自己的记忆</strong>；</li><li>它又是全国人眼里的&quot;罪孽之子的象征&quot;，所以上面也存着<strong>白夜国人对他们的记忆</strong>；</li><li>把缰绳投进引魂之池，等于<strong>把全国的记忆交还给这七个孩子</strong>。魂魄补全了，他们才能走上往生之路。</li></ul>
+<p><strong>所以&quot;投水&quot;不是丢弃，是归还。</strong></p>
 <p>这里有一个很重的对称：当初把这七个孩子做成傀儡、又把罪名推给他们的，是全国人的沉默和推诿；最后让他们能够离开的，也是全国人的记忆。</p>
+<p><strong>同一件东西，先杀了人，后超度了人。</strong></p>
 <hr>
 <h3>七、串世界观：这一篇补上了哪几块砖</h3>
 <div class='tw'><table><thead><tr><th>锚点</th><th>为什么重要</th></tr></thead><tbody><tr><td><strong>天理处理&quot;知情者&quot;的方式是删除，不是辩论</strong></td><td>《日月前事》被封禁，读过它的人被判死刑。这是后面很多故事的母题</td></tr><tr><td><strong>神会为了让自己的人活下去，去设计自己的死</strong></td><td>这是&quot;神与人的契约&quot;的第一课，也是理解后面所有&quot;神为什么退场&quot;的模板</td></tr><tr><td><strong>信仰可以整体替换</strong></td><td>奥罗巴斯推广鸣神文化，换掉了渊下宫的原生文化。今天海祇岛的信仰，本身就是&quot;新&quot;的</td></tr><tr><td><strong>一个国家可以把恩人记成恶神、把受害者记成罪人</strong></td><td>稻妻史书写它&quot;忽横生歹意&quot;；白夜国的史书把七个孩子写成&quot;罪孽之子&quot;</td></tr><tr><td><strong>怨念会留在尸体里</strong></td><td>祟神、御影炉心——神的死不是终点，而是下一场灾难的起点</td></tr></tbody></table></div>
@@ -182,14 +202,17 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>被替换掉的信仰、被封禁的书、七座久不祭拜的墓、那些只能当秘密带回海渊的答案——<strong>全都是这个&quot;遗忘工程&quot;的一部分。</strong></p>
 <hr>
 <h3>这一篇的总结</h3>
+<p><strong>《法厄同们全跳舞》看起来是&quot;替一位女官给七个孩子上香&quot;，实际讲的是白夜国这一整段历史：一个国家掉进深渊，靠人造的太阳活了下来，然后把七个孩子放进那个太阳里烧掉，把罪名也留给他们；一条从外面逃进来的蛇读了一本不该读的书，被判了死刑，于是用一场假装的侵略换来了族人回到地面的资格——它把整个民族背出了黑暗，代价是自己死在八酝岛，被劈成一道裂谷。</strong> 七个孩子和一条蛇，是这个故事的两个正面：<strong>前者被自己人烧掉，后者为自己人烧掉自己。</strong> 而那根穿过七双手的缰绳最后被投进水里，不是因为车不要了，是因为那七个魂魄被烧得太碎，只有靠全国人的记忆才能补回来——<strong>这个国家先是用记忆杀了他们，最后也是用记忆送走了他们。</strong></p>
 <hr>
-<details><summary>考据与出处</summary><ul><li><strong>白夜国的来历</strong>（德尔斐·皮托、天倾地覆、龙嗣、千灯、禁令）：《白夜国馆藏》五卷，主据《日月前事》《常世国龙蛇传》。</li><li><strong>卡伊洛斯 / 露塔斯伊（倒写）</strong>：《日月前事》&quot;黑暗的第三年&quot;，原文即用倒写。</li><li><strong>日月的元年、赫利俄斯 = 太阳之车</strong>：《日月前事》&quot;目盲之年&quot;&quot;目明之年&quot; ＋ 阿倍良久对白。</li><li><strong>太阳之子、归日之祭、七位</strong>：久利由卖与阿倍良久的对白（《法厄同们全跳舞》《许伯利翁哀歌》）。</li><li><strong>七座御陵墓石的铭文</strong>：任务中逐座显示的第二行文字，逐字过录。</li><li><strong>久利由卖的身份与规矩、珊瑚真珠 = 大御神的血</strong>：她的对白 + 道具说明。</li><li><strong>奥罗巴斯的身世、小童相遇、折珊瑚枝</strong>：《常世国龙蛇传》与道具《远海夷地的琼枝》。</li><li><strong>&quot;天京敕令…唯有此法&quot;</strong>：《三隅道大演武》原文。</li><li><strong>&quot;忽横生歹意&quot;与四个人的死</strong>：《珊瑚宫记》与相关任务、武器故事。</li><li><strong>祟神 / 五伤岩 / 御影炉心 / 珊瑚宫 / 现人神巫女</strong>：稻妻任务与道具说明。</li></ul></details>
+<details><summary>考据与出处</summary><ul><li><strong>白夜国的来历</strong>（德尔斐·皮托、天倾地覆、龙嗣、千灯、禁令）：《白夜国馆藏》五卷，主据《日月前事》《常世国龙蛇传》。</li><li><strong>卡伊洛斯 / 露塔斯伊（倒写）</strong>：《日月前事》&quot;黑暗的第三年&quot;，原文即用倒写。</li><li><strong>日月的元年、赫利俄斯 = 太阳之车</strong>：《日月前事》&quot;目盲之年&quot;&quot;目明之年&quot; ＋ 阿倍良久对白。</li><li><strong>太阳之子、归日之祭、七位</strong>：久利由卖与阿倍良久的对白（《法厄同们全跳舞》《许伯利翁哀歌》）。</li><li><strong>七座御陵墓石的铭文</strong>：任务中逐座显示的第二行文字，逐字过录。</li><li><strong>久利由卖的身份与规矩、珊瑚真珠 = 大御神的血</strong>：她的对白 + 道具说明。</li><li><strong>奥罗巴斯的身世、小童相遇、折珊瑚枝</strong>：《常世国龙蛇传》与道具《远海夷地的琼枝》。</li><li><strong>&quot;天京敕令…唯有此法&quot;</strong>：《三隅道大演武》原文。</li><li><strong>&quot;忽横生歹意&quot;与四个人的死</strong>：《珊瑚宫记》与相关任务、武器故事。</li><li><strong>祟神 / 五伤岩 / 御影炉心 / 珊瑚宫 / 现人神巫女</strong>：稻妻任务与道具说明。</li></ul>
+<p><strong>我的推断</strong>：①&quot;投水 = 归还&quot;里&quot;归还&quot;是我的概括，久利由卖对记忆的解释是原文；②&quot;它来得太晚&quot;是按&quot;七位都已入墓&quot;反推的语气；③无想的一刀出自巴尔还是巴尔泽布，官方未明说；④&quot;遗忘工程&quot;是我把两处材料拼起来的读法。</p>
+<p><strong>查不到</strong>：七位与希腊原型的一一对应、阿倍良久被囚的年数。</p></details>
 <details><summary>名字与彩蛋</summary><ul><li><strong>法厄同 / 赫利俄斯 / 许伯利翁</strong>：希腊神话的三代——许伯利翁（上一代太阳神）→ 赫利俄斯（太阳本身）→ 法厄同（借太阳车、驾驭不住被雷劈死的少年）。</li><li>游戏里&quot;太阳之子&quot;四个字的注音就是<strong>法厄同</strong>；&quot;大日御舆&quot;的私下名是<strong>赫利俄斯</strong>；它运载的东西叫<strong>许伯利翁（白夜之光）</strong>。</li><li>任务名《法厄同们全跳舞》——<strong>&quot;们&quot;</strong>这个字，说明死的不止一个：七位。</li><li>相关成就「<strong>神的孩子全跳舞</strong>」，以及任务名本身，都借了村上春树《神的孩子全跳舞》的名字（<strong>这个对照是我的读法，游戏没有说明</strong>）。</li><li><strong>奥罗巴洛斯</strong>（衔尾蛇，白夜国原本想象出来的蛇神）与<strong>远吕羽氏</strong>（真正那条蛇）是两回事，古画里靠&quot;有没有珊瑚&quot;区分。</li></ul>
 <hr></details>
 <details><summary>现实对照</summary><p>这条线里最真实的东西，是<strong>&quot;傀儡政权&quot;的形状</strong>：孩子当元首、大人掌实权，罪由孩子背、名由大人享。这套结构不需要魔法，现实里一抓一大把。</p>
 <p>另一件更安静的事：<strong>久利由卖一辈子没被允许开口。</strong> 她守着七个孩子、听着他们说话、一句都回不了——到最后她求一个外乡人来上香，因为本国人不肯来。<strong>有些国家的记忆，是靠外人保存下来的。</strong></p>
 <hr>
-<blockquote><p>下一篇：002《层岩巨渊》——地底下埋着一根从天上掉下来的「寒天之钉」，和一座倒过来的城。</p></blockquote></details>
+<blockquote><p>下一篇：002《层岩巨渊》——地底下埋着一根从天上掉下来的「寒天之钉」，和一座倒过来的城。</p></blockquote></details><p style='margin-top:2rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.9rem'><a href='index.html'>← 全部篇目</a> · <a href='p002.html'>层岩巨渊 →</a></p>
 <div class="foot">提瓦特志 · 夜话</div>
 </div>
 <button id="upd">有新内容，点我刷新</button>
@@ -197,7 +220,8 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 (function(){
   var base = null;
   function poll(){
-    fetch('/version',{cache:'no-store'}).then(function(r){return r.text()}).then(function(v){
+    if(document.visibilityState && document.visibilityState !== 'visible') return;
+    fetch('version.txt',{cache:'no-store'}).then(function(r){return r.text()}).then(function(v){
       v = (v||'').trim();
       if(!v) return;
       if(base === null){ base = v; return; }   // 首次只记基线，不弹
@@ -209,6 +233,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
   }
   setTimeout(poll, 1500);
   setInterval(poll, 20000);
+  document.addEventListener('visibilitychange', function(){ if(!document.hidden) poll(); });
   var b = document.getElementById('upd');
   if(b){ b.onclick = function(){ location.reload(); }; }
 })();
