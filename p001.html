@@ -4,6 +4,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#1f4e79">
 <title>法厄同们全跳舞</title>
+<script>try{var t=localStorage.getItem('twz_theme');if(t&&t!=='auto')document.documentElement.setAttribute('data-theme',t);var f=localStorage.getItem('twz_fs');if(f)document.documentElement.setAttribute('data-fs',f);}catch(e){}</script>
 <style>
 :root{--fg:#222;--muted:#6b7280;--bg:#fbfaf7;--card:#fff;--line:#e6e2da;--accent:#1f4e79;--quote:#f2f4f8}
 @media (prefers-color-scheme:dark){
@@ -48,18 +49,45 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 #upd{position:fixed;left:50%;transform:translateX(-50%);bottom:1rem;background:var(--accent);color:#fff;
  border:0;border-radius:999px;padding:.6rem 1.1rem;font-size:.9rem;box-shadow:0 6px 20px rgba(0,0,0,.2);display:none;z-index:99}
 @media (prefers-color-scheme:dark){.chip.on,#upd{color:#0b1220}}
+.daydate{color:var(--muted);font-size:.8rem;margin:.3rem 0 0}
+.day-actions{margin:.8rem 0 1.6rem}
+.related{margin:.6rem 0;font-size:.85rem;color:var(--muted)}
+.related .rk{font-weight:700;color:var(--accent)}
+.btn{display:inline-block;font-size:.88rem;line-height:1.4;padding:.5rem .9rem;border-radius:999px;border:1px solid var(--accent);background:transparent;color:var(--accent);cursor:pointer;text-decoration:none}
+.btn:hover{background:var(--accent);color:#fff}
+.done{color:var(--muted);font-size:.85rem;margin-right:.4rem}
+.muted{color:var(--muted)}
+.chip.todo{opacity:.55}
+.chip.read{background:var(--quote);border-color:var(--accent)}
+.tools{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem;padding:.35rem 1.1rem;font-size:.8rem;border-bottom:1px solid var(--line);color:var(--muted)}
+.tools button{font:inherit;padding:.3rem .55rem;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--fg);cursor:pointer}
+.tools .tl{margin-left:.3rem}
+.onlybar{padding:.5rem 1rem;font-size:.85rem;background:var(--quote);border-bottom:1px solid var(--line);text-align:center}
+.only-day section.day{display:none}
+.only-day section.day.show{display:block}
+html[data-fs="s"] body{font-size:15.5px}
+html[data-fs="l"] body{font-size:19px}
+:root[data-theme="dark"]{--fg:#e8e6e1;--muted:#9aa3ad;--bg:#16181c;--card:#1d2026;--line:#2c313a;--accent:#8fb8e0;--quote:#20242b}
+:root[data-theme="light"]{--fg:#222;--muted:#6b7280;--bg:#fbfaf7;--card:#fff;--line:#e6e2da;--accent:#1f4e79;--quote:#f2f4f8}
+:root[data-theme="dark"] .chip.on,:root[data-theme="dark"] #upd{color:#0b1220}
+.card.main{border-color:var(--accent)}
+.card.main .nm a{text-decoration:none}
+.searchbar{margin:.8rem 0 .2rem}
+#q{width:100%;font:inherit;font-size:.95rem;padding:.6rem .8rem;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg)}
+#filters button{font:inherit;cursor:pointer}
 </style>
 </head>
 <body>
 <div class='bar'><a href='index.html'>← 全部篇目</a> · <a href='p002.html'>层岩巨渊 →</a></div>
 <div class="wrap">
-<div class='kicker'>稻妻卷 · 001</div>
+<div class='tools'><span class='tl'>字号</span><button type='button' data-fs='s'>小</button><button type='button' data-fs='m'>中</button><button type='button' data-fs='l'>大</button><span class='tl'>主题</span><button type='button' data-theme='auto'>跟随系统</button><button type='button' data-theme='light'>纸白</button><button type='button' data-theme='dark'>夜话</button><span class='tl'><button type='button' data-only='1'>只看这一天</button></span></div><div class='kicker'>稻妻卷 · 001</div>
 <h1>法厄同们全跳舞</h1>
-<div class='mt' style='color:var(--muted);font-size:.86rem'>稻妻 · 渊下宫（2.4–2.5 版本） | 全篇已写完（分 2 天）</div>
+<div class='mt' style='color:var(--muted);font-size:.86rem'>稻妻 · 渊下宫（2.4–2.5 版本） | 全篇已写完（分 2 天）<span id='read-stat'></span></div>
 <blockquote><p>区域：稻妻 · 渊下宫（2.4–2.5 版本） · 建议分 <strong>2 天</strong>读 · 写作日期：2026-10-20（全文重写，改用新讲法）</p></blockquote>
-<div class='chips'><a class='chip' href='#d1'>第 1 天</a><a class='chip' href='#d2'>第 2 天</a></div>
+<div class='chips'><a class='chip' data-day='1' href='#d1'>第 1 天</a><a class='chip' data-day='2' href='#d2'>第 2 天</a></div>
 <hr>
-<h2 id='d1'>第 1 天：一个国家掉进了地底</h2>
+<section class='day' data-n='1' id='d1'>
+<h2>第 1 天：一个国家掉进了地底</h2>
 <h3>为什么第一篇选它</h3>
 <p>因为它是「一个支线能装多少世界观」的标准答案。</p>
 <p>原神大部分支线是<strong>补完一个地方</strong>。这一条补的是<strong>一整段被抹掉的历史</strong>，而且这段历史和主线是同一个级别的设定——做完它，你对&quot;提瓦特是什么&quot;的理解会换一层地基。</p>
@@ -132,7 +160,12 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <hr>
 <blockquote><p><strong>第 2 天预告</strong>：这七座墓为什么久无人祭拜、那位女官为什么只能求外乡人来上香，以及——一条从外面掉进来的蛇，为什么要花整整一条命，把整个民族背出这片黑暗。</p></blockquote>
 <hr>
-<h2 id='d2'>第 2 天：那条把整个民族背出黑暗的蛇</h2>
+<div class='daydate'>写于 2026-10-20</div>
+
+<div class='day-actions' data-day='1'></div>
+</section>
+<section class='day' data-n='2' id='d2'>
+<h2>第 2 天：那条把整个民族背出黑暗的蛇</h2>
 <h3>一、它来的时候，谁都没有了</h3>
 <p><strong>奥罗巴斯</strong>是魔神战争的失败者。它失去了一切，逃向<strong>暗之外海</strong>，最后落进了这个连天理都懒得看的地方。</p>
 <p>它和渊下宫的第一个照面，记录在《常世国龙蛇传》里：一个小孩跟伙伴打了赌，一个人潜到三隅之外去采龙骨花，在洞里遇到了一条从没见过的大蛇。孩子看着那条庞大诡异的蛇，竟然不觉得怕，反而觉得亲近。</p>
@@ -204,6 +237,10 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <h3>这一篇的总结</h3>
 <p><strong>《法厄同们全跳舞》看起来是&quot;替一位女官给七个孩子上香&quot;，实际讲的是白夜国这一整段历史：一个国家掉进深渊，靠人造的太阳活了下来，然后把七个孩子放进那个太阳里烧掉，把罪名也留给他们；一条从外面逃进来的蛇读了一本不该读的书，被判了死刑，于是用一场假装的侵略换来了族人回到地面的资格——它把整个民族背出了黑暗，代价是自己死在八酝岛，被劈成一道裂谷。</strong> 七个孩子和一条蛇，是这个故事的两个正面：<strong>前者被自己人烧掉，后者为自己人烧掉自己。</strong> 而那根穿过七双手的缰绳最后被投进水里，不是因为车不要了，是因为那七个魂魄被烧得太碎，只有靠全国人的记忆才能补回来——<strong>这个国家先是用记忆杀了他们，最后也是用记忆送走了他们。</strong></p>
 <hr>
+<div class='daydate'>写于 2026-10-20</div>
+
+<div class='day-actions' data-day='2'></div>
+</section>
 <details><summary>考据与出处</summary><ul><li><strong>白夜国的来历</strong>（德尔斐·皮托、天倾地覆、龙嗣、千灯、禁令）：《白夜国馆藏》五卷，主据《日月前事》《常世国龙蛇传》。</li><li><strong>卡伊洛斯 / 露塔斯伊（倒写）</strong>：《日月前事》&quot;黑暗的第三年&quot;，原文即用倒写。</li><li><strong>日月的元年、赫利俄斯 = 太阳之车</strong>：《日月前事》&quot;目盲之年&quot;&quot;目明之年&quot; ＋ 阿倍良久对白。</li><li><strong>太阳之子、归日之祭、七位</strong>：久利由卖与阿倍良久的对白（《法厄同们全跳舞》《许伯利翁哀歌》）。</li><li><strong>七座御陵墓石的铭文</strong>：任务中逐座显示的第二行文字，逐字过录。</li><li><strong>久利由卖的身份与规矩、珊瑚真珠 = 大御神的血</strong>：她的对白 + 道具说明。</li><li><strong>奥罗巴斯的身世、小童相遇、折珊瑚枝</strong>：《常世国龙蛇传》与道具《远海夷地的琼枝》。</li><li><strong>&quot;天京敕令…唯有此法&quot;</strong>：《三隅道大演武》原文。</li><li><strong>&quot;忽横生歹意&quot;与四个人的死</strong>：《珊瑚宫记》与相关任务、武器故事。</li><li><strong>祟神 / 五伤岩 / 御影炉心 / 珊瑚宫 / 现人神巫女</strong>：稻妻任务与道具说明。</li></ul>
 <p><strong>我的推断</strong>：①&quot;投水 = 归还&quot;里&quot;归还&quot;是我的概括，久利由卖对记忆的解释是原文；②&quot;它来得太晚&quot;是按&quot;七位都已入墓&quot;反推的语气；③无想的一刀出自巴尔还是巴尔泽布，官方未明说；④&quot;遗忘工程&quot;是我把两处材料拼起来的读法。</p>
 <p><strong>查不到</strong>：七位与希腊原型的一一对应、阿倍良久被囚的年数。</p></details>
@@ -212,30 +249,168 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <details><summary>现实对照</summary><p>这条线里最真实的东西，是<strong>&quot;傀儡政权&quot;的形状</strong>：孩子当元首、大人掌实权，罪由孩子背、名由大人享。这套结构不需要魔法，现实里一抓一大把。</p>
 <p>另一件更安静的事：<strong>久利由卖一辈子没被允许开口。</strong> 她守着七个孩子、听着他们说话、一句都回不了——到最后她求一个外乡人来上香，因为本国人不肯来。<strong>有些国家的记忆，是靠外人保存下来的。</strong></p>
 <hr>
-<blockquote><p>下一篇：002《层岩巨渊》——地底下埋着一根从天上掉下来的「寒天之钉」，和一座倒过来的城。</p></blockquote></details><p style='margin-top:2rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.9rem'><a href='index.html'>← 全部篇目</a> · <a href='p002.html'>层岩巨渊 →</a></p>
+<blockquote><p>下一篇：002《层岩巨渊》——地底下埋着一根从天上掉下来的「寒天之钉」，和一座倒过来的城。</p></blockquote></details><script>window.__TWZ_STORY__ = {"no": "001", "name": "法厄同们全跳舞", "written": 2};</script><p style='margin-top:2rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.9rem'><a href='index.html'>← 全部篇目</a> · <a href='p002.html'>层岩巨渊 →</a></p>
 <div class="foot">提瓦特志 · 夜话</div>
 </div>
 <button id="upd">有新内容，点我刷新</button>
 <script>
 (function(){
+  var doc = document, root = doc.documentElement;
+  var ls = null;
+  try { ls = window.localStorage; } catch(e) { ls = null; }
+  function lsGet(k){ try { return ls ? ls.getItem(k) : null; } catch(e) { return null; } }
+  function lsSet(k, v){ try { if(ls) ls.setItem(k, v); } catch(e) {} }
+  function loadProg(){ try { return JSON.parse(lsGet('twz_progress') || '{}') || {}; } catch(e) { return {}; } }
+  function saveProg(p){ lsSet('twz_progress', JSON.stringify(p)); }
+  function pad(n){ return (n < 10 ? '0' : '') + n; }
+  function todayStr(){ var d = new Date(); return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()); }
+  var prog = loadProg();
+
+  function setTheme(v){ if(v === 'auto') root.removeAttribute('data-theme'); else root.setAttribute('data-theme', v); lsSet('twz_theme', v); }
+  function setFs(v){ root.setAttribute('data-fs', v); lsSet('twz_fs', v); }
+
+  function daySections(){ return doc.querySelectorAll('section.day'); }
+  function applyOnly(n){
+    var secs = daySections(), found = false;
+    if(!secs.length) return;
+    for(var i = 0; i < secs.length; i++){
+      var ok = secs[i].getAttribute('data-n') === String(n);
+      if(ok) found = true;
+      if(ok) secs[i].classList.add('show'); else secs[i].classList.remove('show');
+    }
+    if(!found) return;
+    doc.body.classList.add('only-day');
+    var bar = doc.getElementById('onlybar');
+    if(!bar){ bar = doc.createElement('div'); bar.id = 'onlybar'; bar.className = 'onlybar'; doc.body.insertBefore(bar, doc.body.firstChild); }
+    var h = '正在只看：第 ' + n + ' 天 · <a href="?">查看整篇</a>';
+    if(doc.getElementById('d' + (n - 1))) h += ' · <a href="?day=' + (n - 1) + '#d' + (n - 1) + '">← 第 ' + (n - 1) + ' 天</a>';
+    if(doc.getElementById('d' + (n + 1))) h += ' · <a href="?day=' + (n + 1) + '#d' + (n + 1) + '">第 ' + (n + 1) + ' 天 →</a>';
+    bar.innerHTML = h;
+  }
+  var qm = /[?&]day=(\d+)/.exec(location.search);
+  if(qm) applyOnly(parseInt(qm[1], 10));
+
+  function paint(){
+    if(!window.__TWZ_STORY__) return;
+    var st = window.__TWZ_STORY__, mine = prog[st.no] || {};
+    var chips = doc.querySelectorAll('.chips .chip[data-day]');
+    for(var i = 0; i < chips.length; i++){
+      var c = chips[i], cn = c.getAttribute('data-day');
+      if(mine[cn]){ c.classList.add('read'); if(c.innerHTML.indexOf('✓') < 0) c.innerHTML += ' ✓'; }
+      else { c.classList.remove('read'); c.innerHTML = c.innerHTML.replace(' ✓', ''); }
+    }
+    var cnt = 0; for(var k in mine) if(mine.hasOwnProperty(k)) cnt++;
+    var rs = doc.getElementById('read-stat');
+    if(rs) rs.textContent = ' · 你已读 ' + cnt + ' / ' + st.written + ' 天';
+    var boxes = doc.querySelectorAll('.day-actions');
+    for(var j = 0; j < boxes.length; j++){
+      var box = boxes[j], n = box.getAttribute('data-day'), done = mine[n];
+      if(done){
+        var nxt = parseInt(n, 10) + 1;
+        var h = '<span class="done">已记录：' + done.slice(5) + ' 读完</span>';
+        if(doc.getElementById('d' + nxt)) h += '<a class="btn" href="#d' + nxt + '">去第 ' + nxt + ' 天 →</a>';
+        else h += '<span class="muted">这是本篇已写完的最后一天。</span>';
+        box.innerHTML = h;
+      } else {
+        box.innerHTML = '<button type="button" class="btn" data-read="' + n + '">读完第 ' + n + ' 天</button>';
+      }
+    }
+  }
+
+  doc.addEventListener('click', function(e){
+    var t = e.target;
+    while(t && t !== doc && !t.getAttribute) t = t.parentNode;
+    if(!t || !t.getAttribute) return;
+    if(t.getAttribute('data-theme')) setTheme(t.getAttribute('data-theme'));
+    if(t.getAttribute('data-fs')) setFs(t.getAttribute('data-fs'));
+    if(t.getAttribute('data-only')){
+      var n = null, mm = /^#d(\d+)$/.exec(location.hash);
+      if(mm) n = mm[1];
+      if(!n){
+        var secs = daySections();
+        for(var i = 0; i < secs.length; i++){
+          var r = secs[i].getBoundingClientRect();
+          if(r.bottom > 90){ n = secs[i].getAttribute('data-n'); break; }
+        }
+      }
+      if(n) location.href = '?day=' + n + '#d' + n;
+      return;
+    }
+    if(t.getAttribute('data-read') && window.__TWZ_STORY__){
+      var st = window.__TWZ_STORY__, mine = prog[st.no] || {}, dn = t.getAttribute('data-read');
+      mine[dn] = todayStr(); prog[st.no] = mine; prog.last = st.no + ':' + dn; saveProg(prog);
+      paint();
+    }
+  });
+  paint();
+
+  if(window.__TWZ_STORIES__){
+    var stories = window.__TWZ_STORIES__;
+    function esc(s){ return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
+    var card = doc.getElementById('continue-card');
+    if(card && prog.last){
+      var pp = String(prog.last).split(':'), cno = pp[0], cn = parseInt(pp[1], 10), cs = null;
+      for(var si = 0; si < stories.length; si++) if(stories[si].no === cno) cs = stories[si];
+      if(cs){
+        var nd = null, dj = cs.days || [];
+        for(var j = 0; j < dj.length; j++) if(dj[j].n === cn + 1) nd = dj[j];
+        var hh = '<div class="no">上次读到</div><div class="nm">《' + esc(cs.name) + '》· 第 ' + cn + ' 天</div>';
+        if(nd) hh += '<div class="mt"><a class="btn" href="' + cs.page + '#d' + nd.n + '">继续读第 ' + nd.n + ' 天 →</a> <a href="' + cs.page + '#d' + cn + '">回到第 ' + cn + ' 天</a></div>';
+        else hh += '<div class="mt">这一篇已读到已写完的最后一天。<a href="index.html">回到目录</a></div>';
+        card.innerHTML = hh;
+      }
+    }
+    var q = doc.getElementById('q'), state = { f: 'all', r: 'all', q: '' };
+    var filters = doc.querySelectorAll('[data-filter]');
+    var rfs = doc.querySelectorAll('[data-region-filter]');
+    function shows(){
+      var cards = doc.querySelectorAll('#cards .card[data-no]'), n = 0;
+      for(var i = 0; i < cards.length; i++){
+        var c = cards[i], show = true;
+        if(state.f !== 'all'){
+          var sno = c.getAttribute('data-no'), sp = prog[sno] || {}, rd = 0;
+          for(var k in sp) if(sp.hasOwnProperty(k)) rd++;
+          var wr = parseInt(c.getAttribute('data-written'), 10) || 0;
+          var pl = parseInt(c.getAttribute('data-plan'), 10) || 0;
+          if(state.f === 'unread' && rd > 0) show = false;
+          if(state.f === 'reading' && !(rd > 0 && (!pl || rd < pl))) show = false;
+          if(state.f === 'done' && !(pl && wr >= pl)) show = false;
+        }
+        if(show && state.r !== 'all' && c.getAttribute('data-region') !== state.r) show = false;
+        if(show && state.q && c.getAttribute('data-text').indexOf(state.q) < 0) show = false;
+        c.style.display = show ? '' : 'none';
+        if(show) n++;
+      }
+      var none = doc.getElementById('no-result');
+      if(none) none.style.display = n ? 'none' : 'block';
+    }
+    if(q) q.addEventListener('input', function(){ state.q = (q.value || '').trim().toLowerCase(); shows(); });
+    for(var fi = 0; fi < filters.length; fi++) filters[fi].addEventListener('click', function(){
+      state.f = this.getAttribute('data-filter');
+      for(var i = 0; i < filters.length; i++) filters[i].classList.toggle('on', filters[i] === this);
+      shows();
+    });
+    for(var ri = 0; ri < rfs.length; ri++) rfs[ri].addEventListener('click', function(){
+      state.r = this.getAttribute('data-region-filter');
+      for(var i = 0; i < rfs.length; i++) rfs[i].classList.toggle('on', rfs[i] === this);
+      shows();
+    });
+  }
+
   var base = null;
   function poll(){
-    if(document.visibilityState && document.visibilityState !== 'visible') return;
-    fetch('version.txt',{cache:'no-store'}).then(function(r){return r.text()}).then(function(v){
-      v = (v||'').trim();
-      if(!v) return;
-      if(base === null){ base = v; return; }   // 首次只记基线，不弹
-      if(v !== base){
-        var b = document.getElementById('upd');
-        if(b) b.style.display = 'block';
-      }
+    if(doc.visibilityState && doc.visibilityState !== 'visible') return;
+    fetch('version.txt', {cache: 'no-store'}).then(function(r){ return r.text(); }).then(function(v){
+      v = (v || '').trim(); if(!v) return;
+      if(base === null){ base = v; return; }
+      if(v !== base){ var b = doc.getElementById('upd'); if(b) b.style.display = 'block'; }
     }).catch(function(){});
   }
   setTimeout(poll, 1500);
   setInterval(poll, 20000);
-  document.addEventListener('visibilitychange', function(){ if(!document.hidden) poll(); });
-  var b = document.getElementById('upd');
-  if(b){ b.onclick = function(){ location.reload(); }; }
+  doc.addEventListener('visibilitychange', function(){ if(!doc.hidden) poll(); });
+  var ub = doc.getElementById('upd');
+  if(ub) ub.onclick = function(){ location.reload(); };
 })();
 </script>
 </body></html>
