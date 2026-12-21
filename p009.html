@@ -15,12 +15,13 @@ body{margin:0;background:var(--bg);color:var(--fg);
  font:17px/1.95 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
 a{color:var(--accent)}
 .wrap{max-width:44rem;margin:0 auto;padding:0 1.1rem 4rem}
-.bar{position:sticky;top:0;z-index:9;backdrop-filter:blur(8px);background:color-mix(in srgb,var(--bg) 86%,transparent);
+.bar{position:sticky;top:0;z-index:9;backdrop-filter:blur(8px);background:var(--bg);background:color-mix(in srgb,var(--bg) 86%,transparent);
  border-bottom:1px solid var(--line);padding:.6rem 1.1rem;font-size:.92rem}
 .bar a{text-decoration:none}
 .kicker{color:var(--muted);font-size:.85rem;letter-spacing:.08em}
 h1{font-size:1.5rem;line-height:1.45;margin:1.4rem 0 .5rem;letter-spacing:.01em}
 h2{font-size:1.2rem;margin:2.2rem 0 .7rem;padding-top:.9rem;border-top:1px solid var(--line)}
+h2[id]{scroll-margin-top:4.5rem}
 h3{font-size:1.06rem;margin:1.6rem 0 .5rem;color:var(--accent)}
 h4{font-size:1rem;margin:1.4rem 0 .4rem}
 p{margin:.7rem 0}
@@ -39,17 +40,18 @@ th{background:var(--quote);white-space:nowrap}
 .card .nm{font-size:1.1rem;font-weight:700;margin:.15rem 0 .3rem;color:var(--accent)}
 .card .mt{font-size:.85rem;color:var(--muted)}
 .chips{margin:.6rem 0 1.2rem;display:flex;flex-wrap:wrap;gap:.4rem}
-.chip{font-size:.85rem;border:1px solid var(--line);border-radius:999px;padding:.15rem .65rem;text-decoration:none;color:var(--fg);background:var(--card)}
+.chip{font-size:.85rem;border:1px solid var(--line);border-radius:999px;padding:.45rem .8rem;min-height:2.75rem;display:inline-flex;align-items:center;text-decoration:none;color:var(--fg);background:var(--card)}
 .chip.on{background:var(--accent);color:#fff;border-color:var(--accent)}
 details{border:1px solid var(--line);border-radius:10px;padding:.6rem .9rem;margin:.9rem 0;background:var(--card)}
 summary{cursor:pointer;font-weight:700;color:var(--accent)}
 .foot{color:var(--muted);font-size:.8rem;margin-top:3rem;border-top:1px solid var(--line);padding-top:1rem}
 #upd{position:fixed;left:50%;transform:translateX(-50%);bottom:1rem;background:var(--accent);color:#fff;
  border:0;border-radius:999px;padding:.6rem 1.1rem;font-size:.9rem;box-shadow:0 6px 20px rgba(0,0,0,.2);display:none;z-index:99}
+@media (prefers-color-scheme:dark){.chip.on,#upd{color:#0b1220}}
 </style>
 </head>
 <body>
-<div class='bar'><a href='index.html'>← 全部篇目</a></div>
+<div class='bar'><a href='index.html'>← 全部篇目</a> · <a href='p008.html'>← 沙漠书（黄金梦乡 / 旧语新知 / 比勒琪丝的哀歌 / 善恶的赫瓦雷纳）</a></div>
 <div class="wrap">
 <div class='kicker'>至冬卷 · 009</div>
 <h1>至冬</h1>
@@ -88,6 +90,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>那时候的至冬还不叫雪国。它有草甸、有矿石、有城。城的名字叫<strong>亥珀波瑞亚</strong>，人们也称它「<strong>终北</strong>」。</p>
 <p>尼伯龙根“被毁灭之后”——《至冬》页的原话——「<strong>原初之人</strong>」的座位<strong>空悬</strong>了。</p>
 <p>这个「原初之人」，还有一个名字：<strong>那菈延</strong>；以须弥古语写来，读作「<strong>偃卧大洋</strong>」。</p>
+<p><strong>注意：它不是一个种族，也不是“第一个人类”。它更像是一个“位格”</strong>——官方另一处说得很直白：成为「原初之人」，就是「拥有了<strong>超越者之位</strong>」，届时「<strong>世界的变革就将产生</strong>」。</p>
 <p>亥珀波瑞亚人看见了机会：造一个“能企及尼伯龙根曾拥有的权柄”的「原初之人」，<strong>制造自己的神明</strong>。</p>
 <p>他们用的材料，是<strong>原初冰龙的血肉</strong>。</p>
 <p>（那只冰龙是不是尼伯龙根本龙，文本在同一段紧挨着写，但<strong>没有一句直接说“就是”</strong>——这里只能算偏向成立的推断。）</p>
@@ -101,6 +104,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <blockquote><p>若是胆敢再凝视他人的眼瞳，将本应属于众生的怜爱献予一人，那得赐于高天的瑰美形体便要溃散成风……直至那堕落者的残躯<strong>蜷成仙灵</strong>。</p></blockquote>
 <p>仙灵，就是退化的天使。</p>
 <p>——现在讲那件事。</p>
+<p><strong>记述者</strong>里有一位，违背了“不可干涉观察对象”的律则：他把自己的意识<strong>宿进一个少年的身躯</strong>，走进黄金城。少年在终北的银树下，遇到了「<strong>最初的天使</strong>」。</p>
 <p>他向她说了自己的来历，唱给她听“从未见证的美梦”。</p>
 <p>于是：</p>
 <blockquote><p>以爱为名的永恒星冕伴着心间陌生的悸动<strong>骤然迸裂</strong>，王座的主宰为她设下的<strong>桎梏顷刻如蛛网裂散</strong>。</p></blockquote>
@@ -119,6 +123,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <blockquote><p><strong>自创造以来，从没有如此多的天使聚在一处。</strong></p></blockquote>
 <p>大地最古老的巨兽也来赴会。</p>
 <p>——这一场叛乱的结果，是<strong>天钉</strong>：光耀的精金塔像无花果树般倾倒；极北冰原上凡有血气的城邑，被幽蓝的晶钉尽行毁灭；妖精尖啸着化为银白的冰雾。</p>
+<p><strong>黄金城一夜之间没了，没入「影域」。</strong></p>
 <p>（那位天使长与「最初的天使」是不是同一位，<strong>官方没有明说</strong>；文本里也没有她的名字。我们只知道她被叫作“一度被视作晨星的长女”。）</p>
 <h3>六、白沙皇</h3>
 <p>那个“没有造完的神”，在一千年后醒了。</p>
@@ -127,12 +132,16 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>他从冰龙的尸骸里醒来——那个地方后来叫「<strong>冰映之镜宫</strong>」。</p>
 <p>他醒来的时候，亥珀波瑞亚已经被影域吞没，雪原上只剩下一群妖精——<strong>他们以为他是某种格外强大的同类。</strong></p>
 <p>于是他做了三件事。</p>
+<p><strong>第一，建城。</strong> 他建了全至冬第一座城——<strong>基捷</strong>（第 417 纪，约 <strong>三千一百七十年前</strong>），仿着妖灵先祖的习俗修。以基捷为中心，一个同盟长了出来，叫「<strong>苍星王廷</strong>」；百年之间，它的经济与政体都变了个样。</p>
+<p><strong>第二，打仗。</strong> 北边的兽怪联盟由「<strong>饮血者</strong>」穆斯季斯莱沃王统领，率着熊、狼、牛、水妖四族来打基捷。皇帝迎战，在基捷山麓、冰湖与平原三战三胜，亲手杀了穆斯季斯莱沃王。</p>
 <p>打完，他做了一件让后世记住他的事：<strong>把战死者的尸首收回来，送回各自氏族安葬。</strong> 他说：</p>
 <blockquote><p><strong>他们不是王，不是诞生自神圣的血脉，不是应当为王的，而我是苍星的继承者，是全体妖灵的庇护主。</strong></p></blockquote>
 <p>余下的妖灵氏族都来觐见。从这一天起，他<strong>自称为「白沙皇」</strong>。</p>
 <p>他还建了一支亲卫，叫「<strong>冬契军</strong>」——其中大多是风仙。</p>
+<p><strong>第三，开门。</strong> 他从终北的故墟回来以后，沉默了很久，在白桦林深处一个人想了很久。然后，他<strong>向一度被他拒绝的人类，打开了自己的门</strong>。</p>
 <p>那是人类第一次被接纳进这个妖精的国度。他迁都<strong>至冬堡</strong>；在白桦林与高炉旁边修了<strong>白冕宫</strong>——他的私行宫，他在那儿见人类，也在那儿听他们说话。</p>
 <p>他还做了一样更要紧的东西。</p>
+<p><strong>克什尼克之炬</strong>——这是他在冰原底下修的一座巨大的火炉。它的燃料，是<strong>克什尼克晶矿</strong>。那火不许熄，因为它要给这片永冻的土烧出一点可以喘气的地方。</p>
 <p>而它背后的愿望，原文写得很干净：</p>
 <blockquote><p>他要<strong>建立一个不依赖于天理也能独立存续的国度</strong>。</p></blockquote>
 <p>——冰原上的这个王国，从此不再叫“苍星王廷”。他把它的名字改成了「<strong>至冬</strong>」：</p>
@@ -146,6 +155,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>他成了<strong>初代冰神</strong>，位列尘世七执政。</p>
 <p>他的称号，是「<strong>慈爱之神</strong>」。</p>
 <p>——可这里要停一下，说清神之心是什么。</p>
+<p><strong>神之心，是第三降临者的遗骨。</strong> 七枚神之心，是用一个从世界之外来的人的尸身，拆成七块做的。</p>
 <p>那位第三降临者，当年自愿的：<strong>用自己被拆成七块，换天理复活一个人。</strong></p>
 <p>——这个人是安娜丝塔夏。这是下一篇的故事。</p>
 <h3>八、五百年前</h3>
@@ -155,12 +165,15 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>可至冬的故事没有停。</p>
 <p>因为后来七点三的文本告诉我们：<strong>他的躯壳，其实还活着。</strong></p>
 <p>那些从白冕宫长出来的白桦树，不是树——是「<strong>沙皇白桦</strong>」，是他从未真正死去的躯壳向外渴求、不断生长的<strong>神经</strong>。</p>
+<p><strong>一个“没有造完的神”，死了五百年，还在长。</strong></p>
 <h3>九、那条龙回来了——但已经是后面的事</h3>
 <p>最后补一句时间线，不然容易乱：</p>
+<p><strong>尼伯龙根是后来才回来的。</strong></p>
 <p>他离开的时候说要去星海找答案；回来的时候，「<strong>被漆黑的世界染蚀</strong>」——原文这样写——于是他和天理爆发了战争，那就是「<strong>葬火之战</strong>」。</p>
 <p>那一战里，三月女神内部分裂（有人想追随他，有人怕世界破碎），尼伯龙根把三姐妹囚进「月亮倒影」的月宫；天理打碎了恒月与虹月，霜月被抛到天外。</p>
 <p>——所以按顺序：<strong>黄金城覆灭在前，那条龙回来在后</strong>。至于葬火之战与白沙皇醒来谁先谁后，文本没有给精确年份。</p>
 <hr>
+<p><strong>第一天到这里。</strong></p>
 <p>这一天的地基比原先想的深：星海来的记述者请走一条龙，龙拒绝了，留下月亮和三个守夜人；天理来了，世界换了主人；六千年，一座城想填一个空位子，用冰龙的血肉造神；造神失败，雪落下来；天使里最老的那一位为“爱”变成第一个反叛者，把创生的权能交到凡人手里，凡人造出了妖灵；天使长聚众举旗，天钉落下，黄金城覆灭；一千年后，那个没造完的“原初之人”从冰躯中醒来，建基捷、败兽怪、自称白沙皇，给冰原下点了一把不灭的火；两千年前，他接过“无辜者的遗骨”与“天授的神座”，成了初代冰神，把“苍星王廷”改名为“至冬”——<strong>一个人类与妖精共同行走的国度</strong>；五百年前替天理去坎瑞亚战死——<strong>而他的身子，还在长。</strong></p>
 <p>后面的所有人——女皇、愚人众、阿克西妮娅、那个“灰眸”——都站在这层雪上。</p>
 <hr>
@@ -168,6 +181,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <hr>
 <h2 id='d2'>第 2 天：冰霜里诞生的精灵</h2>
 <h3>一、她的名字</h3>
+<p><strong>安娜丝塔夏·费奥多罗夫娜·雪奈茨娜娅</strong>。</p>
 <p>「雪奈茨娜娅」——至冬话里，这个姓的意思是“雪之女”。她后来的头衔比名字还长：「全至冬的女皇，苍星永恒的统御者，妖灵诸氏族与北境子民诸世系的庇护主，诸冬的圣者，恩慈与赦罪的君王……」，以及一个又短又重的称号——「<strong>坎瑞亚之母</strong>」。</p>
 <p>她现在的身份是<strong>魔神</strong>、<strong>冰之女皇</strong>；称号「霜冕昭苏」；“神之眼”那一栏，写的是「<strong>神之心</strong>」。</p>
 <p>而她的起点，只是一句话：</p>
@@ -177,15 +191,18 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>官方介绍里写：<strong>追随莫诺马赫、加入苍星王廷</strong>的那段时间，“曾如至冬的极光般温柔而美好，却也会在某一日的清晨如极光般隐去”。</p>
 <p>那时候莫诺马赫还年轻，还是个“尚未成为整个雪原之主的英雄”。他有个毛病——原文叫“<strong>总向周围人倾诉太多的习性</strong>”。</p>
 <p>所以，当那位“尚未化作人型的冰雪的精灵”送他一件礼物时，他很惊讶：<strong>他从未记得自己跟她说过</strong>——没说过自己在“如翼的山峰之中、似冰雪般的卵中”诞生的事，也没说过那一天的日期。</p>
+<p><strong>她却把这件礼物做成了一枚“蛋”。</strong></p>
 <p>宫廷里的妖精们不懂：为什么送给皇帝的礼物要做成这样？他们只会往上面堆宝珠和工艺。</p>
 <blockquote><p><strong>唯有王座上的皇帝与冰雪的精灵知晓这饰品背后的含义。</strong></p><p><strong>重要的从来不是仪式，而是仪式中具有的往昔的真意。</strong></p></blockquote>
 <p>——那枚蛋到底是什么意思，原文没说。但有一件事够奇怪了：<strong>她记得他说过的话，他自己不记得。</strong></p>
 <h3>三、第三降临者</h3>
 <p>在讲第二件礼物之前，得先讲一个名字。</p>
+<p><strong>第三降临者</strong>。</p>
 <p>他是从世界之外来的。霜月之子的祷歌里，把他称作「<strong>冬日的陌客·萨勒莱宁</strong>」——「霜与冬日的伴侣」「愉快善心的美男子」。祷歌里写他“乘着星间的骏马，跨过希汐的荒岛和阴暗多雾的波赫尤拉”，去向一位姑娘求婚。</p>
 <p>——那位姑娘，就是安娜丝塔夏。</p>
 <p>后来发生的事，说法来自莱茵多特。她说：是<strong>安娜丝塔夏与第三降临者一起打开了深渊之门</strong>。（她也说，这是她“在天空岛查阅记录”得到的“自己的视角”；她还说，背后有白沙皇的“唆使”。<strong>白沙皇“唆使”这一条，是她的单方面说法。</strong>）</p>
 <p>深渊的灾祸因此而起。</p>
+<p><strong>天理杀了安娜丝塔夏。</strong></p>
 <p>于是第三降临者做了一件事，这件事在至冬的所有故事里都算最重的一件：</p>
 <p>他<strong>登上天空岛，与天理谈判</strong>。他开出的价码是自己的命——</p>
 <blockquote><p>因为他的体质与提瓦特的人界力无比亲和，甚至可以增幅那些元素力量，这成为了第三降临者谈条件的资本。<strong>只要天理答应将安娜丝塔夏复活，并承诺永远不对他的子嗣——也就是后来的坎瑞亚人——下手，他甘愿自己的尸身被拆解成七块</strong>，用来被天理所构建的统治体系所利用。</p></blockquote>
@@ -196,12 +213,19 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>只有一个人还记得他。<strong>遁入影域的白沙皇</strong>，把这些重新转述给了复活的安娜丝塔夏。</p>
 <h3>四、那几件礼物，和那一夜</h3>
 <p>接下来的四块原文，来自四件“凛雪帝皇”系列的武器突破素材，每块只有两三行。我把它们按时间摆开；哪句是原文、哪句是我的推断，都标出来。</p>
+<p><strong>第一件礼物（《复生》《庆仪》）。</strong> 就是前面那枚蛋——他还没当上皇帝的时候，她送的。</p>
+<p><strong>第二件礼物（《悲恤》）。</strong> 在白沙皇把第三降临者的真相讲给她听之后：</p>
 <blockquote><p>在<strong>真相如苦水泛起波澜的夜晚</strong>，<strong>已然不似从前的她</strong>为王座之上的友人筹备的礼物。</p><p>两人之间都觉得，那应该是他们<strong>最后一次</strong>如此交谈。</p></blockquote>
 <p>这里“<strong>已然不似从前的她</strong>”五个字，是原文。</p>
+<p><strong>然后是决裂。</strong> 原文只有一句，没有解释：</p>
 <blockquote><p>因为在那以后，他们从前同行的道路就因<strong>其中一人的软弱与另一人的愤怒</strong>分崩离析。</p></blockquote>
 <p>——<strong>谁软弱、谁愤怒，原文没有点名。</strong></p>
 <p>【我的推断】她听完真相，知道自己的死、自己的复活，都是另一个人的命换的；知道自己的记忆被人动过手。这份怒指向天理，很自然。而白沙皇呢——他知道了这一切，后来却接下了天理的“天授的神座”，当上了七执政之一。一个人替天理坐进神座，另一个人要“向天理举起叛旗”——我猜，这就是那句“一人的软弱与另一人的愤怒”。</p>
+<p><strong>这一步是推断。</strong> 原文一个字没接。</p>
+<p><strong>她离开。</strong> “阿克西妮娅进入宫廷时，安娜丝塔夏已经<strong>离去许久了</strong>”——她走了，不在王庭里了。</p>
+<p><strong>最后一件礼物（《辞决》）。</strong> 时间是“<strong>在战争的前夕</strong>”——后来我们知道，那就是坎瑞亚灾变的前夜：</p>
 <blockquote><p>在战争的前夕，<strong>不知何时也不知如何出现在桌上之物</strong>。</p><p>他知道那是他<strong>久未得见的友人</strong>亲手所制。</p><p>天地原如，他在此时才恍然：这就是<strong>一切厄难的开端，一切欲望的苦果，一切毁灭的先兆</strong>。</p></blockquote>
+<p><strong>这句话是什么意思，那件礼物是什么，原文都没说。</strong></p>
 <p>——然后白沙皇去了坎瑞亚。他没有回来。</p>
 <h3>五、她的血脉来了坎瑞亚——但坎瑞亚不是她的国</h3>
 <p>这里要停一下，因为“坎瑞亚之母”这四个字很容易读错。</p>
@@ -234,6 +258,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <blockquote><p><strong>既已以身入局，成败之外，别无归途。</strong></p></blockquote>
 <p>——她不相信自己的记忆。所以后来，她每天都要把当天的记忆存进一种叫「<strong>誊录棱晶</strong>」的石头里。</p>
 <h3>七、五百年前，女皇登基</h3>
+<p><strong>五百年前</strong>，她加冕了。这一年是至冬历「<strong>第七百九十九纪的第一年</strong>」四月，她成了<strong>全至冬的女皇</strong>。</p>
 <p>第一年，很多人没有来。</p>
 <blockquote><p>许多妖精王公并没有前往至冬堡觐见，<strong>达洛格莱德氏族与至冬堡断绝往来</strong>。</p></blockquote>
 <p>第二年冬天，出事了：</p>
@@ -241,6 +266,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>第三年，她出兵了——<strong>以“攻打自治军”的名义</strong>。沿途强占卓沃戈列、伏尔霍凡、切纳雷卡三个氏族的领地；以“<strong>怠惰失察、纵容叛乱</strong>”的罪名夺掉王公们的头衔，改由<strong>非世袭的官吏</strong>接管。</p>
 <p>还有一处很关键：</p>
 <blockquote><p>与莫诺马赫皇帝不同，她<strong>没有集结冬契军</strong>，而是组建起一支被称作「<strong>愚人众</strong>」的队伍，去占领妖精王公们的领地。</p></blockquote>
+<p><strong>「愚人众」这个名字，是从这里来的。</strong> 它最初是一支用来收权的<strong>新军</strong>——白沙皇那支以风仙为主的“冬契军”，她不用了。</p>
 <p>接下来的三个月，她做了两件事：</p>
 <ul><li><strong>三月十日</strong>：她向贝洛沃迪港派出使者，安抚自治军——只要交出“煽动者”，其余一概赦免。他们同意了，所以<strong>贝洛沃迪港没有被夷平</strong>。</li><li><strong>三月二十三日</strong>：她向那些<strong>仍未来觐见</strong>的妖精王公派出使者，要他们<strong>交出所有权力</strong>，可保留贵族名誉头衔。原文说，许多王公在答复前就去世了，余下的<strong>全部同意</strong>。</li></ul>
 <p>卓沃戈列大公拒不交权，谴责她“谋反”，率军与愚人众交战而死。</p>
@@ -256,6 +282,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>还有一样东西，叫「<strong>严冬计划</strong>」——那不是一场战役，而是<strong>限时能源政策的统称</strong>：省下能源，供军械宫做研究。它拖得太久、开销太大，底下早就有了怨气；几百年来改来改去，最后在战后被评议会<strong>正式终止</strong>。</p>
 <p>——这些事，留到后面。</p>
 <hr>
+<p><strong>第二天到这里。</strong></p>
 <p>这一天讲的是一个人怎么<strong>变成</strong>女皇：一个从冰霜里诞生的精灵，做过一枚彩蛋送人，爱过一个从世界之外来的人；那个人为了她，被天理拆成了七块，做成七枚神之心；她活过来、忘了他、被人把世界树上的痕迹都抹了，只有一位老朋友在影域里还记得他的样子，把真相一字一句讲给她听；她听完，不再相信自己记得的任何事——<strong>然后把过去整个放下，去当这个国家的王。</strong></p>
 <p>她后来做的事，都是从这个“放下”里来的。</p>
 <hr>
@@ -277,6 +304,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>得到爱之后，<strong>对方的灵魂就被拿走了</strong>。这就是为什么——“诸多以雪精为主角的爱情故事终究以<strong>悲剧收尾</strong>”。</p>
 <p>它们的先祖、「血王女」莫蕾芙娜还留下过一条祖训：</p>
 <blockquote><p><strong>引领众雪精的主人，须有完全的灵魂。</strong></p></blockquote>
+<p><strong>先代王公要有完整的魂；而完整的魂，靠爱换来。</strong></p>
 <h3>三、拉莉莎的事</h3>
 <p>上一任王公候选人是拉莉莎——馆里的人都记得她，说她是雪精里最美的。</p>
 <p>她有过一场婚礼。婚礼上，她的爱人<strong>反悔了</strong>。</p>
@@ -291,6 +319,8 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>她不想再等一个“爱她的人”。她想做的，是把这条规矩整个掀掉：</p>
 <blockquote><p>为了解放被这荒谬之「爱」捆缚住的同族，<strong>为了死去的友人拉莉莎</strong>。</p></blockquote>
 <p>她会想到这个办法，是因为她见过一个人：<strong>阿克西妮娅</strong>。</p>
+<p><strong>阿克西妮娅</strong>——白沙皇在影域废墟里捡到的华发婴孩，当作女儿养大；后来是宫廷的「小丑」，又创立了组织「<strong>谧源所</strong>」。她造过两样东西：一副会说话的眼镜「<strong>灰眸</strong>」，和一个叫「<strong>雏原人</strong>」的造物。</p>
+<p><strong>雏原人</strong>，原文说它是——</p>
 <blockquote><p>为了「<strong>令生命可以超越生命</strong>」而被制造而出的「雏形」造物。</p></blockquote>
 <p>它是一条“<strong>钥匙</strong>”：抹去意识后，要融进白沙皇的身体里，让白沙皇变成真正的「原初之人」。后来它被<strong>切成了三份</strong>——三块卵石，各分给一人。</p>
 <p>帕芙琳娜分到的那一块，叫「<strong>冰结如心的卵石</strong>」。</p>
@@ -300,12 +330,15 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>因为见过雏原人，帕芙琳娜想到了一个“绕过爱”的办法。</p>
 <p>她做了三件事：</p>
 <ol><li>与<strong>卡谢伊、阿尔维斯</strong>联手，把阿克西妮娅<strong>放逐到影域</strong>，三人<strong>瓜分了雏原人的身躯</strong>；</li><li>用<strong>臻冰</strong>，给那截雏原人的身体重塑了一具形骸——一个金发少年，名叫<strong>伊科尔</strong>。他有一张<strong>和青年白沙皇一模一样的脸</strong>；</li><li>建起自己的“婚礼”：<strong>循环的仪式</strong>。</li></ol>
+<p><strong>这个“婚礼”是什么？</strong></p>
 <p>雪精的「婚礼仪式」本来就是“从所爱之人那里<strong>取得灵魂</strong>”的办法；帕芙琳娜把它改成了<strong>抽取力量</strong>的办法：</p>
 <ul><li>她当“新娘”，伊科尔当“新郎”；</li><li>在典礼上，她<strong>刺穿</strong>伊科尔的身体；</li><li>从这一刺里，<strong>抽取</strong>那份原初之人的力量；</li><li>然后钟声再响，这一天<strong>洗回开头</strong>；</li><li><strong>再来一遍。</strong></li></ul>
 <p>为什么要一遍又一遍？原文给了理由：</p>
 <blockquote><p>正因为其原本是<strong>不完整的生命</strong>，所以<strong>只能不断循环进行仪式</strong>以抽取「他」的力量……</p><p>她没有办法一下子就抽取掉我肉体碎片中的力量。</p></blockquote>
 <p>这样攒下来，是为了什么——</p>
 <blockquote><p>这些受她庇护的雪精，她要<strong>扭转理法</strong>，为他们<strong>吹进灵魂</strong>。</p></blockquote>
+<p><strong>她的目标：让雪精以后生下来，灵魂就是完整的。</strong></p>
+<p><strong>所以一遍遍的婚礼，不是在谈恋爱，也不是在“结婚”——那是一台抽水机。</strong> 她反复杀新郎，是为了让族里以后不用再杀人。原文还有一句：这种循环，“对她的精神与意志来说也是无限的折磨和痛苦”。</p>
 <h3>六、婚礼现场</h3>
 <p>请柬是捡来的，钟是馆里的。</p>
 <p>阿格拉娅（在门口迎客的雪精）说：仪式在<strong>钟响八下</strong>之后开始。</p>
@@ -313,6 +346,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <blockquote><p>「<strong>爱是灵魂真正的食粮。</strong>」</p><p>「我们自诞生起，就是没有灵魂的存在，因为渴求灵魂才追求爱。」</p><p>「自今日起，没有灵魂的过去将会终结，而<strong>神所赐予的开端</strong>即将到来。」</p></blockquote>
 <p>然后她<strong>刺穿了伊科尔</strong>。</p>
 <p>旅行者发现：钟又响了，自己又回到了这一天的开头。</p>
+<p><strong>这一整天，是一个被人为设下的循环。</strong></p>
 <h3>七、馆里的另一个人：阿格拉娅</h3>
 <p>这座天天重来的馆子里，还住着另一对恋人。</p>
 <p>雪精<strong>阿格拉娅</strong>，和一个人族男子<strong>梅诗金</strong>。</p>
@@ -331,13 +365,16 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <blockquote><p>「最终，她在无数次淬炼与升华的过程中<strong>迷失</strong>了……甚至忘记了，<strong>我愿意做这一切，并不需要枷锁</strong>。」</p></blockquote>
 <p>翻成白话：</p>
 <ul><li>他和帕芙琳娜<strong>原本是同一伙人</strong>：都想让雪精不再被“爱”绑死。</li><li><strong>他是自愿的</strong>：我说过，我愿意当那个代价。</li><li>可是后来她变了——“她忘记了，我本来就是愿意的，<strong>不需要你把我锁起来</strong>”。</li></ul>
+<p><strong>他不是被绑来的新郎；他以前是自愿的。后来她不肯放手，他也就走不了了。</strong></p>
 <h3>九、收场</h3>
 <p>阿克西妮娅来了。</p>
 <p>她从影域里出来，把帕芙琳娜也拽进了影域。两个老同僚有账要算。她走之前同旅行者说了几句话，大意是：<strong>爱得再深，也只能爱得了身边那几个人</strong>；她问，「如果你能用你的爱拯救世界，那你一定会这样做，可没人有这样伟大的爱。」</p>
 <p>帕芙琳娜的回话是：</p>
 <blockquote><p>「<strong>她的族人是我的责任，我的负担……</strong>」</p><p>「<strong>爱与被爱者总是互为负担。</strong>」</p></blockquote>
 <p>——这些是两人观念上的对话，<strong>不是剧情的关键</strong>。</p>
+<p><strong>结果就一句话：仪式被阻止了，循环被打破，帕芙琳娜败了，留下那枚结晶——「灰眸」被分出去的力量，又拿回来了一块。</strong></p>
 <hr>
+<p><strong>第三天到这里。</strong></p>
 <p>这一天讲的是一个“为爱而生”的种族被“爱”绑死的故事：雪精生来没有完整的灵魂，只能靠夺走爱人的灵魂来补自己；王公帕芙琳娜不肯认这条规矩，把族里最古老的那个“婚礼仪式”，改成了一台<strong>杀死新郎、循环抽水</strong>的机器——<strong>她爱她的族人，爱到把爱变成了枷锁。</strong></p>
 <p>而馆里另一对人（阿格拉娅与梅诗金）说明了她这条路走到尽头是什么样子：<strong>循环能留住的只有爱和一天，留不住的是人。</strong></p>
 <hr>
@@ -345,15 +382,21 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <hr>
 <details><summary>考据与出处</summary><ul><li><strong>记述者（星间旅者）与始源之龙尼伯龙根的邀约、拒绝、重逢之誓</strong>：《深廊终曲》，见《天使》页引。</li><li><strong>尼伯龙根升起三轮空月；三月女神的使命是维系世界直到他归来</strong>：《至冬》页「空月升起」引《晨星与月的晓歌》《真实之月》。</li><li><strong>第一降临者 = 三月口中的「高天的主宰」，「天理」是葬火之战后的称呼</strong>：《至冬》页「天理到来」。</li><li><strong>三月接受「秩序」、三月与晨星共治；人类诞生</strong>：《至冬》页「三月与晨星」引《终北的夜行诗》。</li><li><strong>「原初之人」 = 「那菈延」，须弥古语作「偃卧大洋」；尼伯龙根被毁灭后座位空悬</strong>：《至冬》页。</li><li><strong>「拥有了超越者之位，世界的变革就将产生」</strong>：《至冬》页（雏原人段落）。</li><li><strong>用原初冰龙的血肉造原初之人；失控后至冬成「原初之冰的圣土」、结出克什尼克晶矿</strong>：同上。</li><li><strong>天使是天理所造、被授予「去爱这地上的众生」的使命</strong>：《浮槃歌卷》《天使》页。</li><li><strong>「若是胆敢再凝视他人的眼瞳……」→ 退化成仙灵</strong>：《深廊终曲》，见《天使》页。</li><li><strong>记述者意识宿于少年之躯、黄金城银树下与「最初的天使」相遇、桎梏裂散、倾吐创生之事</strong>：《至冬》页「少年与最初的天使」引《深廊终曲》《天之美赐》。</li><li><strong>妖灵 = 「进化后的人之子」；在巨兽遗骸上以禁忌锻造；霜月之光的血肉；不是人类的奴仆</strong>：《某位高贵之人的笔记》《至冬》页。</li><li><strong>天钉的原因：「对一些生灵追寻力量的行为，有着近乎偏执的敌意甚至恐惧」</strong>：《真实之月》，见《至冬》页「天钉」。</li><li><strong>天使长「一度被视作晨星的长女」、聚众举旗、宣言及「自创造以来从没有如此多的天使聚在一处」</strong>：《天之美赐》（圣遗物，月之七）；《至冬》页「迁灭之时·举起叛旗」。</li><li><strong>黄金城覆灭、精金塔倾倒、妖精化为冰雾</strong>：《至冬》页「黄金城覆灭」引《纺月的夜歌》。</li><li><strong>白沙皇 = 实验遗腹子、光之巨人「斯瓦罗德」、化为人形妖精、自冰映之镜宫醒来、醒来时被当作强大的妖精</strong>：《至冬》页「莫诺马赫诞生」。</li><li><strong>基捷城（第 417 纪，约 3170 年前）、苍星王廷、仿妖灵先祖习俗</strong>：《苍星妖灵史略》，见《至冬》页。</li><li><strong>兽怪联盟之战（第 428 纪）：穆斯季斯莱沃王、三战、收回尸首安葬、那句“他们不是王…”、「白沙皇」之称自此始</strong>：《苍星妖灵史略》《至冬》页。</li><li><strong>冬契军（多为风仙）</strong>：《至冬》页「冬契军」引《舞空羽骑士》。</li><li><strong>从终北故墟归来后沉默、向人类开门、迁都至冬堡、建白冕宫、接见人类</strong>：《至冬》页「迁都至冬堡」「白冕宫」引《苍星妖灵史略》《血染荒城》。</li><li><strong>克什尼克之炬（晶矿为燃料）与「不依赖于天理也能独立存续的国度」、克什尼克之炬让人类在极寒中开辟世界</strong>：《至冬》页「克什尼克之炬」引 7.0 前瞻、向导笔记。</li><li><strong>改国名「至冬」：永冻之原不再独属于妖精，而是人类与妖精共同行走的国度</strong>：《至冬》页「更改国名」引《一边是宫殿一边是陵阙》。</li><li><strong>魔神战争结束（两千年前）；受「无辜者的遗骨（神之心）」与「天授的神座（冰神之位）」，位列尘世七执政</strong>：《至冬》页「白沙皇成为冰神」。</li><li><strong>神之心 = 第三降临者的遗骨（七枚）</strong>：《至冬》页「神之心」「星之楔」。</li><li><strong>五百年前应坎瑞亚之召战死、遗体归白冕宫；「沙皇白桦」是其神经</strong>：7.3 文本。</li><li><strong>尼伯龙根「被漆黑的世界染蚀」回归、葬火之战、三月被囚、恒月虹月碎、霜月出天外</strong>：《至冬》页「葬火之战」。</li></ul>
 <ul><li><strong>女皇全名、种族魔神、称号「霜冕昭苏」、「神之心」栏、坎瑞亚之母</strong>：《安娜丝塔夏》角色页（7.3 实装）。</li><li><strong>「于冰霜之中诞生的精灵」；追随莫诺马赫、加入苍星王廷的“极光般”岁月</strong>：同上官方介绍。</li><li><strong>冰雪的精灵的礼物（彩蛋，原型法贝热蛋）；「重要的从来不是仪式，而是仪式中具有的往昔的真意」</strong>：《凛雪帝皇的辞决》系列材料，见《至冬》页「冰雪的精灵与彩蛋」。</li><li><strong>第三降临者 = 祷歌中的「冬日的陌客·萨勒莱宁」</strong>：《终北祷歌集》其十六。</li><li><strong>坎瑞亚人 = 安娜丝塔夏与第三降临者的血脉融合</strong>：《往冥府的安魂歌》。</li><li><strong>开深渊之门、天理杀死安娜丝塔夏、以尸身七块换复活、诅咒、抹记忆与世界树痕迹、白沙皇转述</strong>：莱茵多特《于饯别之时散落的黑羽》（<strong>她的单方视角</strong>）＋《往冥府的安魂歌》。</li><li><strong>神之心 = 第三降临者遗骨</strong>：《终幕礼》（丝柯克、那维莱特）。</li><li><strong>真相之夜、最后一次交谈、「一人的软弱与另一人的愤怒」、灾变前夕桌上之物</strong>：《凛雪帝皇的辞决》系列材料。</li><li><strong>复活后风雪中徘徊数百年、不信记忆与感情、抛弃过往</strong>：角色页官方介绍。</li><li><strong>誊录棱晶（她每天存记忆）</strong>：《白夜似梦初醒》。</li><li><strong>第七百九十九纪第一年四月加冕；达洛格莱德氏族断绝往来；第三年攻打自治军、夺王公头衔、组建「愚人众」</strong>：《苍星妖灵史略》，见《至冬》页。</li><li><strong>收集七枚神之心 = 开启第三降临者留下的封印、向天理举叛旗</strong>：《安娜丝塔夏》页「北陆图书馆·神之心」。</li><li><strong>严冬计划 = 限时能源政策统称；7.1 暂停、7.3 战后评议会公告终止</strong>：《向导笔记》。</li></ul>
+<p><strong>我的推断 / 写法说明（第 2 天）</strong>：①“把过去整个放下”是我对官方“抛弃了自己的过往，选择只活在当下”的概括；②“只有白沙皇还记得他”是按原文“只有遁入影域的白沙皇才留有关于他的一些记忆”写的；③“那枚蛋 = 她的第二个礼物”中的“第二个”是我的串联——原文分两处写，中间隔了很久；④“她做过一枚彩蛋送人”的“送人”，指献给皇帝的礼物；⑤“彩蛋/法贝热”的对应是 BWIKI 注释里的原型说明。</p>
+<p><strong>查不到 / 有争议（第 2 天）</strong>：①“白沙皇唆使”仅见莱茵多特单方口述，<strong>BWIKI 亦提醒不可作定论</strong>；②第三降临者的“本名”未给，萨勒莱宁是祷歌的叫法；③“极光般的岁月”具体多久未写；④女皇登基前后是否还有别的王公反应，文本只记了达洛格莱德一个氏族。</p>
 <ul><li><strong>「所有坎瑞亚人皆是冰之女皇的子胤」</strong>：7.0 前瞻特别节目，见《坎瑞亚》页。</li><li><strong>坎瑞亚无神国度的建立（葬火之战后，第一文明遗民，须弥地底）；赤月王朝 → 黑日王朝；末代君主伊尔明；贤者海洛塔帝劝其引入深渊；皮耶罗为首的保守派</strong>：《坎瑞亚》页。</li><li><strong>七神是「被天理征召」赴坎瑞亚，白沙皇带基捷城勇士战死</strong>：《至冬》页「白沙皇的陨落」引《纺夜天镜》等。</li><li><strong>坎瑞亚灾变触发第三降临者的诅咒，天理陷入沉睡</strong>：《往冥府的安魂歌》，见《至冬》页。</li><li><strong>「坎瑞亚人被天理降下不公的惩罚，使冰之女皇对天理怀有私仇」</strong>：《至冬》页引《苍白之火》《足迹》等。</li><li><strong>799 纪第 2 年贝洛沃迪港人类宣布自治、卓沃戈列大公出兵未胜；第 3 年收权细节（三月十日招抚自治军、三月二十三日要王公交权）</strong>：《苍星妖灵史略》。</li><li><strong>女皇魔神名「瓦沙嘉」、权能「慈爱」，她不认可也不打算使用</strong>：《白夜似梦初醒》。</li><li><strong>「女皇性情大变，不再爱着人们，也不再被人们爱着」</strong>：《至冬》页。</li></ul>
 <ul><li><strong>《爱憎的赫斯珀利德斯》系列（7.0，5 个任务）</strong>：穿过象牙之门 / 无魂者之屋 / 太阳的金苹果 / 暮色苍茫，晚钟敲响 / 普洛克路斯忒斯的寝床。</li><li><strong>「灰眸」 = 阿克西妮娅所造的眼镜形设备（格赖埃之眼），其中是雏原人／原初之人的意识；遗失记忆，只想找回躯体</strong>：《曾为灵魂的木舟》《她的宫殿正坍塌向风雪》等。</li><li><strong>雪精受造时没有血肉、灵魂残缺；女性称雪孃；祖训「引领众雪精的主人，须有完全的灵魂」；雪精靠「仪式」从所爱之人处取得灵魂</strong>：《爱憎的赫斯珀利德斯》原文。</li><li><strong>拉莉莎：婚礼上爱人反悔，她杀了他，自己因誓言丧命；落雷也被她卷起的风雪冻住</strong>：同上。</li><li><strong>帕芙琳娜与卡谢伊、阿尔维斯放逐阿克西妮娅；她分得「冰结如心的卵石」；用臻冰重塑伊科尔；循环婚礼；封锁领地</strong>：《一边是宫殿一边是陵阙》《爱憎的赫斯珀利德斯》等。</li><li><strong>伊科尔：雏原人力量载体、帕芙琳娜的「新郎」，与青年白沙皇同脸</strong>：《爱憎的赫斯珀利德斯》《至冬》页。</li><li><strong>阿格拉娅与梅诗金：人类会老死、雪精每天忘掉他的死</strong>：《万国诸卷拾遗/至冬·蒙灰旅人的记录》。</li><li><strong>阿克西妮娅评价「个体的爱太过狭隘」等</strong>：《爱憎的赫斯珀利德斯》。</li><li><strong>「钟响八下」「冰结如心的卵石」「冰结如心的卵石」等</strong>：任务原文。</li></ul>
 <ul><li><strong>「雪精只能通过人类的爱，即通过剥夺他者的灵魂，令自己完整；雪精爱情故事多以悲剧收尾」</strong>：《至冬》页「妖精种类·雪精」引《爱憎的赫斯珀利德斯》。</li><li><strong>拉莉莎「因誓言而丧命」——誓言内容、生效方式官方未写（留白）</strong>；「她为此失掉了灵魂和生命」为帕芙琳娜台词的转述。</li><li><strong>「这些受她庇护的雪精，她要扭转理法，为他们吹进灵魂」</strong>：《穿过象牙之门》帕芙琳娜台词（灰眸转述）。</li><li><strong>阿格拉娅忘记的是「他的死」，不是「他们相爱」</strong>：《万国诸卷拾遗/至冬·蒙灰旅人的记录》原话是「每日循环的公馆让阿格拉娅忘记了他的死」。</li></ul>
+<p><strong>我的推断 / 写法说明</strong>：①“一座城换了一个没有造完的神”“长钉”的双关是我的概括；②原初冰龙是否即尼伯龙根本龙，文本同段紧挨但未直接点名——<strong>我标为推断</strong>；③天使长与「最初的天使」是否同一人，官方未明说；④葬火之战与白沙皇醒来的先后，文本没给年份；⑤“记述者—尼伯龙根—三月—天理—天使”这条线是我按《至冬》页年表顺序重排的；⑥第 1 天的“三件事”分层（建城／打仗／开门）是我为了方便读做的整理，<strong>原文不是这么编号的</strong>。</p>
+<p><strong>查不到 / 有争议</strong>：①原初冰龙的名字与来历未给全；②亥珀波瑞亚的具体位置；③「原初之人」实验的具体年份（只有“六千年”量级）；④天使长的名字；⑤白沙皇的魔神名（可能是「巴纳巴斯」，官方未明确，另有漫画台词旁证）；⑥“兽怪联盟”与“和平协定”的签订年份只有“第 428 纪”这一层。</p>
+<p><strong>资料源</strong>：<code>_资料\009-至冬\</code> 的 <code>C-*</code> 26 页 + <code>C-资料卡-至冬设定与历史.md</code> + <code>资料卡-总.md</code>，另 <code>A-自查-至冬.txt</code>。</p>
 <hr></details>
 <details><summary>名字与彩蛋</summary><ul><li><strong>亥珀波瑞亚（Hyperborea）</strong>：希腊神话里“北风之外”的极北乐土。<strong>一个叫“极北”的城，最后被钉在冰里。</strong></li><li><strong>莫诺马赫（Monomakh）</strong>：莫斯科大公之名，意为“独斗者”。<strong>一个被造出来的“独斗者”，最后一个人躺在冰原上。</strong></li><li><strong>白沙皇</strong>：俄语里“белый”既是白，也是“光”。<strong>他的雪与光，用的是同一个词。</strong></li><li><strong>斯瓦罗德（Svarog）</strong>：斯拉夫神话里的天父、铁匠神。<strong>一个被人造出来的“神”，借了造物之神的姓。</strong></li><li><strong>基捷（Китеж）</strong>：俄罗斯传说中的“隐形之城”，据说会在危险时沉入湖底。<strong>这一座城，后来真的一度被影域吞了。</strong></li><li><strong>克什尼克之炬</strong>：一个在冰原底下烧着的东西——<strong>至冬的“灯”，是拿会长的矿烧的。</strong></li><li><strong>白冕宫</strong>：冕是王冠；<strong>先叫行宫，后来变成陵阙。</strong></li><li><strong>冬契军</strong>：“冬契”——冬天签的契。<strong>一支亲卫的名字，第一次听会以为是商业合同。</strong></li></ul>
 <hr></details>
-<details><summary>现实对照</summary><p>更值得记的是那两件事：<strong>最初的天使</strong>为了爱一个人，把造物的知识交了出去；<strong>天使长</strong>带着一群天使要“废黜天上的王位”。他们败了，天钉落下，城没了。而天理的理由写在书里：<strong>凡是想变得太强的东西，都要被钉住。</strong></p>
+<details><summary>现实对照</summary><p><strong>有人在冰原上造“神”，最后造出一片雪。</strong> 这不是神话独有的事。</p>
+<p>更值得记的是那两件事：<strong>最初的天使</strong>为了爱一个人，把造物的知识交了出去；<strong>天使长</strong>带着一群天使要“废黜天上的王位”。他们败了，天钉落下，城没了。而天理的理由写在书里：<strong>凡是想变得太强的东西，都要被钉住。</strong></p>
 <p>可那位继任的冰神，做的事正好相反：他用一把火炉，<strong>想把这个国家变成“不依赖于天理也能独立存续”的地方</strong>。这就是至冬的“慈爱”与别的国度的“神爱”最不一样的地方——<strong>不靠天上的，靠自己烧一把火。</strong></p>
-<p>——也因此，五百年后，那个国家的女皇会把“反抗天理”写成誓言。</p></details>
+<p>——也因此，五百年后，那个国家的女皇会把“反抗天理”写成誓言。</p></details><p style='margin-top:2rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.9rem'><a href='index.html'>← 全部篇目</a> · <a href='p008.html'>← 沙漠书（黄金梦乡 / 旧语新知 / 比勒琪丝的哀歌 / 善恶的赫瓦雷纳）</a></p>
 <div class="foot">提瓦特志 · 夜话</div>
 </div>
 <button id="upd">有新内容，点我刷新</button>
@@ -361,7 +404,8 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 (function(){
   var base = null;
   function poll(){
-    fetch('/version',{cache:'no-store'}).then(function(r){return r.text()}).then(function(v){
+    if(document.visibilityState && document.visibilityState !== 'visible') return;
+    fetch('version.txt',{cache:'no-store'}).then(function(r){return r.text()}).then(function(v){
       v = (v||'').trim();
       if(!v) return;
       if(base === null){ base = v; return; }   // 首次只记基线，不弹
@@ -373,6 +417,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
   }
   setTimeout(poll, 1500);
   setInterval(poll, 20000);
+  document.addEventListener('visibilitychange', function(){ if(!document.hidden) poll(); });
   var b = document.getElementById('upd');
   if(b){ b.onclick = function(){ location.reload(); }; }
 })();
