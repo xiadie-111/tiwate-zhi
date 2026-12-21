@@ -4,6 +4,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#1f4e79">
 <title>沙漠书（黄金梦乡 / 旧语新知 / 比勒琪丝的哀歌 / 善恶的赫瓦雷纳）</title>
+<script>try{var t=localStorage.getItem('twz_theme');if(t&&t!=='auto')document.documentElement.setAttribute('data-theme',t);var f=localStorage.getItem('twz_fs');if(f)document.documentElement.setAttribute('data-fs',f);}catch(e){}</script>
 <style>
 :root{--fg:#222;--muted:#6b7280;--bg:#fbfaf7;--card:#fff;--line:#e6e2da;--accent:#1f4e79;--quote:#f2f4f8}
 @media (prefers-color-scheme:dark){
@@ -48,18 +49,45 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 #upd{position:fixed;left:50%;transform:translateX(-50%);bottom:1rem;background:var(--accent);color:#fff;
  border:0;border-radius:999px;padding:.6rem 1.1rem;font-size:.9rem;box-shadow:0 6px 20px rgba(0,0,0,.2);display:none;z-index:99}
 @media (prefers-color-scheme:dark){.chip.on,#upd{color:#0b1220}}
+.daydate{color:var(--muted);font-size:.8rem;margin:.3rem 0 0}
+.day-actions{margin:.8rem 0 1.6rem}
+.related{margin:.6rem 0;font-size:.85rem;color:var(--muted)}
+.related .rk{font-weight:700;color:var(--accent)}
+.btn{display:inline-block;font-size:.88rem;line-height:1.4;padding:.5rem .9rem;border-radius:999px;border:1px solid var(--accent);background:transparent;color:var(--accent);cursor:pointer;text-decoration:none}
+.btn:hover{background:var(--accent);color:#fff}
+.done{color:var(--muted);font-size:.85rem;margin-right:.4rem}
+.muted{color:var(--muted)}
+.chip.todo{opacity:.55}
+.chip.read{background:var(--quote);border-color:var(--accent)}
+.tools{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem;padding:.35rem 1.1rem;font-size:.8rem;border-bottom:1px solid var(--line);color:var(--muted)}
+.tools button{font:inherit;padding:.3rem .55rem;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--fg);cursor:pointer}
+.tools .tl{margin-left:.3rem}
+.onlybar{padding:.5rem 1rem;font-size:.85rem;background:var(--quote);border-bottom:1px solid var(--line);text-align:center}
+.only-day section.day{display:none}
+.only-day section.day.show{display:block}
+html[data-fs="s"] body{font-size:15.5px}
+html[data-fs="l"] body{font-size:19px}
+:root[data-theme="dark"]{--fg:#e8e6e1;--muted:#9aa3ad;--bg:#16181c;--card:#1d2026;--line:#2c313a;--accent:#8fb8e0;--quote:#20242b}
+:root[data-theme="light"]{--fg:#222;--muted:#6b7280;--bg:#fbfaf7;--card:#fff;--line:#e6e2da;--accent:#1f4e79;--quote:#f2f4f8}
+:root[data-theme="dark"] .chip.on,:root[data-theme="dark"] #upd{color:#0b1220}
+.card.main{border-color:var(--accent)}
+.card.main .nm a{text-decoration:none}
+.searchbar{margin:.8rem 0 .2rem}
+#q{width:100%;font:inherit;font-size:.95rem;padding:.6rem .8rem;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg)}
+#filters button{font:inherit;cursor:pointer}
 </style>
 </head>
 <body>
 <div class='bar'><a href='index.html'>← 全部篇目</a> · <a href='p007.html'>← 山中好长日</a> · <a href='p009.html'>至冬 →</a></div>
 <div class="wrap">
-<div class='kicker'>须弥卷 · 008</div>
+<div class='tools'><span class='tl'>字号</span><button type='button' data-fs='s'>小</button><button type='button' data-fs='m'>中</button><button type='button' data-fs='l'>大</button><span class='tl'>主题</span><button type='button' data-theme='auto'>跟随系统</button><button type='button' data-theme='light'>纸白</button><button type='button' data-theme='dark'>夜话</button><span class='tl'><button type='button' data-only='1'>只看这一天</button></span></div><div class='kicker'>须弥卷 · 008</div>
 <h1>沙漠书（黄金梦乡 / 旧语新知 / 比勒琪丝的哀歌 / 善恶的赫瓦雷纳）</h1>
-<div class='mt' style='color:var(--muted);font-size:.86rem'>须弥 · 大赤沙海 / 千壑沙地 / 荒石苍漠（3.1–3.6，含 6.6 补全） | 全篇已写完（共 6 天：5 剧情 + 1 收束日）</div>
+<div class='mt' style='color:var(--muted);font-size:.86rem'>须弥 · 大赤沙海 / 千壑沙地 / 荒石苍漠（3.1–3.6，含 6.6 补全） | 全篇已写完（共 6 天：5 剧情 + 1 收束日）<span id='read-stat'></span></div>
 <blockquote><p>区域：须弥 · 大赤沙海 / 千壑沙地 / 荒石苍漠（3.1–3.6；6.6 主线补全） · 建议分 <strong>6 天</strong>读（5 天剧情 + 1 天收束日）· 按人讲，不按任务讲 · 写作日期：2026-11-04（第 1–2 天）· 11-05（第 3 天）· 11-23（第 4–6 天）</p></blockquote>
-<div class='chips'><a class='chip' href='#d1'>第 1 天</a><a class='chip' href='#d2'>第 2 天</a><a class='chip' href='#d3'>第 3 天</a><a class='chip' href='#d4'>第 4 天</a><a class='chip' href='#d5'>第 5 天</a><a class='chip' href='#d6'>第 6 天</a></div>
+<div class='chips'><a class='chip' data-day='1' href='#d1'>第 1 天</a><a class='chip' data-day='2' href='#d2'>第 2 天</a><a class='chip' data-day='3' href='#d3'>第 3 天</a><a class='chip' data-day='4' href='#d4'>第 4 天</a><a class='chip' data-day='5' href='#d5'>第 5 天</a><a class='chip' data-day='6' href='#d6'>第 6 天</a></div>
 <hr>
-<h2 id='d1'>第 1 天：他抱着她的灰，走进沙里</h2>
+<section class='day' data-n='1' id='d1'>
+<h2>第 1 天：他抱着她的灰，走进沙里</h2>
 <h3>为什么讲这一段</h3>
 <p>沙漠这一篇，我不按任务顺序讲，<strong>按人讲</strong>。</p>
 <p>第一个人是赤王。他是这片沙海的起点：三王的盟约、花神的死、天上落下来的那根钉子、阿如和黄金梦乡，都是从这个人身上长出来的。把他说清楚，后面的人才站得住。</p>
@@ -153,7 +181,12 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>这一天讲的是一个人怎么把爱变成一场灾难：他替她讨一笔她从来没让他讨的债，用整片土地做抵押，最后连自己也赔了进去。</p>
 <p>沙漠的第一层就这么厚：<strong>天理罚了天使，天使的后代想讨回来，于是有了三王、有了桥、有了钉子、有了沙。</strong> 后面的所有人——婕德、利露帕尔、那些在沙里活了上千年的人——都站在这层沙上。</p>
 <hr>
-<h2 id='d2'>第 2 天：她杀了养大她的部族</h2>
+<div class='daydate'>写于 2026-11-04</div>
+
+<div class='day-actions' data-day='1'></div>
+</section>
+<section class='day' data-n='2' id='d2'>
+<h2>第 2 天：她杀了养大她的部族</h2>
 <h3>一、沙里的孩子</h3>
 <p>婕德生在沙里。</p>
 <p>她记事早。最早的一件事，是母亲的手——那双手上有墨，洗不干净，指甲缝里是黑的。母亲叫<strong>优菲</strong>，是外来的人，会读一种很老的文字。</p>
@@ -251,7 +284,12 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <hr>
 <blockquote><p><strong>第 3 天预告</strong>：她曾是一个王国最信任的声音。她一句话，毁了一座城；赤王把她劈成七块，装进七只瓶子。而她一直在等一个人来问她：你想不想出去？</p></blockquote>
 <hr>
-<h2 id='d3'>第 3 天：她被切成七块，装进七只瓶子</h2>
+<div class='daydate'>写于 2026-11-04</div>
+
+<div class='day-actions' data-day='2'></div>
+</section>
+<section class='day' data-n='3' id='d3'>
+<h2>第 3 天：她被切成七块，装进七只瓶子</h2>
 <h3>一、睡莲里生出来的东西</h3>
 <p>花神造镇灵的时候，用的是睡莲。</p>
 <p>不是随便一朵。她走过荒地，脚跟磨破，血滴进沙里，沙里长出溪，溪边生出夜一样蓝的睡莲。她坐在莲边，把自己的声音分了一点出去——那点声音落进莲心，莲就开了。</p>
@@ -356,7 +394,12 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <hr>
 <blockquote><p><strong>第 4 天预告</strong>：赤王留下的东西，一直在沙里等着。它叫“阿如”，也叫“黄金梦乡”——一个用知识造出来的世界，门是开着的，进去的人，从来没有回来过。</p></blockquote>
 <hr>
-<h2 id='d4'>第 4 天：守墓的村子，决定不再守了</h2>
+<div class='daydate'>写于 2026-11-05</div>
+
+<div class='day-actions' data-day='3'></div>
+</section>
+<section class='day' data-n='4' id='d4'>
+<h2>第 4 天：守墓的村子，决定不再守了</h2>
 <h3>一、村口</h3>
 <p>阿如村在沙海的边上。</p>
 <p>再往里走，就是赤王陵。村子不大，几十户人家，一口井，几棵椰枣树，墙是沙色的，和沙分不清。商队从这儿过，歇脚、补水、换骆驼，然后往更深的沙里去。</p>
@@ -434,7 +477,12 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>第五天，往沙海北边走。</p>
 <p>那里还有一片沙漠，另一套神话，和一群不肯死的人。</p>
 <hr>
-<h2 id='d5'>第 5 天：一个小东西，想当勇者</h2>
+<div class='daydate'>写于 2026-11-23</div>
+
+<div class='day-actions' data-day='4'></div>
+</section>
+<section class='day' data-n='5' id='d5'>
+<h2>第 5 天：一个小东西，想当勇者</h2>
 <h3>一、北边</h3>
 <p>沙海往北，沙变了颜色。</p>
 <p>不是金黄，是灰的，像烧过。再往里走，地陷下去，陷成一个巨大的坑——<strong>荼泥黑渊</strong>。坑底没有水，只有黑，和黑里透出来的一点青光。</p>
@@ -496,7 +544,12 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>明天是最后一天。</p>
 <p>不讲新的人，把前面五个人的账，一起算一算。</p>
 <hr>
-<h2 id='d6'>第 6 天：这片沙里，到底埋了什么</h2>
+<div class='daydate'>写于 2026-11-23</div>
+
+<div class='day-actions' data-day='5'></div>
+</section>
+<section class='day' data-n='6' id='d6'>
+<h2>第 6 天：这片沙里，到底埋了什么</h2>
 <h3>一、五个人</h3>
 <p>这五天，讲了五个人。</p>
 <p><strong>赤王</strong>：他替花神讨一笔她没让他讨的债，用整片土地做抵押。他造了阿如，造了黄金梦乡，最后发现他要的不是乐园，是三个人再坐回那张桌子。他把命赔了进去。</p>
@@ -527,6 +580,10 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>五个人，一条线，一片沙。</p>
 <p>下次开新篇，我们往北走——去至冬，那也是一个雪的国家，也在等一个人替它把话说完。</p>
 <hr>
+<div class='daydate'>写于 2026-11-23</div>
+
+<div class='day-actions' data-day='6'></div>
+</section>
 <details><summary>考据与出处</summary><ul><li><strong>赤王 = 魔神</strong>：《向导笔记·知识》「一度统治须弥的<strong>魔神</strong>赤王『阿赫玛尔』的陵墓」；别名阿蒙。</li><li><strong>花神 = 天使之后裔</strong>：尼可《旧影重现》「她与我一样，本质都是原初之人所造的天使」；《乐园遗落之花》载天使因护人受罚、失去名讳与形骸（<strong>仙灵即其退化</strong>）。</li><li><strong>花神自述</strong>：《浮槃歌卷》「我是受造于原初的精灵，我是闪烁的虚像，我是创造者眼中流出的一缕微光」。</li><li><strong>三王分工</strong>：《饰金之梦·空之杯》「最初，欢宴属于鲜花与月夜的女主人，权威属于沙海的王，生命属于草木的养主」。</li><li><strong>花神那段引文</strong>（「我将为你守秘……」）：《乐园遗落之花》系列文本，含「<strong>希望一定在碌碌凡人身上</strong>」。</li><li><strong>花神之死两说</strong>：尼可「以自身为桥梁，以绿洲为代价」；图特「窥探天空岛的秘密，因而被愤怒的火焰烧作灰烬」。</li><li><strong>天钉与沙海</strong>：《饰金之梦·理之冠》「最初神柱自高空降下，将草甸林木埋入流漫之砂」；《阿佩普》「巨钉降落在须弥，使须弥变成了沙漠」；永恒绿洲「建筑于太古之时坠落的天钉之上」。</li><li><strong>黄金梦乡</strong>：《向导笔记·知识》「赤王构想中除去了一切限制与枷锁的理想乐园的雏形……统合了诸多灵魂与智慧所拟构出的虚幻空间」；实体保存在<strong>阿如</strong>内部。</li><li><strong>赤王改图纸那五条</strong>：赤王陵内可读物（摘除七之轮转 / 恐惧与哀伤 / 日月与重量 / 规定裁决施恩的原初之理 / 飞禽走兽游鱼与七僧王）。</li><li><strong>赤王结局</strong>：索贝克《幽暗时分》「欺骗草龙王将他一口吞下」；另有「被报应的狂沙埋葬」的传说版。</li><li><strong>婕德线</strong>：哲伯莱勒与萨梅尔共创「图特摩斯」；萨梅尔杀优菲；赤王陵一役萨梅尔「升入阿如」，与哲伯莱勒同归于尽；婕德入塔尼特、成「猎鹰」、清洗八长老；3.4 取利露帕尔、下永恒绿洲；被芭别尔诬为叛徒；反杀芭别尔、塔尼特覆灭。</li><li><strong>婕德那句</strong>：《因为她的罪恶滔天…》「我不再是「塔尼特」这个名字的奴仆，而是「婕德」这个名字的主人了」。</li></ul>
 <ul><li><strong>镇灵 = 花神以睡莲所造、权能为「语言」、花神死后转效忠赤王</strong>：《须弥》页与花神相关文本。</li><li><strong>利露帕尔 = 「镇灵之母」「睡莲之女」、受赤王之命寻找并辅佐凡人之王</strong>：《向导笔记·人物》。</li><li><strong>奥尔玛兹 = 牧羊人，因镇灵之爱成为人中之王</strong>：《居尔城的记忆》利露帕尔原话。</li><li><strong>推翻暴君胡瓦斯特拉、建居尔城、任首任藩王、认赤王为大宗主、索取奴隶建宫阙</strong>：《沙上楼阁史话》（《须弥》页引）。</li><li><strong>「我曾以为奥尔玛兹将为沙漠带来全新的秩序……但他令我失望了」</strong>：《万国诸卷拾遗·须弥》碑文（<strong>说话者未署名</strong>）。</li><li><strong>大宴与蜜糖</strong>：《希鲁伊与希琳的故事》「希琳将蝎毒滴入蜜糖，呈予藩王奥尔玛兹与他的三百名子嗣……只有基斯拉与希琳幸存」。</li><li><strong>「用蜜糖溺死的凶灵」 = 利露帕尔的传说形象</strong>：《流沙如泪的神殿》婕德台词。</li><li><strong>绝罚：神魂分七份，交七位贤者分别藏于不同处</strong>：《元能尖碑》（《须弥》页引）。</li><li><strong>「一万万分之一」的力量</strong>：《魔瓶镇灵·利露帕尔》物品介绍。</li><li><strong>「她已经不在这里了，他骗了我们，骗了我们所有人」「契约取消了。我想…我自由了？」</strong>：《永恒的葱茏之梦》。</li><li><strong>6.6 尾声见柯莱</strong>：《你的往事如一座花园》。</li></ul>
 <ul><li><strong>3.1 黄金梦乡</strong>：博尼法兹委托、纳赫蒂加尔与提尔扎德失踪、舍身步道陷坑、奔奔与赤沙石板、秘仪圣殿、赤王陵、圣显厅三重试炼、萨梅尔「升入阿如」。</li><li><strong>「献上正确祷文的人将获准进入黄金梦乡，但这将是有去无回的旅途」</strong>：《热砂之梦》哲伯莱勒。</li><li><strong>「我必须……把我自己所见的一切都如实记录下来」</strong>：提尔扎德，《热砂之梦》。</li><li><strong>黄金梦乡的定义（构想层／保存在阿如内部／任务名）</strong>：《向导笔记·知识》。</li><li><strong>旧语新知</strong>：索赫尔、卡兰塔里、「二重证据」、渡厄厅与衡准大厅。</li><li><strong>阿如村</strong>：坎蒂丝（「阿如村乃是赤王后裔最后的安歇之所」）、库尔苏姆（「对消失的东西抱有执念，是不切实际的疯狂行为」）、伊萨克。</li><li><strong>3.6 善恶的赫瓦雷纳</strong>：彼时漫天异彩、锋刃林游增记（米希尔）、觉醒的正声（拉沙鲁／四鼓）、如是灵光悉示现（花冠／灵光绝唱／那先朱那叛变）、集·苦·灭（荼诃遗迹重炮）、蒂尔·亚什特的赞歌（荼泥黑渊／万种母树／染境／三枚慈心／祭水之仪）。</li><li><strong>花灵≠镇灵</strong>：花灵为五百年前甘露与西摩格所生；镇灵为花神以睡莲所造。</li><li><strong>6.6 第九、十幕</strong>：世界树被博士以「死」侵入、纳西妲昏迷、学者撤缄默之殿、民众撤阿如村、求阿佩普借绿洲之心、无智镇灵沙暴、利露帕尔平息；教令院改造阿如重启虚空、火神之心、击杀博士、纳西妲烧树七天七夜、阿如接任世界树、七柱出狱（赫里沙夫「将我等从阿如这牢狱中放出的，正是须弥的子民」）。</li><li><strong>尾声</strong>：利露帕尔随尼可见柯莱后心愿了结。</li></ul>
@@ -544,30 +601,168 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <details><summary>现实对照</summary><p>这两天讲的是同一种失败，只是方向相反。</p>
 <p><strong>赤王</strong>是“我替你把世界修好”——他从没问过对方要不要。他把爱变成工程，把工程变成抵押，最后拿整片土地和自己的命去填。</p>
 <p><strong>婕德</strong>是“我只想有个家”——她明知道那个部族杀了她母亲，还是去了；明知道猎鹰是刀，还是当了。因为<strong>“被需要”这件事，比“正确”更让人上瘾</strong>。</p>
-<p>现实里这两种人都不少见：一种用“为你好”替所有人做决定；一种为了留在某个群体里，替它做最脏的事。<strong>他们的共同点是——都以为自己在爱。</strong></p></details><p style='margin-top:2rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.9rem'><a href='index.html'>← 全部篇目</a> · <a href='p007.html'>← 山中好长日</a> · <a href='p009.html'>至冬 →</a></p>
+<p>现实里这两种人都不少见：一种用“为你好”替所有人做决定；一种为了留在某个群体里，替它做最脏的事。<strong>他们的共同点是——都以为自己在爱。</strong></p></details><script>window.__TWZ_STORY__ = {"no": "008", "name": "沙漠书（黄金梦乡 / 旧语新知 / 比勒琪丝的哀歌 / 善恶的赫瓦雷纳）", "written": 6};</script><p style='margin-top:2rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.9rem'><a href='index.html'>← 全部篇目</a> · <a href='p007.html'>← 山中好长日</a> · <a href='p009.html'>至冬 →</a></p>
 <div class="foot">提瓦特志 · 夜话</div>
 </div>
 <button id="upd">有新内容，点我刷新</button>
 <script>
 (function(){
+  var doc = document, root = doc.documentElement;
+  var ls = null;
+  try { ls = window.localStorage; } catch(e) { ls = null; }
+  function lsGet(k){ try { return ls ? ls.getItem(k) : null; } catch(e) { return null; } }
+  function lsSet(k, v){ try { if(ls) ls.setItem(k, v); } catch(e) {} }
+  function loadProg(){ try { return JSON.parse(lsGet('twz_progress') || '{}') || {}; } catch(e) { return {}; } }
+  function saveProg(p){ lsSet('twz_progress', JSON.stringify(p)); }
+  function pad(n){ return (n < 10 ? '0' : '') + n; }
+  function todayStr(){ var d = new Date(); return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()); }
+  var prog = loadProg();
+
+  function setTheme(v){ if(v === 'auto') root.removeAttribute('data-theme'); else root.setAttribute('data-theme', v); lsSet('twz_theme', v); }
+  function setFs(v){ root.setAttribute('data-fs', v); lsSet('twz_fs', v); }
+
+  function daySections(){ return doc.querySelectorAll('section.day'); }
+  function applyOnly(n){
+    var secs = daySections(), found = false;
+    if(!secs.length) return;
+    for(var i = 0; i < secs.length; i++){
+      var ok = secs[i].getAttribute('data-n') === String(n);
+      if(ok) found = true;
+      if(ok) secs[i].classList.add('show'); else secs[i].classList.remove('show');
+    }
+    if(!found) return;
+    doc.body.classList.add('only-day');
+    var bar = doc.getElementById('onlybar');
+    if(!bar){ bar = doc.createElement('div'); bar.id = 'onlybar'; bar.className = 'onlybar'; doc.body.insertBefore(bar, doc.body.firstChild); }
+    var h = '正在只看：第 ' + n + ' 天 · <a href="?">查看整篇</a>';
+    if(doc.getElementById('d' + (n - 1))) h += ' · <a href="?day=' + (n - 1) + '#d' + (n - 1) + '">← 第 ' + (n - 1) + ' 天</a>';
+    if(doc.getElementById('d' + (n + 1))) h += ' · <a href="?day=' + (n + 1) + '#d' + (n + 1) + '">第 ' + (n + 1) + ' 天 →</a>';
+    bar.innerHTML = h;
+  }
+  var qm = /[?&]day=(\d+)/.exec(location.search);
+  if(qm) applyOnly(parseInt(qm[1], 10));
+
+  function paint(){
+    if(!window.__TWZ_STORY__) return;
+    var st = window.__TWZ_STORY__, mine = prog[st.no] || {};
+    var chips = doc.querySelectorAll('.chips .chip[data-day]');
+    for(var i = 0; i < chips.length; i++){
+      var c = chips[i], cn = c.getAttribute('data-day');
+      if(mine[cn]){ c.classList.add('read'); if(c.innerHTML.indexOf('✓') < 0) c.innerHTML += ' ✓'; }
+      else { c.classList.remove('read'); c.innerHTML = c.innerHTML.replace(' ✓', ''); }
+    }
+    var cnt = 0; for(var k in mine) if(mine.hasOwnProperty(k)) cnt++;
+    var rs = doc.getElementById('read-stat');
+    if(rs) rs.textContent = ' · 你已读 ' + cnt + ' / ' + st.written + ' 天';
+    var boxes = doc.querySelectorAll('.day-actions');
+    for(var j = 0; j < boxes.length; j++){
+      var box = boxes[j], n = box.getAttribute('data-day'), done = mine[n];
+      if(done){
+        var nxt = parseInt(n, 10) + 1;
+        var h = '<span class="done">已记录：' + done.slice(5) + ' 读完</span>';
+        if(doc.getElementById('d' + nxt)) h += '<a class="btn" href="#d' + nxt + '">去第 ' + nxt + ' 天 →</a>';
+        else h += '<span class="muted">这是本篇已写完的最后一天。</span>';
+        box.innerHTML = h;
+      } else {
+        box.innerHTML = '<button type="button" class="btn" data-read="' + n + '">读完第 ' + n + ' 天</button>';
+      }
+    }
+  }
+
+  doc.addEventListener('click', function(e){
+    var t = e.target;
+    while(t && t !== doc && !t.getAttribute) t = t.parentNode;
+    if(!t || !t.getAttribute) return;
+    if(t.getAttribute('data-theme')) setTheme(t.getAttribute('data-theme'));
+    if(t.getAttribute('data-fs')) setFs(t.getAttribute('data-fs'));
+    if(t.getAttribute('data-only')){
+      var n = null, mm = /^#d(\d+)$/.exec(location.hash);
+      if(mm) n = mm[1];
+      if(!n){
+        var secs = daySections();
+        for(var i = 0; i < secs.length; i++){
+          var r = secs[i].getBoundingClientRect();
+          if(r.bottom > 90){ n = secs[i].getAttribute('data-n'); break; }
+        }
+      }
+      if(n) location.href = '?day=' + n + '#d' + n;
+      return;
+    }
+    if(t.getAttribute('data-read') && window.__TWZ_STORY__){
+      var st = window.__TWZ_STORY__, mine = prog[st.no] || {}, dn = t.getAttribute('data-read');
+      mine[dn] = todayStr(); prog[st.no] = mine; prog.last = st.no + ':' + dn; saveProg(prog);
+      paint();
+    }
+  });
+  paint();
+
+  if(window.__TWZ_STORIES__){
+    var stories = window.__TWZ_STORIES__;
+    function esc(s){ return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
+    var card = doc.getElementById('continue-card');
+    if(card && prog.last){
+      var pp = String(prog.last).split(':'), cno = pp[0], cn = parseInt(pp[1], 10), cs = null;
+      for(var si = 0; si < stories.length; si++) if(stories[si].no === cno) cs = stories[si];
+      if(cs){
+        var nd = null, dj = cs.days || [];
+        for(var j = 0; j < dj.length; j++) if(dj[j].n === cn + 1) nd = dj[j];
+        var hh = '<div class="no">上次读到</div><div class="nm">《' + esc(cs.name) + '》· 第 ' + cn + ' 天</div>';
+        if(nd) hh += '<div class="mt"><a class="btn" href="' + cs.page + '#d' + nd.n + '">继续读第 ' + nd.n + ' 天 →</a> <a href="' + cs.page + '#d' + cn + '">回到第 ' + cn + ' 天</a></div>';
+        else hh += '<div class="mt">这一篇已读到已写完的最后一天。<a href="index.html">回到目录</a></div>';
+        card.innerHTML = hh;
+      }
+    }
+    var q = doc.getElementById('q'), state = { f: 'all', r: 'all', q: '' };
+    var filters = doc.querySelectorAll('[data-filter]');
+    var rfs = doc.querySelectorAll('[data-region-filter]');
+    function shows(){
+      var cards = doc.querySelectorAll('#cards .card[data-no]'), n = 0;
+      for(var i = 0; i < cards.length; i++){
+        var c = cards[i], show = true;
+        if(state.f !== 'all'){
+          var sno = c.getAttribute('data-no'), sp = prog[sno] || {}, rd = 0;
+          for(var k in sp) if(sp.hasOwnProperty(k)) rd++;
+          var wr = parseInt(c.getAttribute('data-written'), 10) || 0;
+          var pl = parseInt(c.getAttribute('data-plan'), 10) || 0;
+          if(state.f === 'unread' && rd > 0) show = false;
+          if(state.f === 'reading' && !(rd > 0 && (!pl || rd < pl))) show = false;
+          if(state.f === 'done' && !(pl && wr >= pl)) show = false;
+        }
+        if(show && state.r !== 'all' && c.getAttribute('data-region') !== state.r) show = false;
+        if(show && state.q && c.getAttribute('data-text').indexOf(state.q) < 0) show = false;
+        c.style.display = show ? '' : 'none';
+        if(show) n++;
+      }
+      var none = doc.getElementById('no-result');
+      if(none) none.style.display = n ? 'none' : 'block';
+    }
+    if(q) q.addEventListener('input', function(){ state.q = (q.value || '').trim().toLowerCase(); shows(); });
+    for(var fi = 0; fi < filters.length; fi++) filters[fi].addEventListener('click', function(){
+      state.f = this.getAttribute('data-filter');
+      for(var i = 0; i < filters.length; i++) filters[i].classList.toggle('on', filters[i] === this);
+      shows();
+    });
+    for(var ri = 0; ri < rfs.length; ri++) rfs[ri].addEventListener('click', function(){
+      state.r = this.getAttribute('data-region-filter');
+      for(var i = 0; i < rfs.length; i++) rfs[i].classList.toggle('on', rfs[i] === this);
+      shows();
+    });
+  }
+
   var base = null;
   function poll(){
-    if(document.visibilityState && document.visibilityState !== 'visible') return;
-    fetch('version.txt',{cache:'no-store'}).then(function(r){return r.text()}).then(function(v){
-      v = (v||'').trim();
-      if(!v) return;
-      if(base === null){ base = v; return; }   // 首次只记基线，不弹
-      if(v !== base){
-        var b = document.getElementById('upd');
-        if(b) b.style.display = 'block';
-      }
+    if(doc.visibilityState && doc.visibilityState !== 'visible') return;
+    fetch('version.txt', {cache: 'no-store'}).then(function(r){ return r.text(); }).then(function(v){
+      v = (v || '').trim(); if(!v) return;
+      if(base === null){ base = v; return; }
+      if(v !== base){ var b = doc.getElementById('upd'); if(b) b.style.display = 'block'; }
     }).catch(function(){});
   }
   setTimeout(poll, 1500);
   setInterval(poll, 20000);
-  document.addEventListener('visibilitychange', function(){ if(!document.hidden) poll(); });
-  var b = document.getElementById('upd');
-  if(b){ b.onclick = function(){ location.reload(); }; }
+  doc.addEventListener('visibilitychange', function(){ if(!doc.hidden) poll(); });
+  var ub = doc.getElementById('upd');
+  if(ub) ub.onclick = function(){ location.reload(); };
 })();
 </script>
 </body></html>
