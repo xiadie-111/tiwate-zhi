@@ -4,6 +4,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#1f4e79">
 <title>提瓦特志 · 夜话</title>
+<script>try{var t=localStorage.getItem('twz_theme');if(t&&t!=='auto')document.documentElement.setAttribute('data-theme',t);var f=localStorage.getItem('twz_fs');if(f)document.documentElement.setAttribute('data-fs',f);}catch(e){}</script>
 <style>
 :root{--fg:#222;--muted:#6b7280;--bg:#fbfaf7;--card:#fff;--line:#e6e2da;--accent:#1f4e79;--quote:#f2f4f8}
 @media (prefers-color-scheme:dark){
@@ -48,6 +49,32 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 #upd{position:fixed;left:50%;transform:translateX(-50%);bottom:1rem;background:var(--accent);color:#fff;
  border:0;border-radius:999px;padding:.6rem 1.1rem;font-size:.9rem;box-shadow:0 6px 20px rgba(0,0,0,.2);display:none;z-index:99}
 @media (prefers-color-scheme:dark){.chip.on,#upd{color:#0b1220}}
+.daydate{color:var(--muted);font-size:.8rem;margin:.3rem 0 0}
+.day-actions{margin:.8rem 0 1.6rem}
+.related{margin:.6rem 0;font-size:.85rem;color:var(--muted)}
+.related .rk{font-weight:700;color:var(--accent)}
+.btn{display:inline-block;font-size:.88rem;line-height:1.4;padding:.5rem .9rem;border-radius:999px;border:1px solid var(--accent);background:transparent;color:var(--accent);cursor:pointer;text-decoration:none}
+.btn:hover{background:var(--accent);color:#fff}
+.done{color:var(--muted);font-size:.85rem;margin-right:.4rem}
+.muted{color:var(--muted)}
+.chip.todo{opacity:.55}
+.chip.read{background:var(--quote);border-color:var(--accent)}
+.tools{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem;padding:.35rem 1.1rem;font-size:.8rem;border-bottom:1px solid var(--line);color:var(--muted)}
+.tools button{font:inherit;padding:.3rem .55rem;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--fg);cursor:pointer}
+.tools .tl{margin-left:.3rem}
+.onlybar{padding:.5rem 1rem;font-size:.85rem;background:var(--quote);border-bottom:1px solid var(--line);text-align:center}
+.only-day section.day{display:none}
+.only-day section.day.show{display:block}
+html[data-fs="s"] body{font-size:15.5px}
+html[data-fs="l"] body{font-size:19px}
+:root[data-theme="dark"]{--fg:#e8e6e1;--muted:#9aa3ad;--bg:#16181c;--card:#1d2026;--line:#2c313a;--accent:#8fb8e0;--quote:#20242b}
+:root[data-theme="light"]{--fg:#222;--muted:#6b7280;--bg:#fbfaf7;--card:#fff;--line:#e6e2da;--accent:#1f4e79;--quote:#f2f4f8}
+:root[data-theme="dark"] .chip.on,:root[data-theme="dark"] #upd{color:#0b1220}
+.card.main{border-color:var(--accent)}
+.card.main .nm a{text-decoration:none}
+.searchbar{margin:.8rem 0 .2rem}
+#q{width:100%;font:inherit;font-size:.95rem;padding:.6rem .8rem;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg)}
+#filters button{font:inherit;cursor:pointer}
 </style>
 </head>
 <body>
@@ -55,40 +82,186 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <div class="wrap">
 <h1>提瓦特志 · 夜话</h1>
 <p class='mt' style='color:var(--muted)'>共 9 篇 · 已写 38 天 / 计划 45 天 · 按写作顺序排 · 更新于 2026-12-21</p>
-<p><a class='chip' href='提瓦特志-离线全本.html' style='display:inline-block;padding:.45rem .9rem;font-size:.9rem'>📥 下载离线全本（关机也能看）</a></p>
+<div class='card main' id='continue-card'><div class='no'>最新</div><div class='nm'><a href='p009.html#d3'>至冬 · 第 3 天「赫斯珀利德斯之馆的婚礼」</a></div><div class='mt'><a class='btn' href='p009.html#d3'>开始读 →</a></div></div>
+<div class='searchbar'><input id='q' type='search' placeholder='搜篇名 / 地区 / 每天标题…' autocomplete='off'></div>
+<div class='chips' id='filters'><button type='button' class='chip on' data-filter='all'>全部</button><button type='button' class='chip' data-filter='unread'>未读</button><button type='button' class='chip' data-filter='reading'>正在读</button><button type='button' class='chip' data-filter='done'>已完结</button></div>
+<div class='chips'><button type='button' class='chip on' data-region-filter='all'>全部地区</button><button type='button' class='chip' data-region-filter='稻妻'>稻妻</button><button type='button' class='chip' data-region-filter='璃月'>璃月</button><button type='button' class='chip' data-region-filter='须弥'>须弥</button><button type='button' class='chip' data-region-filter='枫丹'>枫丹</button><button type='button' class='chip' data-region-filter='蒙德'>蒙德</button><button type='button' class='chip' data-region-filter='至冬'>至冬</button></div>
+<div id='cards'>
+<a class='card' data-no='001' data-region='稻妻' data-written='2' data-plan='2' data-text='法厄同们全跳舞 法厄同们全跳舞 稻妻 · 渊下宫（2.4–2.5 版本） 稻妻 一个国家掉进了地底 那条把整个民族背出黑暗的蛇' href='p001.html'><div class='no'>第 001 篇 · 稻妻</div><div class='nm'>法厄同们全跳舞</div><div class='mt'>稻妻 · 渊下宫（2.4–2.5 版本） · 已完结 · 已写 2 / 2 天</div></a>
+<a class='card' data-no='002' data-region='璃月' data-written='2' data-plan='2' data-text='层岩巨渊 层岩巨渊 璃月 · 层岩巨渊（2.6 版本） 璃月 矿工挖出来的那块「许愿石」 一个走掉了，一个回来了' href='p002.html'><div class='no'>第 002 篇 · 璃月</div><div class='nm'>层岩巨渊</div><div class='mt'>璃月 · 层岩巨渊（2.6 版本） · 已完结 · 已写 2 / 2 天</div></a>
+<a class='card' data-no='003' data-region='须弥' data-written='4' data-plan='4' data-text='森林书 森林书 须弥 · 森林书（3.0 版本） 须弥 一个大人拿孩子当饵，另一个大人拿命去救 一本空白的书，要过三道关 把记忆一块一块打出去 森林记住了，人忘了' href='p003.html'><div class='no'>第 003 篇 · 须弥</div><div class='nm'>森林书</div><div class='mt'>须弥 · 森林书（3.0 版本） · 已完结 · 已写 4 / 4 天</div></a>
+<a class='card' data-no='004' data-region='枫丹' data-written='6' data-plan='6' data-text='水仙十字 水仙十字 枫丹 · 水仙十字（4.0–4.2 版本） 枫丹 两场仗，一群孤儿 四个天才，和一个治不好的朋友 他算出了世界的结局，然后决定不接受 厄里那斯，和那一代人的账 公主困在高塔里，而公主是一个梦 我愿意原谅你' href='p004.html'><div class='no'>第 004 篇 · 枫丹</div><div class='nm'>水仙十字</div><div class='mt'>枫丹 · 水仙十字（4.0–4.2 版本） · 已完结 · 已写 6 / 6 天</div></a>
+<a class='card' data-no='005' data-region='稻妻' data-written='5' data-plan='5' data-text='鹤观（雾海纪行） 鹤观（雾海纪行） 稻妻 · 鹤观（2.2 版本） 稻妻 一场误读，变成了一条规矩 一个孩子给神取了名字 这座岛在过同一场祭典 九个走不掉的鬼 把歌唱给那只鸟听' href='p005.html'><div class='no'>第 005 篇 · 稻妻</div><div class='nm'>鹤观（雾海纪行）</div><div class='mt'>稻妻 · 鹤观（2.2 版本） · 已完结 · 已写 5 / 5 天</div></a>
+<a class='card' data-no='006' data-region='稻妻' data-written='5' data-plan='5' data-text='神樱大祓 神樱大祓 稻妻 · 鸣神岛（2.0 版本） 稻妻 一棵树替整片土地生病 一头白狐，留在岛上没走 第一处结界，在一个村子的井底 那个被骗的人，等了五百年 主祭也是祭品' href='p006.html'><div class='no'>第 006 篇 · 稻妻</div><div class='nm'>神樱大祓</div><div class='mt'>稻妻 · 鸣神岛（2.0 版本） · 已完结 · 已写 5 / 5 天</div></a>
+<a class='card' data-no='007' data-region='蒙德' data-written='5' data-plan='5' data-text='山中好长日 山中好长日 蒙德 · 风息山 / 空之神殿（月之六） 蒙德 一个来上坟的人，被带上了天 书、沙、画 所谓天堂 审判 这座殿到底在保存什么' href='p007.html'><div class='no'>第 007 篇 · 蒙德</div><div class='nm'>山中好长日</div><div class='mt'>蒙德 · 风息山 / 空之神殿（月之六） · 已完结 · 已写 5 / 5 天</div></a>
+<a class='card' data-no='008' data-region='须弥' data-written='6' data-plan='6' data-text='沙漠书（黄金梦乡 / 旧语新知 / 比勒琪丝的哀歌 / 善恶的赫瓦雷纳） 沙漠书（黄金梦乡 / 旧语新知 / 比勒琪丝的哀歌 / 善恶的赫瓦雷纳） 须弥 · 大赤沙海 / 千壑沙地 / 荒石苍漠（3.1–3.6，含 6.6 补全） 须弥 他抱着她的灰，走进沙里 她杀了养大她的部族 她被切成七块，装进七只瓶子 守墓的村子，决定不再守了 一个小东西，想当勇者 这片沙里，到底埋了什么' href='p008.html'><div class='no'>第 008 篇 · 须弥</div><div class='nm'>沙漠书（黄金梦乡 / 旧语新知 / 比勒琪丝的哀歌 / 善恶的赫瓦雷纳）</div><div class='mt'>须弥 · 大赤沙海 / 千壑沙地 / 荒石苍漠（3.1–3.6，含 6.6 补全） · 已完结 · 已写 6 / 6 天</div></a>
+<a class='card' data-no='009' data-region='至冬' data-written='3' data-plan='10' data-text='至冬 至冬 至冬 · 至冬堡 / 白冕宫 / 新基捷城 / 如翼之峰（7.0–7.3） 至冬 雪国之前 冰霜里诞生的精灵 赫斯珀利德斯之馆的婚礼' href='p009.html'><div class='no'>第 009 篇 · 至冬</div><div class='nm'>至冬</div><div class='mt'>至冬 · 至冬堡 / 白冕宫 / 新基捷城 / 如翼之峰（7.0–7.3） · 连载中 · 已写 3 / 10 天</div></a>
+</div>
+<p id='no-result' style='display:none;color:var(--muted)'>没有匹配的篇目。</p>
 <hr>
-<a class='card' href='p001.html'><div class='no'>第 001 篇 · 稻妻</div><div class='nm'>法厄同们全跳舞</div><div class='mt'>稻妻 · 渊下宫（2.4–2.5 版本） · 已完结 · 已写 2 / 2 天</div></a>
-<a class='card' href='p002.html'><div class='no'>第 002 篇 · 璃月</div><div class='nm'>层岩巨渊</div><div class='mt'>璃月 · 层岩巨渊（2.6 版本） · 已完结 · 已写 2 / 2 天</div></a>
-<a class='card' href='p003.html'><div class='no'>第 003 篇 · 须弥</div><div class='nm'>森林书</div><div class='mt'>须弥 · 森林书（3.0 版本） · 已完结 · 已写 4 / 4 天</div></a>
-<a class='card' href='p004.html'><div class='no'>第 004 篇 · 枫丹</div><div class='nm'>水仙十字</div><div class='mt'>枫丹 · 水仙十字（4.0–4.2 版本） · 已完结 · 已写 6 / 6 天</div></a>
-<a class='card' href='p005.html'><div class='no'>第 005 篇 · 稻妻</div><div class='nm'>鹤观（雾海纪行）</div><div class='mt'>稻妻 · 鹤观（2.2 版本） · 已完结 · 已写 5 / 5 天</div></a>
-<a class='card' href='p006.html'><div class='no'>第 006 篇 · 稻妻</div><div class='nm'>神樱大祓</div><div class='mt'>稻妻 · 鸣神岛（2.0 版本） · 已完结 · 已写 5 / 5 天</div></a>
-<a class='card' href='p007.html'><div class='no'>第 007 篇 · 蒙德</div><div class='nm'>山中好长日</div><div class='mt'>蒙德 · 风息山 / 空之神殿（月之六） · 已完结 · 已写 5 / 5 天</div></a>
-<a class='card' href='p008.html'><div class='no'>第 008 篇 · 须弥</div><div class='nm'>沙漠书（黄金梦乡 / 旧语新知 / 比勒琪丝的哀歌 / 善恶的赫瓦雷纳）</div><div class='mt'>须弥 · 大赤沙海 / 千壑沙地 / 荒石苍漠（3.1–3.6，含 6.6 补全） · 已完结 · 已写 6 / 6 天</div></a>
-<a class='card' href='p009.html'><div class='no'>第 009 篇 · 至冬</div><div class='nm'>至冬</div><div class='mt'>至冬 · 至冬堡 / 白冕宫 / 新基捷城 / 如翼之峰（7.0–7.3） · 连载中 · 已写 3 / 10 天</div></a>
+<p><a class='chip' href='提瓦特志-离线全本.html' >📥 下载离线全本（关机也能看）</a></p>
+<script>window.__TWZ_STORIES__ = [{"no": "001", "name": "法厄同们全跳舞", "page": "p001.html", "region": "稻妻", "area": "稻妻 · 渊下宫（2.4–2.5 版本）", "plan": 2, "written": 2, "days": [{"n": 1, "t": "一个国家掉进了地底", "d": "2026-10-20"}, {"n": 2, "t": "那条把整个民族背出黑暗的蛇", "d": "2026-10-20"}]}, {"no": "002", "name": "层岩巨渊", "page": "p002.html", "region": "璃月", "area": "璃月 · 层岩巨渊（2.6 版本）", "plan": 2, "written": 2, "days": [{"n": 1, "t": "矿工挖出来的那块「许愿石」", "d": "2026-10-15"}, {"n": 2, "t": "一个走掉了，一个回来了", "d": "2026-10-15"}]}, {"no": "003", "name": "森林书", "page": "p003.html", "region": "须弥", "area": "须弥 · 森林书（3.0 版本）", "plan": 4, "written": 4, "days": [{"n": 1, "t": "一个大人拿孩子当饵，另一个大人拿命去救", "d": "2026-10-17"}, {"n": 2, "t": "一本空白的书，要过三道关", "d": "2026-10-17"}, {"n": 3, "t": "把记忆一块一块打出去", "d": "2026-10-17"}, {"n": 4, "t": "森林记住了，人忘了", "d": "2026-10-17"}]}, {"no": "004", "name": "水仙十字", "page": "p004.html", "region": "枫丹", "area": "枫丹 · 水仙十字（4.0–4.2 版本）", "plan": 6, "written": 6, "days": [{"n": 1, "t": "两场仗，一群孤儿", "d": "2026-10-21"}, {"n": 2, "t": "四个天才，和一个治不好的朋友", "d": "2026-10-22"}, {"n": 3, "t": "他算出了世界的结局，然后决定不接受", "d": "2026-10-23"}, {"n": 4, "t": "厄里那斯，和那一代人的账", "d": "2026-10-23"}, {"n": 5, "t": "公主困在高塔里，而公主是一个梦", "d": "2026-10-24"}, {"n": 6, "t": "我愿意原谅你", "d": "2026-10-24"}]}, {"no": "005", "name": "鹤观（雾海纪行）", "page": "p005.html", "region": "稻妻", "area": "稻妻 · 鹤观（2.2 版本）", "plan": 5, "written": 5, "days": [{"n": 1, "t": "一场误读，变成了一条规矩", "d": "2026-10-25"}, {"n": 2, "t": "一个孩子给神取了名字", "d": "2026-10-26"}, {"n": 3, "t": "这座岛在过同一场祭典", "d": "2026-10-27"}, {"n": 4, "t": "九个走不掉的鬼", "d": "2026-10-28"}, {"n": 5, "t": "把歌唱给那只鸟听", "d": "2026-10-29"}]}, {"no": "006", "name": "神樱大祓", "page": "p006.html", "region": "稻妻", "area": "稻妻 · 鸣神岛（2.0 版本）", "plan": 5, "written": 5, "days": [{"n": 1, "t": "一棵树替整片土地生病", "d": "2026-10-29"}, {"n": 2, "t": "一头白狐，留在岛上没走", "d": "2026-10-30"}, {"n": 3, "t": "第一处结界，在一个村子的井底", "d": "2026-10-30"}, {"n": 4, "t": "那个被骗的人，等了五百年", "d": "2026-10-30"}, {"n": 5, "t": "主祭也是祭品", "d": "2026-10-30"}]}, {"no": "007", "name": "山中好长日", "page": "p007.html", "region": "蒙德", "area": "蒙德 · 风息山 / 空之神殿（月之六）", "plan": 5, "written": 5, "days": [{"n": 1, "t": "一个来上坟的人，被带上了天", "d": "2026-10-30"}, {"n": 2, "t": "书、沙、画", "d": "2026-10-31"}, {"n": 3, "t": "所谓天堂", "d": "2026-11-02"}, {"n": 4, "t": "审判", "d": "2026-11-02"}, {"n": 5, "t": "这座殿到底在保存什么", "d": "2026-11-03"}]}, {"no": "008", "name": "沙漠书（黄金梦乡 / 旧语新知 / 比勒琪丝的哀歌 / 善恶的赫瓦雷纳）", "page": "p008.html", "region": "须弥", "area": "须弥 · 大赤沙海 / 千壑沙地 / 荒石苍漠（3.1–3.6，含 6.6 补全）", "plan": 6, "written": 6, "days": [{"n": 1, "t": "他抱着她的灰，走进沙里", "d": "2026-11-04"}, {"n": 2, "t": "她杀了养大她的部族", "d": "2026-11-04"}, {"n": 3, "t": "她被切成七块，装进七只瓶子", "d": "2026-11-05"}, {"n": 4, "t": "守墓的村子，决定不再守了", "d": "2026-11-23"}, {"n": 5, "t": "一个小东西，想当勇者", "d": "2026-11-23"}, {"n": 6, "t": "这片沙里，到底埋了什么", "d": "2026-11-23"}]}, {"no": "009", "name": "至冬", "page": "p009.html", "region": "至冬", "area": "至冬 · 至冬堡 / 白冕宫 / 新基捷城 / 如翼之峰（7.0–7.3）", "plan": 10, "written": 3, "days": [{"n": 1, "t": "雪国之前", "d": "2026-12-19"}, {"n": 2, "t": "冰霜里诞生的精灵", "d": "2026-12-20"}, {"n": 3, "t": "赫斯珀利德斯之馆的婚礼", "d": "2026-12-21"}]}];</script>
 <div class="foot">提瓦特志 · 夜话</div>
 </div>
 <button id="upd">有新内容，点我刷新</button>
 <script>
 (function(){
+  var doc = document, root = doc.documentElement;
+  var ls = null;
+  try { ls = window.localStorage; } catch(e) { ls = null; }
+  function lsGet(k){ try { return ls ? ls.getItem(k) : null; } catch(e) { return null; } }
+  function lsSet(k, v){ try { if(ls) ls.setItem(k, v); } catch(e) {} }
+  function loadProg(){ try { return JSON.parse(lsGet('twz_progress') || '{}') || {}; } catch(e) { return {}; } }
+  function saveProg(p){ lsSet('twz_progress', JSON.stringify(p)); }
+  function pad(n){ return (n < 10 ? '0' : '') + n; }
+  function todayStr(){ var d = new Date(); return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()); }
+  var prog = loadProg();
+
+  function setTheme(v){ if(v === 'auto') root.removeAttribute('data-theme'); else root.setAttribute('data-theme', v); lsSet('twz_theme', v); }
+  function setFs(v){ root.setAttribute('data-fs', v); lsSet('twz_fs', v); }
+
+  function daySections(){ return doc.querySelectorAll('section.day'); }
+  function applyOnly(n){
+    var secs = daySections(), found = false;
+    if(!secs.length) return;
+    for(var i = 0; i < secs.length; i++){
+      var ok = secs[i].getAttribute('data-n') === String(n);
+      if(ok) found = true;
+      if(ok) secs[i].classList.add('show'); else secs[i].classList.remove('show');
+    }
+    if(!found) return;
+    doc.body.classList.add('only-day');
+    var bar = doc.getElementById('onlybar');
+    if(!bar){ bar = doc.createElement('div'); bar.id = 'onlybar'; bar.className = 'onlybar'; doc.body.insertBefore(bar, doc.body.firstChild); }
+    var h = '正在只看：第 ' + n + ' 天 · <a href="?">查看整篇</a>';
+    if(doc.getElementById('d' + (n - 1))) h += ' · <a href="?day=' + (n - 1) + '#d' + (n - 1) + '">← 第 ' + (n - 1) + ' 天</a>';
+    if(doc.getElementById('d' + (n + 1))) h += ' · <a href="?day=' + (n + 1) + '#d' + (n + 1) + '">第 ' + (n + 1) + ' 天 →</a>';
+    bar.innerHTML = h;
+  }
+  var qm = /[?&]day=(\d+)/.exec(location.search);
+  if(qm) applyOnly(parseInt(qm[1], 10));
+
+  function paint(){
+    if(!window.__TWZ_STORY__) return;
+    var st = window.__TWZ_STORY__, mine = prog[st.no] || {};
+    var chips = doc.querySelectorAll('.chips .chip[data-day]');
+    for(var i = 0; i < chips.length; i++){
+      var c = chips[i], cn = c.getAttribute('data-day');
+      if(mine[cn]){ c.classList.add('read'); if(c.innerHTML.indexOf('✓') < 0) c.innerHTML += ' ✓'; }
+      else { c.classList.remove('read'); c.innerHTML = c.innerHTML.replace(' ✓', ''); }
+    }
+    var cnt = 0; for(var k in mine) if(mine.hasOwnProperty(k)) cnt++;
+    var rs = doc.getElementById('read-stat');
+    if(rs) rs.textContent = ' · 你已读 ' + cnt + ' / ' + st.written + ' 天';
+    var boxes = doc.querySelectorAll('.day-actions');
+    for(var j = 0; j < boxes.length; j++){
+      var box = boxes[j], n = box.getAttribute('data-day'), done = mine[n];
+      if(done){
+        var nxt = parseInt(n, 10) + 1;
+        var h = '<span class="done">已记录：' + done.slice(5) + ' 读完</span>';
+        if(doc.getElementById('d' + nxt)) h += '<a class="btn" href="#d' + nxt + '">去第 ' + nxt + ' 天 →</a>';
+        else h += '<span class="muted">这是本篇已写完的最后一天。</span>';
+        box.innerHTML = h;
+      } else {
+        box.innerHTML = '<button type="button" class="btn" data-read="' + n + '">读完第 ' + n + ' 天</button>';
+      }
+    }
+  }
+
+  doc.addEventListener('click', function(e){
+    var t = e.target;
+    while(t && t !== doc && !t.getAttribute) t = t.parentNode;
+    if(!t || !t.getAttribute) return;
+    if(t.getAttribute('data-theme')) setTheme(t.getAttribute('data-theme'));
+    if(t.getAttribute('data-fs')) setFs(t.getAttribute('data-fs'));
+    if(t.getAttribute('data-only')){
+      var n = null, mm = /^#d(\d+)$/.exec(location.hash);
+      if(mm) n = mm[1];
+      if(!n){
+        var secs = daySections();
+        for(var i = 0; i < secs.length; i++){
+          var r = secs[i].getBoundingClientRect();
+          if(r.bottom > 90){ n = secs[i].getAttribute('data-n'); break; }
+        }
+      }
+      if(n) location.href = '?day=' + n + '#d' + n;
+      return;
+    }
+    if(t.getAttribute('data-read') && window.__TWZ_STORY__){
+      var st = window.__TWZ_STORY__, mine = prog[st.no] || {}, dn = t.getAttribute('data-read');
+      mine[dn] = todayStr(); prog[st.no] = mine; prog.last = st.no + ':' + dn; saveProg(prog);
+      paint();
+    }
+  });
+  paint();
+
+  if(window.__TWZ_STORIES__){
+    var stories = window.__TWZ_STORIES__;
+    function esc(s){ return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
+    var card = doc.getElementById('continue-card');
+    if(card && prog.last){
+      var pp = String(prog.last).split(':'), cno = pp[0], cn = parseInt(pp[1], 10), cs = null;
+      for(var si = 0; si < stories.length; si++) if(stories[si].no === cno) cs = stories[si];
+      if(cs){
+        var nd = null, dj = cs.days || [];
+        for(var j = 0; j < dj.length; j++) if(dj[j].n === cn + 1) nd = dj[j];
+        var hh = '<div class="no">上次读到</div><div class="nm">《' + esc(cs.name) + '》· 第 ' + cn + ' 天</div>';
+        if(nd) hh += '<div class="mt"><a class="btn" href="' + cs.page + '#d' + nd.n + '">继续读第 ' + nd.n + ' 天 →</a> <a href="' + cs.page + '#d' + cn + '">回到第 ' + cn + ' 天</a></div>';
+        else hh += '<div class="mt">这一篇已读到已写完的最后一天。<a href="index.html">回到目录</a></div>';
+        card.innerHTML = hh;
+      }
+    }
+    var q = doc.getElementById('q'), state = { f: 'all', r: 'all', q: '' };
+    var filters = doc.querySelectorAll('[data-filter]');
+    var rfs = doc.querySelectorAll('[data-region-filter]');
+    function shows(){
+      var cards = doc.querySelectorAll('#cards .card[data-no]'), n = 0;
+      for(var i = 0; i < cards.length; i++){
+        var c = cards[i], show = true;
+        if(state.f !== 'all'){
+          var sno = c.getAttribute('data-no'), sp = prog[sno] || {}, rd = 0;
+          for(var k in sp) if(sp.hasOwnProperty(k)) rd++;
+          var wr = parseInt(c.getAttribute('data-written'), 10) || 0;
+          var pl = parseInt(c.getAttribute('data-plan'), 10) || 0;
+          if(state.f === 'unread' && rd > 0) show = false;
+          if(state.f === 'reading' && !(rd > 0 && (!pl || rd < pl))) show = false;
+          if(state.f === 'done' && !(pl && wr >= pl)) show = false;
+        }
+        if(show && state.r !== 'all' && c.getAttribute('data-region') !== state.r) show = false;
+        if(show && state.q && c.getAttribute('data-text').indexOf(state.q) < 0) show = false;
+        c.style.display = show ? '' : 'none';
+        if(show) n++;
+      }
+      var none = doc.getElementById('no-result');
+      if(none) none.style.display = n ? 'none' : 'block';
+    }
+    if(q) q.addEventListener('input', function(){ state.q = (q.value || '').trim().toLowerCase(); shows(); });
+    for(var fi = 0; fi < filters.length; fi++) filters[fi].addEventListener('click', function(){
+      state.f = this.getAttribute('data-filter');
+      for(var i = 0; i < filters.length; i++) filters[i].classList.toggle('on', filters[i] === this);
+      shows();
+    });
+    for(var ri = 0; ri < rfs.length; ri++) rfs[ri].addEventListener('click', function(){
+      state.r = this.getAttribute('data-region-filter');
+      for(var i = 0; i < rfs.length; i++) rfs[i].classList.toggle('on', rfs[i] === this);
+      shows();
+    });
+  }
+
   var base = null;
   function poll(){
-    if(document.visibilityState && document.visibilityState !== 'visible') return;
-    fetch('version.txt',{cache:'no-store'}).then(function(r){return r.text()}).then(function(v){
-      v = (v||'').trim();
-      if(!v) return;
-      if(base === null){ base = v; return; }   // 首次只记基线，不弹
-      if(v !== base){
-        var b = document.getElementById('upd');
-        if(b) b.style.display = 'block';
-      }
+    if(doc.visibilityState && doc.visibilityState !== 'visible') return;
+    fetch('version.txt', {cache: 'no-store'}).then(function(r){ return r.text(); }).then(function(v){
+      v = (v || '').trim(); if(!v) return;
+      if(base === null){ base = v; return; }
+      if(v !== base){ var b = doc.getElementById('upd'); if(b) b.style.display = 'block'; }
     }).catch(function(){});
   }
   setTimeout(poll, 1500);
   setInterval(poll, 20000);
-  document.addEventListener('visibilitychange', function(){ if(!document.hidden) poll(); });
-  var b = document.getElementById('upd');
-  if(b){ b.onclick = function(){ location.reload(); }; }
+  doc.addEventListener('visibilitychange', function(){ if(!doc.hidden) poll(); });
+  var ub = doc.getElementById('upd');
+  if(ub) ub.onclick = function(){ location.reload(); };
 })();
 </script>
 </body></html>
