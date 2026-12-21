@@ -4,6 +4,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#1f4e79">
 <title>水仙十字</title>
+<script>try{var t=localStorage.getItem('twz_theme');if(t&&t!=='auto')document.documentElement.setAttribute('data-theme',t);var f=localStorage.getItem('twz_fs');if(f)document.documentElement.setAttribute('data-fs',f);}catch(e){}</script>
 <style>
 :root{--fg:#222;--muted:#6b7280;--bg:#fbfaf7;--card:#fff;--line:#e6e2da;--accent:#1f4e79;--quote:#f2f4f8}
 @media (prefers-color-scheme:dark){
@@ -48,18 +49,45 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 #upd{position:fixed;left:50%;transform:translateX(-50%);bottom:1rem;background:var(--accent);color:#fff;
  border:0;border-radius:999px;padding:.6rem 1.1rem;font-size:.9rem;box-shadow:0 6px 20px rgba(0,0,0,.2);display:none;z-index:99}
 @media (prefers-color-scheme:dark){.chip.on,#upd{color:#0b1220}}
+.daydate{color:var(--muted);font-size:.8rem;margin:.3rem 0 0}
+.day-actions{margin:.8rem 0 1.6rem}
+.related{margin:.6rem 0;font-size:.85rem;color:var(--muted)}
+.related .rk{font-weight:700;color:var(--accent)}
+.btn{display:inline-block;font-size:.88rem;line-height:1.4;padding:.5rem .9rem;border-radius:999px;border:1px solid var(--accent);background:transparent;color:var(--accent);cursor:pointer;text-decoration:none}
+.btn:hover{background:var(--accent);color:#fff}
+.done{color:var(--muted);font-size:.85rem;margin-right:.4rem}
+.muted{color:var(--muted)}
+.chip.todo{opacity:.55}
+.chip.read{background:var(--quote);border-color:var(--accent)}
+.tools{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem;padding:.35rem 1.1rem;font-size:.8rem;border-bottom:1px solid var(--line);color:var(--muted)}
+.tools button{font:inherit;padding:.3rem .55rem;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--fg);cursor:pointer}
+.tools .tl{margin-left:.3rem}
+.onlybar{padding:.5rem 1rem;font-size:.85rem;background:var(--quote);border-bottom:1px solid var(--line);text-align:center}
+.only-day section.day{display:none}
+.only-day section.day.show{display:block}
+html[data-fs="s"] body{font-size:15.5px}
+html[data-fs="l"] body{font-size:19px}
+:root[data-theme="dark"]{--fg:#e8e6e1;--muted:#9aa3ad;--bg:#16181c;--card:#1d2026;--line:#2c313a;--accent:#8fb8e0;--quote:#20242b}
+:root[data-theme="light"]{--fg:#222;--muted:#6b7280;--bg:#fbfaf7;--card:#fff;--line:#e6e2da;--accent:#1f4e79;--quote:#f2f4f8}
+:root[data-theme="dark"] .chip.on,:root[data-theme="dark"] #upd{color:#0b1220}
+.card.main{border-color:var(--accent)}
+.card.main .nm a{text-decoration:none}
+.searchbar{margin:.8rem 0 .2rem}
+#q{width:100%;font:inherit;font-size:.95rem;padding:.6rem .8rem;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg)}
+#filters button{font:inherit;cursor:pointer}
 </style>
 </head>
 <body>
 <div class='bar'><a href='index.html'>← 全部篇目</a> · <a href='p003.html'>← 森林书</a> · <a href='p005.html'>鹤观（雾海纪行） →</a></div>
 <div class="wrap">
-<div class='kicker'>枫丹卷 · 004</div>
+<div class='tools'><span class='tl'>字号</span><button type='button' data-fs='s'>小</button><button type='button' data-fs='m'>中</button><button type='button' data-fs='l'>大</button><span class='tl'>主题</span><button type='button' data-theme='auto'>跟随系统</button><button type='button' data-theme='light'>纸白</button><button type='button' data-theme='dark'>夜话</button><span class='tl'><button type='button' data-only='1'>只看这一天</button></span></div><div class='kicker'>枫丹卷 · 004</div>
 <h1>水仙十字</h1>
-<div class='mt' style='color:var(--muted);font-size:.86rem'>枫丹 · 水仙十字（4.0–4.2 版本） | 全篇已写完（分 6 天）</div>
+<div class='mt' style='color:var(--muted);font-size:.86rem'>枫丹 · 水仙十字（4.0–4.2 版本） | 全篇已写完（分 6 天）<span id='read-stat'></span></div>
 <blockquote><p>区域：枫丹 · 白淞镇 / 水仙十字院（4.0–4.2 版本） · 建议分 <strong>6 天</strong>读 · 写作日期：2026-10-21（第 1 天）· 10-22（第 2 天）· 10-23（第 3–4 天）· 10-24（第 5–6 天）</p></blockquote>
-<div class='chips'><a class='chip' href='#d1'>第 1 天</a><a class='chip' href='#d2'>第 2 天</a><a class='chip' href='#d3'>第 3 天</a><a class='chip' href='#d4'>第 4 天</a><a class='chip' href='#d5'>第 5 天</a><a class='chip' href='#d6'>第 6 天</a></div>
+<div class='chips'><a class='chip' data-day='1' href='#d1'>第 1 天</a><a class='chip' data-day='2' href='#d2'>第 2 天</a><a class='chip' data-day='3' href='#d3'>第 3 天</a><a class='chip' data-day='4' href='#d4'>第 4 天</a><a class='chip' data-day='5' href='#d5'>第 5 天</a><a class='chip' data-day='6' href='#d6'>第 6 天</a></div>
 <hr>
-<h2 id='d1'>第 1 天：两场仗，一群孤儿</h2>
+<section class='day' data-n='1' id='d1'>
+<h2>第 1 天：两场仗，一群孤儿</h2>
 <h3>为什么讲这一段</h3>
 <p>枫丹的故事里有一群人的起点是一样的：<strong>一所孤儿院。</strong></p>
 <p>后来他们分成了两条完全相反的路——一个人想用机械把世界修好，另一个人想把人溶解了重造。要听懂他们在争什么，得先回到最开始：<strong>他们是怎么变成孤儿的。</strong></p>
@@ -129,7 +157,12 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <h3>这一天的总结</h3>
 <p><strong>水仙十字的第一天，讲的是两个男孩怎么被推进同一扇门：灰河话事人爱德华多·贝克被捕、被救、占了白淞镇，枫丹廷派逐影庭围城；一个记者来回传话没谈成，一个被处死的人临死前把他推进地窖救了他一命；城破之后，白淞镇镇长和灰河话事人都死了，他们各自的儿子——雷内和雅各布——被盖上&quot;犯罪者子嗣&quot;的章，送进了水仙十字院。那所院子建在雷穆利亚的遗址上，管实际事的是海军退役的副院长贝瑟，坐在院长位子上的是一个不会数数、被说&quot;主要作用是象征前代水神的慈爱&quot;的纯水精灵莉利丝。院子里的孩子玩&quot;英雄与恶龙&quot;的游戏：卡尔扮恶龙，德怀特扮英雄。后来那场灾变来了，德怀特下令封院，孩子们被分头领走——只有莉利丝留在遗址上，等一群不会回来的孩子。</strong></p>
 <hr>
-<h2 id='d2'>第 2 天：四个天才，和一个治不好的朋友</h2>
+<div class='daydate'>写于 2026-10-21</div>
+
+<div class='day-actions' data-day='1'></div>
+</section>
+<section class='day' data-n='2' id='d2'>
+<h2>第 2 天：四个天才，和一个治不好的朋友</h2>
 <h3>一、那所学院</h3>
 <p>枫丹有一所<strong>自然哲学学院</strong>。</p>
 <p>&quot;自然哲学&quot;是科学还没叫&quot;科学&quot;时的名字。这所学院里不问出身，只问一件事：<strong>你能算出什么，或者造出什么。</strong></p>
@@ -182,7 +215,12 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <h3>这一天的总结</h3>
 <p><strong>水仙十字的第二天，讲的是四个天才怎么被一场病劈成两半：德怀特当了自然哲学学院院长，把当年院里的孩子又招到一起；阿兰造出了芒荒湮灭能源，雷内算出了自己的世界式，雅各布是三个人里最早被深渊改过的那个，玛丽安是阿兰的妹妹，而卡特是他们的前辈——那个提出&quot;思考机器&quot;设想的人。卡特得了一种没有名字的病，日志从&quot;没有明显的症状&quot;一路写到&quot;我的时间不多了&quot;。四个朋友能想到的最后一条路是深渊：因为两年前雷内用深渊救活过雅各布，那是一次成功。于是他们给卡特做了同样的实验——他自愿的。结果是失败：他没死，也没好，变成了一个只会发出他声音的东西，切掉发声器官还会再长回来。阿兰说了一句&quot;看来已经无可挽回了&quot;，从此两个人走上相反的路：一个要可控，一个要重造。而卡特的记忆，被留了下来。</strong></p>
 <hr>
-<h2 id='d3'>第 3 天：他算出了世界的结局，然后决定不接受</h2>
+<div class='daydate'>写于 2026-10-22</div>
+
+<div class='day-actions' data-day='2'></div>
+</section>
+<section class='day' data-n='3' id='d3'>
+<h2>第 3 天：他算出了世界的结局，然后决定不接受</h2>
 <h3>一、先讲清楚枫丹人是用什么做的</h3>
 <p>这一天的开头得先离开雷内一会儿，讲一件更底层的事——<strong>枫丹人是什么做的。</strong></p>
 <p>原始胎海底下有一颗&quot;心脏&quot;：最早是<strong>水龙王</strong>。后来，前代水神<strong>厄歌莉娅</strong>是天空岛在&quot;原初的大海&quot;里造出来的<strong>另一颗心脏</strong>。</p>
@@ -257,7 +295,12 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <h3>这一天的总结</h3>
 <p><strong>水仙十字的第三天，讲的是一个人怎么把自己算进死局里：枫丹人本来就是&quot;不完全的人类&quot;——厄歌莉娅从胎海偷了力量，用纯水精灵的血管包住海水造出了他们，所以&quot;被胎海溶解&quot;不是诅咒，是构造问题。雷内用坎瑞亚的记录推演世界式，一直推到第二次涨水期的末尾，无论算多少次结果都一样：文明会完蛋，而且之后不会再有新的文明。前人把这叫法图纳，他嫌太粗糙——在他看来，这只是算式里少了一项。他找到的变量是原始胎海之水：不是拦住洪水，是让洪水变成重生，让所有灵魂&quot;永远保存&quot;。为此他要造一把剑，剑要由四样东西铸成——记忆、愿望、灵魂、人格；而剑必须由&quot;完整的人之意志&quot;诞生，所以他要先把自己拆了，割舍人格。第一次溶解失败，雅各布切掉他记忆里失败的那部分，把他从胎海里捞了回来——出来的人说自己叫纳齐森科鲁兹。结社从此有了编制、有了四阶位、有了赞助者，也有明白人退出。而雷内用那把剑和莉利丝，把卡特的记忆放进了一具丘丘人的身体里。</strong></p>
 <hr>
-<h2 id='d4'>第 4 天：厄里那斯，和那一代人的账</h2>
+<div class='daydate'>写于 2026-10-23</div>
+
+<div class='day-actions' data-day='3'></div>
+</section>
+<section class='day' data-n='4' id='d4'>
+<h2>第 4 天：厄里那斯，和那一代人的账</h2>
 <h3>一、一只不想活的巨兽</h3>
 <p><strong>厄里那斯</strong>不是枫丹土生土长的东西。</p>
 <p>它是「<strong>黄金</strong>」的造物，是<strong>杜林</strong>的兄弟——就是那头在蒙德被风龙打下来的毒龙。那场灾变来的时候，它从坎瑞亚那边涌出来，落在了枫丹。</p>
@@ -313,7 +356,12 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <h3>这一天的总结</h3>
 <p><strong>水仙十字的第四天，把那一代人的账结完了：坎瑞亚灾变里爬出来的巨兽厄里那斯落在枫丹，它发现自己的&quot;生&quot;只带来痛苦，索性躺下等死；它躺下之前掀起兽潮，已经退役的副院长贝瑟把墨绿羽饰留给雅各布，重新登上斯彭西安号，白色舰队全灭，她死在水里。几年后逐影庭进到巨兽的尸体里去找结社——玛丽安带着哥哥造的西摩尔，对面是雅各布、莉利丝和卡特皮拉。爆炸把发条机关的碎片扎进巨兽体内，美露莘从此诞生；玛丽安重伤，一息尚存，而莉利丝&quot;不知道发生了什么，她只是抱住了她&quot;。融合之后，遗址上长出了新的纯水精灵玛丽安。清算通告上签着阿兰和那维莱特的名字——一个是他朋友，一个是他同学。后来阿兰建了枫丹科学院、给妹妹修了纪念公园、念着童话书离世；埃马纽艾尔在调查结社时被莉利丝吸收，最后的感觉是&quot;院长的怀抱&quot;；德怀特在日记里写&quot;一起去给贝瑟扫墓&quot;。</strong></p>
 <hr>
-<h2 id='d5'>第 5 天：公主困在高塔里，而公主是一个梦</h2>
+<div class='daydate'>写于 2026-10-23</div>
+
+<div class='day-actions' data-day='4'></div>
+</section>
+<section class='day' data-n='5' id='d5'>
+<h2>第 5 天：公主困在高塔里，而公主是一个梦</h2>
 <h3>一、希望之路上的小家伙</h3>
 <p>枫丹廷有一条路叫&quot;希望之路&quot;。</p>
 <p>旅行者在那儿被一只<strong>小小的纯水精灵</strong>拦住了。她说自己是&quot;<strong>水仙十字冒险团</strong>&quot;的成员，她们的公主被魔龙<strong>纳西索斯</strong>困在高塔里，问旅行者愿不愿意当&quot;骑士&quot;。</p>
@@ -357,7 +405,12 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <h3>这一天的总结</h3>
 <p><strong>水仙十字的第五天，故事从过去切回现在：枫丹廷的&quot;希望之路&quot;上，一只叫安的小纯水精灵拦住旅行者，说自己是&quot;水仙十字冒险团&quot;的成员，公主被魔龙纳西索斯困在高塔，请他当骑士。团里还有小卷心菜、阿尔、雅克、凯特上校和莫里，都是纯水做的动物，一本正经地演这出童话；打赢之后他们把安推为团长。上塔要用「宝物」——一只停摆的怀表；到了塔下，四个团员放弃形体、合成一团水，把旅行者送了上去。塔顶通向水仙十字院的图书室，故事在那里一遍遍重演，旅行者拿到一把能斩断精神与意志的木剑，打倒了纯水形态的&quot;魔龙&quot;。可莉利丝不在塔里，安开始想起不属于自己的记忆，最后被一本童话书吸了进去，落到&quot;真正的安眠处&quot;——那里有茶点、花圃、一只很乖的狗，和一个自称玛丽安的纯水精灵。旅行者点破&quot;这一切只是故事&quot;，她立刻封起玻璃屏障，留下那句&quot;安眠处是我们的坟墓&quot;，然后把两人推出梦境，只对安说：为自己而活。</strong></p>
 <hr>
-<h2 id='d6'>第 6 天：我愿意原谅你</h2>
+<div class='daydate'>写于 2026-10-24</div>
+
+<div class='day-actions' data-day='5'></div>
+</section>
+<section class='day' data-n='6' id='d6'>
+<h2>第 6 天：我愿意原谅你</h2>
 <h3>一、三个人拼出一个答案</h3>
 <p>回到结社，安、西摩尔和<strong>卡特皮拉</strong>坐下来做了一件事：推理。</p>
 <p>拼出来的结论是——<strong>安是莉利丝与玛丽安融合后的意志所做的梦</strong>；而安眠处背后那个&quot;玛丽安&quot;，就是融合后的那个她。</p>
@@ -406,6 +459,10 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <h3>这一篇的总结</h3>
 <p><strong>《水仙十字》六天讲完，其实是一个&quot;造人&quot;的故事，而且是两代人各造了一次：上一代，一个算出了世界末日的天才认为唯一的活路是让所有人溶进水里重生，于是割舍自己的人格、造出一把需要&quot;完整的人之意志&quot;的剑，最后变成了一个不再叫自己名字的东西；他的朋友为了救他切掉了他的记忆，他的妹妹死在巨兽体内，被那个不会数数的纯水精灵抱住、融合，长成了新的玛丽安；清算通告上签着他两个老同学的名字。这一代，是一个由别人的梦变成的小纯水精灵，带着一台哥哥造的机器和一只装着死人记忆的丘丘人，重铸了那把剑，跳进胎海，打败了那位&quot;大师&quot;，然后对他说&quot;我愿意原谅你&quot;——并且在最后，让那个守着坟墓的玛丽安决定&quot;作为自己活下去&quot;。</strong> 两代人都在问同一个问题：<strong>一个人到底是由什么构成的</strong>——是记忆，是身体，是别人眼里的他，还是他自己说了算？故事给的答案是最后那个：<strong>当安说出&quot;否定&quot;、当玛丽安说&quot;作为自己&quot;、当纳齐森科鲁兹到死不肯改回名字——他们都是用&quot;我自己说了算&quot;这四个字，把自己从别人写好的故事里救出来的。</strong> 而那本空白的童话书，最后被一个梦写满了。</p>
 <hr>
+<div class='daydate'>写于 2026-10-24</div>
+
+<div class='day-actions' data-day='6'></div>
+</section>
 <details><summary>考据与出处</summary><ul><li><strong>白淞之围全程</strong>（灰河整肃 → 爱德华多被捕 → 党羽救出 → 占白淞镇 → 挟持执律庭 → 卡尔传话 → 逐影庭介入、埃马纽艾尔指挥）：《万国诸卷拾遗/枫丹》与角色背景（<code>_资料\005-水仙十字\B-*</code>）。</li><li><strong>帕西法尔（比武审判、控方玛尔菲莎）与卡尔被&quot;戏法&quot;推进地窖</strong>：同上。</li><li><strong>两个男孩以&quot;犯罪者子嗣&quot;入院、水仙十字院建在雷穆利亚遗址上</strong>：院页。</li><li><strong>莉利丝三句描述、贝瑟履历、卡尔扮恶龙／德怀特扮英雄、灾变封院、阿兰与玛丽安改姓</strong>：院页与《逐影猎人》五件套。</li><li><strong>自然哲学学院、德怀特&quot;对年轻天才无比重视…&quot;</strong>：院页与观测枢；<strong>芒荒湮灭的定义</strong>：游戏内教程（观测枢 id500149）。</li><li><strong>阿兰的履历、雷内两句笔记（&quot;可控湮灭&quot;&quot;构建新的动力核心&quot;）、卡特日志与实验经过、雅各布在甘露花海被救、决裂台词</strong>：院页／《雷内的调查笔记》／角色背景。</li><li><strong>&quot;不完全的人类&quot;与胎海</strong>（水龙王是心脏、厄歌莉娅是&quot;另一颗心脏&quot;、用纯水精灵的血管包住胎海水、天理预言）：BWIKI 厄歌莉娅与相关文本。</li><li><strong>世界式三句原话与&quot;法图纳&quot;</strong>：《雷内的调查笔记》。</li><li><strong>&quot;我将是最初割舍的对象&quot;&quot;我成为了纳齐森科鲁兹&quot;</strong>：《神秘的书页》其九／其十。</li><li><strong>雅各布&quot;至纯的生命之水…&quot;&quot;所有的灵魂都将永远保存&quot;</strong>：任务对白。</li><li><strong>结社思想四句、四象限、&quot;理性需要四个象限合一&quot;</strong>：《藻海的寻踪》第二处封印（卡特皮拉）。</li><li><strong>四阶位与成员名录（含赛奈妲与那张纸条）</strong>：《万国诸卷拾遗/枫丹》里的《表彰状》全文。</li><li><strong>厄里那斯（&quot;黄金&quot;造物、杜林之兄弟、血是剧毒、放弃抵抗&quot;死&quot;）</strong>：厄里那斯页与相关任务。</li><li><strong>贝瑟重登斯彭西安号、白色舰队全灭、墨绿羽饰</strong>：院页与《逐影猎人》。</li><li><strong>美露莘诞生（机械碎片／深渊力量／纯水精灵三因）、每只带一件&quot;信物&quot;</strong>：美露莘页与厄里那斯页。</li><li><strong>「莉利丝院长不知道发生了什么，她只是抱住了一息尚存的玛丽安」</strong>：《大梦的醒转》（纳齐森科鲁兹）。</li><li><strong>清算（非法组织、旧址封闭、签名）</strong>、<strong>阿兰后半生（科学院、奇械公、纪念公园、隐居、桑多涅、念童话书）</strong>、<strong>埃马纽艾尔被吸收</strong>、<strong>德怀特日记</strong>：《逐影猎人》五件套与院页。</li></ul>
 <ul><li><strong>七幕结构、四象限封印子任务名、成就与外延任务</strong>：观测枢七幕页与 BWIKI 任务页（A-*）。</li><li><strong>安的身份（莉利丝与玛丽安融合意志所做的梦）、「我愿意原谅你」、圣剑重铸与失力</strong>：《藻海的寻踪》《大梦的醒转》《溪舟的尾波》。</li><li><strong>四个团员（小卷心菜／阿尔／雅克／凯特上校／莫里）放弃形体送人上塔、「宝物」是一只停摆的怀表</strong>：《水仙十字大冒险》《公主与冒险团的故事》。</li><li><strong>童话书里的人物、西摩尔仿制品、「安眠处是我们的坟墓」</strong>：《玛丽安的故事》。</li><li><strong>格式塔（自体自身之塔）、密合之约印、雅各布被坠落的时针砸死、玛梅赫与西摩尔的结尾</strong>：《藻海的寻踪》《溪舟的尾波》与角色背景。</li></ul>
 <p><strong>我的推断</strong>：①&quot;盖章&quot;是概括；②&quot;英雄与恶龙&quot;是这一篇的底层剧本，官方没有这句话；③&quot;同一场失败，两种结论&quot;是我对两人路线的概括；④&quot;卡特的记忆住进另一具身体&quot;是说法，不是原文；⑤&quot;她用自己把最后一个孩子留了下来&quot;是抒情，原文只说&quot;抱住&quot;；⑥<strong>清算通告上有阿兰的签名</strong>是原文，但&quot;他亲自参与围剿&quot;只有签名这一项证据，别写过头；⑦&quot;一群水给一个梦办加冕礼&quot;是修辞；⑧&quot;他到死没改回名字&quot;是原文旁白（&quot;他一次也没有把名字变回『雷内』&quot;），但&quot;玛丽安喊的那一声替他改了&quot;是我的读法。</p>
@@ -418,30 +475,168 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p><strong>照护这件事，有时候不需要聪明，只需要不走。</strong></p>
 <p>第二天的对照是另一件事：<strong>一场治不好的病，和几个想救它的年轻人。</strong> 现实里的这类故事，结局常常是&quot;人救回来了，但回来的不是原来那个人&quot;——比这更难受的，是<strong>做决定的人得带着这个结果活一辈子</strong>。阿兰那句话之所以短，是因为长的话说不出口。</p>
 <p>第三、四天的对照是<strong>&quot;签字&quot;</strong>。清算通告上除了审判庭的印章，还有阿兰和那维莱特的名字——一个是他朋友，一个是他同学。现实里也有很多这样的时刻：<strong>不签是不忠，签了是不义</strong>。写史的人只记得那份文件是对的，很少有人去问签字的人那一晚怎么过的。</p>
-<p>最后两天的对照是<strong>&quot;原谅&quot;</strong>。安对纳齐森科鲁兹说的不是&quot;你是对的&quot;，也不是&quot;我理解你&quot;，是&quot;我愿意原谅你&quot;——<strong>原谅里其实藏着一个不认账的部分</strong>：允许你存在，但不承认你做的事是对的。现实里最难的大概就是这个：不是等一句道歉，而是决定要不要给。而更难的另一种，是玛丽安那种——<strong>她得先原谅自己是个&quot;被造出来的东西&quot;，才敢说&quot;作为自己活下去&quot;。</strong></p></details><p style='margin-top:2rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.9rem'><a href='index.html'>← 全部篇目</a> · <a href='p003.html'>← 森林书</a> · <a href='p005.html'>鹤观（雾海纪行） →</a></p>
+<p>最后两天的对照是<strong>&quot;原谅&quot;</strong>。安对纳齐森科鲁兹说的不是&quot;你是对的&quot;，也不是&quot;我理解你&quot;，是&quot;我愿意原谅你&quot;——<strong>原谅里其实藏着一个不认账的部分</strong>：允许你存在，但不承认你做的事是对的。现实里最难的大概就是这个：不是等一句道歉，而是决定要不要给。而更难的另一种，是玛丽安那种——<strong>她得先原谅自己是个&quot;被造出来的东西&quot;，才敢说&quot;作为自己活下去&quot;。</strong></p></details><script>window.__TWZ_STORY__ = {"no": "004", "name": "水仙十字", "written": 6};</script><p style='margin-top:2rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.9rem'><a href='index.html'>← 全部篇目</a> · <a href='p003.html'>← 森林书</a> · <a href='p005.html'>鹤观（雾海纪行） →</a></p>
 <div class="foot">提瓦特志 · 夜话</div>
 </div>
 <button id="upd">有新内容，点我刷新</button>
 <script>
 (function(){
+  var doc = document, root = doc.documentElement;
+  var ls = null;
+  try { ls = window.localStorage; } catch(e) { ls = null; }
+  function lsGet(k){ try { return ls ? ls.getItem(k) : null; } catch(e) { return null; } }
+  function lsSet(k, v){ try { if(ls) ls.setItem(k, v); } catch(e) {} }
+  function loadProg(){ try { return JSON.parse(lsGet('twz_progress') || '{}') || {}; } catch(e) { return {}; } }
+  function saveProg(p){ lsSet('twz_progress', JSON.stringify(p)); }
+  function pad(n){ return (n < 10 ? '0' : '') + n; }
+  function todayStr(){ var d = new Date(); return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()); }
+  var prog = loadProg();
+
+  function setTheme(v){ if(v === 'auto') root.removeAttribute('data-theme'); else root.setAttribute('data-theme', v); lsSet('twz_theme', v); }
+  function setFs(v){ root.setAttribute('data-fs', v); lsSet('twz_fs', v); }
+
+  function daySections(){ return doc.querySelectorAll('section.day'); }
+  function applyOnly(n){
+    var secs = daySections(), found = false;
+    if(!secs.length) return;
+    for(var i = 0; i < secs.length; i++){
+      var ok = secs[i].getAttribute('data-n') === String(n);
+      if(ok) found = true;
+      if(ok) secs[i].classList.add('show'); else secs[i].classList.remove('show');
+    }
+    if(!found) return;
+    doc.body.classList.add('only-day');
+    var bar = doc.getElementById('onlybar');
+    if(!bar){ bar = doc.createElement('div'); bar.id = 'onlybar'; bar.className = 'onlybar'; doc.body.insertBefore(bar, doc.body.firstChild); }
+    var h = '正在只看：第 ' + n + ' 天 · <a href="?">查看整篇</a>';
+    if(doc.getElementById('d' + (n - 1))) h += ' · <a href="?day=' + (n - 1) + '#d' + (n - 1) + '">← 第 ' + (n - 1) + ' 天</a>';
+    if(doc.getElementById('d' + (n + 1))) h += ' · <a href="?day=' + (n + 1) + '#d' + (n + 1) + '">第 ' + (n + 1) + ' 天 →</a>';
+    bar.innerHTML = h;
+  }
+  var qm = /[?&]day=(\d+)/.exec(location.search);
+  if(qm) applyOnly(parseInt(qm[1], 10));
+
+  function paint(){
+    if(!window.__TWZ_STORY__) return;
+    var st = window.__TWZ_STORY__, mine = prog[st.no] || {};
+    var chips = doc.querySelectorAll('.chips .chip[data-day]');
+    for(var i = 0; i < chips.length; i++){
+      var c = chips[i], cn = c.getAttribute('data-day');
+      if(mine[cn]){ c.classList.add('read'); if(c.innerHTML.indexOf('✓') < 0) c.innerHTML += ' ✓'; }
+      else { c.classList.remove('read'); c.innerHTML = c.innerHTML.replace(' ✓', ''); }
+    }
+    var cnt = 0; for(var k in mine) if(mine.hasOwnProperty(k)) cnt++;
+    var rs = doc.getElementById('read-stat');
+    if(rs) rs.textContent = ' · 你已读 ' + cnt + ' / ' + st.written + ' 天';
+    var boxes = doc.querySelectorAll('.day-actions');
+    for(var j = 0; j < boxes.length; j++){
+      var box = boxes[j], n = box.getAttribute('data-day'), done = mine[n];
+      if(done){
+        var nxt = parseInt(n, 10) + 1;
+        var h = '<span class="done">已记录：' + done.slice(5) + ' 读完</span>';
+        if(doc.getElementById('d' + nxt)) h += '<a class="btn" href="#d' + nxt + '">去第 ' + nxt + ' 天 →</a>';
+        else h += '<span class="muted">这是本篇已写完的最后一天。</span>';
+        box.innerHTML = h;
+      } else {
+        box.innerHTML = '<button type="button" class="btn" data-read="' + n + '">读完第 ' + n + ' 天</button>';
+      }
+    }
+  }
+
+  doc.addEventListener('click', function(e){
+    var t = e.target;
+    while(t && t !== doc && !t.getAttribute) t = t.parentNode;
+    if(!t || !t.getAttribute) return;
+    if(t.getAttribute('data-theme')) setTheme(t.getAttribute('data-theme'));
+    if(t.getAttribute('data-fs')) setFs(t.getAttribute('data-fs'));
+    if(t.getAttribute('data-only')){
+      var n = null, mm = /^#d(\d+)$/.exec(location.hash);
+      if(mm) n = mm[1];
+      if(!n){
+        var secs = daySections();
+        for(var i = 0; i < secs.length; i++){
+          var r = secs[i].getBoundingClientRect();
+          if(r.bottom > 90){ n = secs[i].getAttribute('data-n'); break; }
+        }
+      }
+      if(n) location.href = '?day=' + n + '#d' + n;
+      return;
+    }
+    if(t.getAttribute('data-read') && window.__TWZ_STORY__){
+      var st = window.__TWZ_STORY__, mine = prog[st.no] || {}, dn = t.getAttribute('data-read');
+      mine[dn] = todayStr(); prog[st.no] = mine; prog.last = st.no + ':' + dn; saveProg(prog);
+      paint();
+    }
+  });
+  paint();
+
+  if(window.__TWZ_STORIES__){
+    var stories = window.__TWZ_STORIES__;
+    function esc(s){ return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
+    var card = doc.getElementById('continue-card');
+    if(card && prog.last){
+      var pp = String(prog.last).split(':'), cno = pp[0], cn = parseInt(pp[1], 10), cs = null;
+      for(var si = 0; si < stories.length; si++) if(stories[si].no === cno) cs = stories[si];
+      if(cs){
+        var nd = null, dj = cs.days || [];
+        for(var j = 0; j < dj.length; j++) if(dj[j].n === cn + 1) nd = dj[j];
+        var hh = '<div class="no">上次读到</div><div class="nm">《' + esc(cs.name) + '》· 第 ' + cn + ' 天</div>';
+        if(nd) hh += '<div class="mt"><a class="btn" href="' + cs.page + '#d' + nd.n + '">继续读第 ' + nd.n + ' 天 →</a> <a href="' + cs.page + '#d' + cn + '">回到第 ' + cn + ' 天</a></div>';
+        else hh += '<div class="mt">这一篇已读到已写完的最后一天。<a href="index.html">回到目录</a></div>';
+        card.innerHTML = hh;
+      }
+    }
+    var q = doc.getElementById('q'), state = { f: 'all', r: 'all', q: '' };
+    var filters = doc.querySelectorAll('[data-filter]');
+    var rfs = doc.querySelectorAll('[data-region-filter]');
+    function shows(){
+      var cards = doc.querySelectorAll('#cards .card[data-no]'), n = 0;
+      for(var i = 0; i < cards.length; i++){
+        var c = cards[i], show = true;
+        if(state.f !== 'all'){
+          var sno = c.getAttribute('data-no'), sp = prog[sno] || {}, rd = 0;
+          for(var k in sp) if(sp.hasOwnProperty(k)) rd++;
+          var wr = parseInt(c.getAttribute('data-written'), 10) || 0;
+          var pl = parseInt(c.getAttribute('data-plan'), 10) || 0;
+          if(state.f === 'unread' && rd > 0) show = false;
+          if(state.f === 'reading' && !(rd > 0 && (!pl || rd < pl))) show = false;
+          if(state.f === 'done' && !(pl && wr >= pl)) show = false;
+        }
+        if(show && state.r !== 'all' && c.getAttribute('data-region') !== state.r) show = false;
+        if(show && state.q && c.getAttribute('data-text').indexOf(state.q) < 0) show = false;
+        c.style.display = show ? '' : 'none';
+        if(show) n++;
+      }
+      var none = doc.getElementById('no-result');
+      if(none) none.style.display = n ? 'none' : 'block';
+    }
+    if(q) q.addEventListener('input', function(){ state.q = (q.value || '').trim().toLowerCase(); shows(); });
+    for(var fi = 0; fi < filters.length; fi++) filters[fi].addEventListener('click', function(){
+      state.f = this.getAttribute('data-filter');
+      for(var i = 0; i < filters.length; i++) filters[i].classList.toggle('on', filters[i] === this);
+      shows();
+    });
+    for(var ri = 0; ri < rfs.length; ri++) rfs[ri].addEventListener('click', function(){
+      state.r = this.getAttribute('data-region-filter');
+      for(var i = 0; i < rfs.length; i++) rfs[i].classList.toggle('on', rfs[i] === this);
+      shows();
+    });
+  }
+
   var base = null;
   function poll(){
-    if(document.visibilityState && document.visibilityState !== 'visible') return;
-    fetch('version.txt',{cache:'no-store'}).then(function(r){return r.text()}).then(function(v){
-      v = (v||'').trim();
-      if(!v) return;
-      if(base === null){ base = v; return; }   // 首次只记基线，不弹
-      if(v !== base){
-        var b = document.getElementById('upd');
-        if(b) b.style.display = 'block';
-      }
+    if(doc.visibilityState && doc.visibilityState !== 'visible') return;
+    fetch('version.txt', {cache: 'no-store'}).then(function(r){ return r.text(); }).then(function(v){
+      v = (v || '').trim(); if(!v) return;
+      if(base === null){ base = v; return; }
+      if(v !== base){ var b = doc.getElementById('upd'); if(b) b.style.display = 'block'; }
     }).catch(function(){});
   }
   setTimeout(poll, 1500);
   setInterval(poll, 20000);
-  document.addEventListener('visibilitychange', function(){ if(!document.hidden) poll(); });
-  var b = document.getElementById('upd');
-  if(b){ b.onclick = function(){ location.reload(); }; }
+  doc.addEventListener('visibilitychange', function(){ if(!doc.hidden) poll(); });
+  var ub = doc.getElementById('upd');
+  if(ub) ub.onclick = function(){ location.reload(); };
 })();
 </script>
 </body></html>
