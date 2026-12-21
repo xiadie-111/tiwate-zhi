@@ -15,12 +15,13 @@ body{margin:0;background:var(--bg);color:var(--fg);
  font:17px/1.95 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
 a{color:var(--accent)}
 .wrap{max-width:44rem;margin:0 auto;padding:0 1.1rem 4rem}
-.bar{position:sticky;top:0;z-index:9;backdrop-filter:blur(8px);background:color-mix(in srgb,var(--bg) 86%,transparent);
+.bar{position:sticky;top:0;z-index:9;backdrop-filter:blur(8px);background:var(--bg);background:color-mix(in srgb,var(--bg) 86%,transparent);
  border-bottom:1px solid var(--line);padding:.6rem 1.1rem;font-size:.92rem}
 .bar a{text-decoration:none}
 .kicker{color:var(--muted);font-size:.85rem;letter-spacing:.08em}
 h1{font-size:1.5rem;line-height:1.45;margin:1.4rem 0 .5rem;letter-spacing:.01em}
 h2{font-size:1.2rem;margin:2.2rem 0 .7rem;padding-top:.9rem;border-top:1px solid var(--line)}
+h2[id]{scroll-margin-top:4.5rem}
 h3{font-size:1.06rem;margin:1.6rem 0 .5rem;color:var(--accent)}
 h4{font-size:1rem;margin:1.4rem 0 .4rem}
 p{margin:.7rem 0}
@@ -39,17 +40,18 @@ th{background:var(--quote);white-space:nowrap}
 .card .nm{font-size:1.1rem;font-weight:700;margin:.15rem 0 .3rem;color:var(--accent)}
 .card .mt{font-size:.85rem;color:var(--muted)}
 .chips{margin:.6rem 0 1.2rem;display:flex;flex-wrap:wrap;gap:.4rem}
-.chip{font-size:.85rem;border:1px solid var(--line);border-radius:999px;padding:.15rem .65rem;text-decoration:none;color:var(--fg);background:var(--card)}
+.chip{font-size:.85rem;border:1px solid var(--line);border-radius:999px;padding:.45rem .8rem;min-height:2.75rem;display:inline-flex;align-items:center;text-decoration:none;color:var(--fg);background:var(--card)}
 .chip.on{background:var(--accent);color:#fff;border-color:var(--accent)}
 details{border:1px solid var(--line);border-radius:10px;padding:.6rem .9rem;margin:.9rem 0;background:var(--card)}
 summary{cursor:pointer;font-weight:700;color:var(--accent)}
 .foot{color:var(--muted);font-size:.8rem;margin-top:3rem;border-top:1px solid var(--line);padding-top:1rem}
 #upd{position:fixed;left:50%;transform:translateX(-50%);bottom:1rem;background:var(--accent);color:#fff;
  border:0;border-radius:999px;padding:.6rem 1.1rem;font-size:.9rem;box-shadow:0 6px 20px rgba(0,0,0,.2);display:none;z-index:99}
+@media (prefers-color-scheme:dark){.chip.on,#upd{color:#0b1220}}
 </style>
 </head>
 <body>
-<div class='bar'><a href='index.html'>← 全部篇目</a></div>
+<div class='bar'><a href='index.html'>← 全部篇目</a> · <a href='p004.html'>← 水仙十字</a> · <a href='p006.html'>神樱大祓 →</a></div>
 <div class="wrap">
 <div class='kicker'>稻妻卷 · 005</div>
 <h1>鹤观（雾海纪行）</h1>
@@ -71,6 +73,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>外人不许上岛，也不是有人拦——<strong>是雾不接纳。</strong></p>
 <blockquote><p>不被迷雾接纳的外人会迷失…最终被遣走。</p></blockquote>
 <p>岛民自己也不敢出去。他们相信雾外面是黑暗、是寂海，<strong>离开雾，灵魂会迷失</strong>。再加上稻妻锁国，这座岛几乎就没有航线。</p>
+<p><strong>一座岛，把雾当成了城墙，把雾外面当成了地狱。</strong></p>
 <hr>
 <h3>二、雾是从天上掉下来的</h3>
 <p>关键在这里：<strong>雾不是一直有的。</strong></p>
@@ -80,9 +83,12 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>岛上没人知道那是什么。官方也只写&quot;奇怪的物体&quot;——网上流传的&quot;那是寒天之钉&quot;，是玩家的推断，不是原文。</p>
 <p>于是岛民做了人类最常做的那件事：<strong>给看不懂的东西找一个能看懂的解释。</strong></p>
 <p>雾里住着雷鸟。雷鸟能驱散雾。所以——<strong>雾是雷鸟布下的结界，是它在保护我们。</strong></p>
+<p><strong>这是第一次误读。</strong> 而且这一次误读，是善意的：他们没有把雾当成惩罚，而是当成了庇护。</p>
 <hr>
 <h3>三、先有岛，后有鸟</h3>
 <p>在讲那只鸟之前，得先把时间顺序摆正。</p>
+<p><strong>知比山上有六幅壁画。</strong> 画的是日月星辰和各种符号。</p>
+<p><strong>没有雷鸟。</strong></p>
 <p>这说明一件事：<strong>在雷鸟来之前，这座岛已经有文明了。</strong> 他们会用<strong>石根文字</strong>，会做<strong>木簧笛</strong>（据说原型是雷鸟的羽毛），会在<strong>栖木</strong>前供奉。</p>
 <p>也就是说，鹤观不是&quot;因为雷鸟才有的岛&quot;。<strong>它是一座早就有人住的岛，后来来了一只鸟。</strong></p>
 <hr>
@@ -92,6 +98,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <blockquote><p>雷鸟终究是<strong>魔物</strong>，人的崇拜于之有若敝屣。</p></blockquote>
 <p>&quot;敝屣&quot;就是破鞋。<strong>它根本没把这份崇拜当回事。</strong></p>
 <p>它不是魔神，也不是谁的眷属——文本从头到尾只叫它&quot;雷鸟&quot;&quot;雷之魔鸟&quot;&quot;雷电之鸢&quot;。它为什么落在这座岛上，官方没有写。</p>
+<p><strong>岛民给它磕头，它可能只听见了海的声音。</strong></p>
 <hr>
 <h3>五、规矩是怎么长出来的</h3>
 <p>鹤观的权力结构很简单：<strong>萨满—祭司</strong>。这个位置<strong>世袭</strong>，而且只有他们一脉掌握<strong>石根文字</strong>。</p>
@@ -102,23 +109,28 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <blockquote><p>在新一年来临的祭典上，萨满以无辜者的鲜血唤来了雷之魔鸟…<strong>如往年一样</strong>鸣叫着诵出神谕。</p></blockquote>
 <p>&quot;<strong>如往年一样</strong>&quot;——这五个字最要命。它说明这不是哪一年的意外，这是<strong>惯例</strong>。每年&quot;新一年来临的祭典&quot;，都要有一个人被推上去。</p>
 <p>而另一边呢？</p>
+<p><strong>雷鸟从来没有领过情。</strong> 它年年被血唤醒，年年不屑一顾。</p>
+<p><strong>一边在献人，一边在嫌烦。两边做的事，从头到尾没有对上过。</strong></p>
 <hr>
 <h3>六、这套规矩的本质</h3>
 <p>还有一层更冷的真相：<strong>栖木前的供奉，其实根本不是献祭。</strong></p>
 <p>用羽毛净化异物——那才是栖木真正的作用。<strong>是仪式，不是交易。</strong></p>
 <p>也就是说，这座岛上其实有两套东西：</p>
 <div class='tw'><table><thead><tr><th>一套是&quot;技术&quot;</th><th>一套是&quot;解释&quot;</th></tr></thead><tbody><tr><td>用羽毛净化异物</td><td>&quot;神要我们的东西&quot;</td></tr><tr><td>栖木、木簧笛、石根文字</td><td>&quot;血祭能换来护佑&quot;</td></tr><tr><td>真的有用</td><td>全是误读</td></tr></tbody></table></div>
+<p><strong>技术是真的，解释是编的。而编出来的那套，管着所有人的命。</strong></p>
 <hr>
 <h3>七、串世界观：这一段补上了哪几块砖</h3>
 <div class='tw'><table><thead><tr><th>锚点</th><th>为什么重要</th></tr></thead><tbody><tr><td><strong>雾不是神迹，是一次&quot;天气事故&quot;</strong></td><td>天上掉东西 → 雾涌出；雷鸟只是能驱雾，不是造雾的</td></tr><tr><td><strong>岛上有比雷鸟更早的文明</strong></td><td>知比山六幅壁画（日月星辰、无雷鸟）——<strong>先有人，后有神</strong></td></tr><tr><td><strong>信仰可以建立在一次误读上</strong></td><td>&quot;雾是结界&quot;→&quot;它在保护我们&quot;→&quot;它要血&quot;→年年献人</td></tr><tr><td><strong>祭司垄断文字</strong></td><td>石根文字只有祭司一脉会，解释权就是权力</td></tr><tr><td><strong>&quot;如往年一样&quot;</strong></td><td>制度的自我复制：没人记得为什么，只记得&quot;一直这样&quot;</td></tr></tbody></table></div>
 <hr>
 <h3>这一天的总结</h3>
+<p><strong>鹤观的第一天，讲的是那条规矩的来历：这座岛在鸣神岛南面，终年浓雾遮住日月，岛民按雷声计年，外人进不来——不是有人拦，是雾不接纳；岛民自己也不敢出去，他们相信雾外是寂海，离开雾灵魂会迷失。可雾其实不是一直有的：雷鸟的记忆说，先有一些&quot;奇怪的物体&quot;从天上掉下来，其中一块落在这座岛，天空清了一阵，然后雾才涌出来。岛民给了它一个能看懂的解释——雾是雷鸟布下的结界，是庇护。这是第一次误读。而时间顺序摆在这里：知比山有六幅壁画，画的是日月星辰，没有雷鸟，说明雷鸟来之前这岛已经有文明了，会用石根文字、会做木簧笛、会在栖木前供奉。然后来了一只鸟，落在菅名山，被当成守护神；官方对它的定性只有两个字，魔物，&quot;人的崇拜于之有若敝屣&quot;。有了雾、有了鸟、有了&quot;它在保护我们&quot;这个前提，下一步就顺理成章：它保护我们，我们就得给它东西——于是萨满以血祭祈求护佑，&quot;如往年一样&quot;，年年有人被推上去。而雷鸟从来没领过情。更冷的一层是：栖木前的供奉根本不是献祭，用羽毛净化异物才是它真正的作用——技术是真的，解释是编的，而编出来的那套，管着所有人的命。</strong></p>
 <hr>
 <h2 id='d2'>第 2 天：一个孩子给神取了名字</h2>
 <h3>一、逢岳之野</h3>
 <p>鹤观有一座山叫<strong>菅名山</strong>，鸟落在那里。</p>
 <p>山下有一片野地，叫<strong>逢岳之野</strong>。</p>
 <p>那天有个孩子在那儿。他叫<strong>阿瑠</strong>，是祭司家的儿子。他不怕那只鸟。</p>
+<p><strong>整座岛上，只有他不怕。</strong></p>
 <p>别人看见的是&quot;雷之魔鸟&quot;——云会黑，电会落，山会响。他看见的是一只很大的、会停在岩石上的鸟，羽毛上有光。</p>
 <p>他走近了。她没有赶他走。</p>
 <hr>
@@ -127,13 +139,16 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>用的是<strong>石根文字</strong>——只有祭司一脉才会写的字。</p>
 <p>他写下的名字是「<strong>菅名卡帕奇莉</strong>」。</p>
 <p>注音的意思是：<strong>雷霆的大鹫。</strong></p>
+<p><strong>一个孩子，给一座岛的神，起了个名字。</strong></p>
 <p>这件事在别的地方也许不算什么。可在一个&quot;神要什么我们就给什么&quot;的岛上，<strong>给神取名，等于把神拉到了可以说话的距离</strong>——她不再只是天上打雷的东西，她成了一个&quot;你&quot;。</p>
 <hr>
 <h3>三、她要的东西</h3>
 <p>那么她要什么？</p>
+<p><strong>她要的是这个孩子。</strong></p>
 <p>不是他的血，不是他的命——是他的<strong>声音</strong>。</p>
 <p>阿瑠爱唱歌。岛上的人后来记得的，就是这件事：那个孩子在山上唱歌，鸟停在一旁听。</p>
 <p>雷鸟的羽毛，后来成了<strong>木簧笛</strong>的原型。也就是说，这座岛上最神圣的乐器，本来就是<strong>她的东西</strong>——她身上掉下来的一根羽毛，被做成了能吹出声音的样子。</p>
+<p><strong>她给的从来不是庇护，是羽毛；她想要的从来不是供奉，是那首歌。</strong></p>
 <p>（这一点，当时岛上没有一个人知道。）</p>
 <hr>
 <h3>四、大人们的读法</h3>
@@ -150,12 +165,14 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>祭典那天，茂知祭场。</p>
 <p>金杯里有血。血是活人的血——这是&quot;新一年来临的祭典&quot;的规矩，<strong>如往年一样</strong>。</p>
 <p>而那一年的祭品，是祭司的儿子。</p>
+<p><strong>把他推上去的那个人，是他的父亲。</strong></p>
 <p>后来写这件事的人，用的是一句很平静的话：</p>
 <blockquote><p>少年以自己的牺牲为奉献，<strong>自愿</strong>接受骨血分离的摧残。</p></blockquote>
 <p>自愿。这两个字最难受——<strong>他不是被绑上去的，他是自己走上去的。</strong></p>
 <hr>
 <h3>六、她回来的时候</h3>
 <p>雷鸟回来的时候，祭坛上已经没有那个孩子了，只有血。</p>
+<p><strong>她不知道发生了什么。</strong></p>
 <p>那句话后来是这么写的：</p>
 <blockquote><p><strong>雷鸟从未明晓</strong>的事实是，少年以自己的牺牲为奉献……</p></blockquote>
 <p>她只知道一件事：她来听歌，歌没有了，人也没有了。</p>
@@ -163,29 +180,36 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>她<strong>毁掉了这座岛</strong>。</p>
 <p>然后她下了那个诅咒：</p>
 <blockquote><p>直到我再度听见那个「阿瑠」的歌声，这片土地都将遭受永远的劫难。</p></blockquote>
+<p><strong>这是一个&quot;条件式&quot;的诅咒。</strong> 她没有说&quot;永远不原谅&quot;，她说的是&quot;<strong>直到我再听见</strong>&quot;。</p>
+<p><strong>她把解咒的钥匙，留在了那首歌上。</strong></p>
 <hr>
 <h3>七、串世界观：这一段补上了哪几块砖</h3>
 <div class='tw'><table><thead><tr><th>锚点</th><th>为什么重要</th></tr></thead><tbody><tr><td><strong>神与人的关系，可以只是一首歌</strong></td><td>她要的不是祭品，是阿瑠的声音——整场悲剧的根，就在这个错位上</td></tr><tr><td><strong>羽毛是&quot;她的东西&quot;</strong></td><td>木簧笛的原型是雷鸟羽毛——岛上最神圣的器物，本来就是她给的</td></tr><tr><td><strong>&quot;自愿&quot;让悲剧更重</strong></td><td>阿瑠自己走上去的，因为他相信自己在救人</td></tr><tr><td><strong>诅咒是有条件的</strong></td><td>&quot;直到我再度听见那个歌声&quot;——她留了后路，只是没人会唱了</td></tr><tr><td><strong>神也会不知道</strong></td><td>雷鸟从头到尾不知道人祭这回事；&quot;从未明晓&quot;四个字，是这一篇的判词</td></tr></tbody></table></div>
 <hr>
 <h3>这一天的总结</h3>
+<p><strong>鹤观的第二天，讲的是一个孩子和一只鸟：那只鸟落在菅名山，山下逢岳之野有个叫阿瑠的孩子，他是全岛唯一不怕她的人；他用只有祭司才会的石根文字给她取了名字——「菅名卡帕奇莉」，意思是&quot;雷霆的大鹫&quot;。她想要的从来不是血，是这个孩子的声音：他爱唱歌，她停下来听；她身上掉下来的羽毛，后来成了岛上最神圣的乐器木簧笛的原型。可大人们看见的是另一件事——&quot;神亲近这个孩子&quot;，在这套规矩里只有一个解释：&quot;神要他&quot;。于是这个孩子被这套解释选中了，而他自己也信了，他以为&quot;我这样的孩子能令雷电平息&quot;。祭典那天，茂知祭场的金杯里盛着活人的血，被推上去的是祭司的儿子；把他推上去的，是他的父亲。记录这件事的人写的是&quot;少年以自己的牺牲为奉献，自愿接受骨血分离的摧残&quot;——他不是被绑上去的，他是自己走上去的。雷鸟回来时，祭坛上只剩血。她不知道发生了什么——&quot;雷鸟从未明晓&quot;。她毁掉了这座岛，然后下了一个有条件的诅咒：直到我再度听见那个阿瑠的歌声，这片土地都将遭受永远的劫难。她把钥匙留在了那首歌上。</strong></p>
 <hr>
 <h2 id='d3'>第 3 天：这座岛在过同一场祭典</h2>
 <h3>一、岛毁了，可它还在过那一天</h3>
 <p>雷鸟毁掉鹤观之后，这座岛理论上就完了。</p>
+<p><strong>但它没有停。</strong></p>
 <p>墨田后来是这么描述的：</p>
 <blockquote><p>鹤观已经毁灭了，但其中的人与时间，却在以<strong>异常的速度回放</strong>，就像&quot;幽灵&quot;一样。</p></blockquote>
 <p>阿釜说得更直白：</p>
 <blockquote><p>是鹤观<strong>最后一次祭典</strong>，但是时间的流逝是错误的…然后，再次循环。</p></blockquote>
 <p>也就是说：这座岛被卡在了<strong>最后那场祭典</strong>上——祭典办完，雷暴落下，一切重置，然后再办一次。</p>
+<p><strong>官方只锁定了&quot;最后一次祭典&quot;这一段，以雷暴为界重置；没有给&quot;几天&quot;这种数字。</strong>（&quot;重复三天&quot;是玩家传的说法，别当设定。）</p>
 <hr>
 <h3>二、重播的人，是&quot;现象&quot;</h3>
 <p>最要紧的一层在这里：岛上的村民，<strong>不是活人，也不是鬼</strong>。</p>
 <p>他们是<strong>&quot;现象的回放&quot;</strong>。</p>
 <p>具体表现是：</p>
 <ul><li>他们<strong>看不见外来者</strong>。旅行者站在他们面前，他们照旧说自己的台词、做自己的事；</li><li>他们说的话、做的事，<strong>永远是同一套</strong>——音上永远在催场，阿久永远崴了脚，牧梨永远在羡慕阿瑠，左世永远想走；</li><li>你打断不了他们，也帮不了他们。<strong>他们不是&quot;人&quot;，是一段被反复播放的录像。</strong></li></ul>
+<p><strong>一场祭典，被按在循环里放了几千年。</strong></p>
 <hr>
 <h3>三、只有一个人记得</h3>
 <p>全岛只有一个人是&quot;清醒&quot;的。</p>
+<p><strong>阿瑠。</strong></p>
 <p>他自己是这么说的：</p>
 <blockquote><p>打雷结束以后，事情又会变回原来那样。<strong>我会重新醒来</strong>，然后所有人又在做一样的事情。</p></blockquote>
 <p>他不是回放，他是<strong>记得的那个人</strong>。</p>
@@ -199,6 +223,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>旅行者在岛上还会遇到另一批存在——<strong>亡魂</strong>。</p>
 <p>它们和&quot;回放&quot;完全是两回事：</p>
 <div class='tw'><table><thead><tr><th></th><th><strong>回放</strong>（村民）</th><th><strong>亡魂</strong></th></tr></thead><tbody><tr><td>看得见旅行者吗</td><td>看不见</td><td><strong>看得见</strong>，还会主动搭话</td></tr><tr><td>知道自己是什么</td><td>不知道，只是在重演</td><td><strong>知道</strong>自己已经死了</td></tr><tr><td>会说话吗</td><td>只有那几句，永远一样</td><td>会聊天、会求你、会开玩笑</td></tr><tr><td>想走吗</td><td>没有&quot;想&quot;这回事</td><td><strong>想走，但走不掉</strong></td></tr><tr><td>谁</td><td>又、左世、牧梨、阿久、音上、古代阿釜</td><td>岻伽、知世、伊部、蛎罗、音乃、木户与木奈、阿部、宇奈</td></tr></tbody></table></div>
+<p><strong>这一层分清楚，鹤观就通了：</strong></p>
 <ul><li><strong>回放</strong>是这座岛的&quot;录像带&quot;；</li><li><strong>亡魂</strong>是<strong>被卡在录像带里的真人</strong>。</li></ul>
 <hr>
 <h3>五、他们为什么走不掉</h3>
@@ -209,57 +234,71 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <blockquote><p>往月亮去的银璨璨的船呀，不是为你预备的哟…</p></blockquote>
 <p>那艘船要去的地方，叫&quot;<strong>月之金屋</strong>&quot;。<strong>船要等人齐了才开。</strong></p>
 <p>所以那些亡魂就在岛上待着，各自守着一件小事：找哥哥的宝藏、点满雷石、找一枚护身符、骗人去挖坟、躲起来等人来找、给奶奶采一朵花……</p>
+<p><strong>每个鬼都有一件没做完的小事。</strong> 做完了，才肯上船。</p>
 <p>（这些事，明天一件一件讲。）</p>
 <hr>
 <h3>六、连外来者的记忆也会被雾冲淡</h3>
 <p>还有一条很狠的设定：<strong>外来者的记忆，会被雾冲淡。</strong></p>
 <p>也就是说，哪怕你上岛看清楚了这一切，离开之后，你也会慢慢忘掉。</p>
 <p>所以这座岛上的真相，一直只靠三样东西传下来：<strong>羽毛</strong>（能看见过去）、<strong>罗尔德的日志</strong>、<strong>阿釜的家族记忆</strong>。</p>
+<p><strong>人记不住的东西，得靠物件记。</strong></p>
 <hr>
 <h3>七、串世界观：这一段补上了哪几块砖</h3>
 <div class='tw'><table><thead><tr><th>锚点</th><th>为什么重要</th></tr></thead><tbody><tr><td><strong>时间可以被&quot;卡住&quot;</strong></td><td>不是回到过去，是某一段被反复播放——鹤观是提瓦特最典型的一例</td></tr><tr><td><strong>&quot;回放&quot;不是鬼</strong></td><td>村民是现象的重演，看不见活人；这跟亡魂是两套东西</td></tr><tr><td><strong>诅咒可以是很具体的惩罚</strong></td><td>&quot;永远的劫难&quot;落地成了&quot;亡魂不得转生&quot;</td></tr><tr><td><strong>只有一个人记得</strong></td><td>阿瑠是全岛唯一的记忆载体——<strong>记忆成了刑具</strong></td></tr><tr><td><strong>记忆会被雾冲淡</strong></td><td>外来者也会忘；所以真相只能靠羽毛、日志、家族传下来</td></tr></tbody></table></div>
 <hr>
 <h3>这一天的总结</h3>
+<p><strong>鹤观的第三天，讲的是这座岛被&quot;卡住&quot;之后的样子：雷鸟毁岛之后，鹤观没有停——墨田说这里的人与时间在以异常的速度&quot;回放&quot;，阿釜说这是&quot;最后一次祭典，但时间的流逝是错误的，然后再次循环&quot;；官方只锁了&quot;最后一次祭典&quot;这一段，用雷暴做重置，没有给&quot;几天&quot;这种数字。岛上的人分两种：一种是村民，他们是&quot;现象的回放&quot;，看不见外来者、永远说着同一套台词、打断不了也帮不了；另一种是亡魂，他们看得见你、知道自己死了、会求你，但走不掉——因为雷鸟那句&quot;永远的劫难&quot;落在地上，就是&quot;亡魂不得转生&quot;。于是岛上多了一个岗位：金色船工，只载亡魂，等人齐了开船去&quot;月之金屋&quot;，而每个鬼都守着一件没做完的小事。全岛只有一个清醒的人——阿瑠，他每次都会重新醒来，记得几千遍同一场祭典，问他几岁，他说&quot;几千吧！具体记不清&quot;，因为他按雷声计年。而外来者的记忆会被雾冲淡，所以真相只能靠羽毛、日志和家族的记忆传下来。</strong></p>
 <hr>
 <h2 id='d4'>第 4 天：九个走不掉的鬼</h2>
 <h3>一、先说一句</h3>
 <p>这一篇最奇怪的一点是：<strong>岛上活人不会跟你说话，鬼才会。</strong></p>
 <p>村民是&quot;回放&quot;，你说什么他们都听不见。反倒是那些亡魂——他们看得见你、认得出你是外人、会走过来求你办事。</p>
+<p><strong>一座岛，死人在招待客人。</strong></p>
 <p>他们有九个（加上船工算十个），每人守着一件小事。</p>
 <hr>
 <h3>二、找东西的四个</h3>
+<p><strong>岻伽</strong>——寻宝的人。</p>
 <p>他要找的是<strong>哥哥的宝藏</strong>。哥哥当年渡海走了，人没回来，只把东西藏在一只海螺里。岻伽找了很多年，找到的时候说的是这句：</p>
 <blockquote><p>我一定会化成点点的光，回来寻找你的…</p></blockquote>
 <p>箱子开了，他也就松了。<strong>他要的不是财宝，是哥哥留给他的那句话。</strong></p>
+<p><strong>伊部</strong>——钓鱼的人。</p>
 <p>他的未婚妻叫<strong>牧梨</strong>，是岛上那个总在羡慕阿瑠的女孩。伊部把她送的<strong>护身符</strong>弄丢了，一直不敢走。</p>
 <p>他就在海边坐着，一遍一遍地钓。<strong>护身符最后真的被他钓回来了。</strong></p>
 <p>他走的时候说：</p>
 <blockquote><p>金的土地，梦的土地…我们会在睡梦中再见。</p></blockquote>
+<p><strong>木户和木奈</strong>——一对双胞胎。</p>
 <p>他们要&quot;雾海外的花&quot;，因为<strong>宇奈婆婆</strong>记性坏了，只记得花好看。两个孩子半夜跑出去摘，回来时口袋是空的——<strong>鹤观有雾，雾外面没有花能带进来。</strong></p>
 <p>他们最后留了一个<strong>香包</strong>，托船工带给婆婆。</p>
+<p><strong>阿部</strong>——守着蘑菇园的人。</p>
 <p>他跟宇奈打过一个赌：岛外一定有别的蘑菇。他守着那片园子等证据。</p>
 <p>后来他看见了<strong>慕风蘑菇</strong>（蒙德来的那种），问了一句很轻的话：</p>
 <blockquote><p>它们也凝结着人的记忆吗…？</p></blockquote>
 <hr>
 <h3>三、等人的两个</h3>
+<p><strong>宇奈</strong>——奶奶。</p>
 <p>她等两个孙子。她的丈夫当年也渡过海，<strong>但&quot;先祖的船拒绝了他&quot;</strong>——所以他没走成，也没回来。</p>
 <p>她一直坐在那儿等，等得连孙子的脸都记不清了。收到香包之后，她说：</p>
 <blockquote><p>银璨璨的柏树林…请你引我去那边吧。</p></blockquote>
+<p><strong>音乃</strong>——捉迷藏的少女。</p>
 <p>她只想有人陪她玩。你陪她躲了<strong>五次</strong>，每找到她一次，她就笑一次。</p>
 <p>最后一次找到她，她说的不是&quot;你输了&quot;，是：</p>
 <blockquote><p>再也不会孤单一个人了，真好呀…</p></blockquote>
 <hr>
 <h3>四、求原谅的一个</h3>
+<p><strong>知世</strong>——最虔诚的那个人。</p>
 <p>他生前是主张&quot;净化&quot;的：谁沾了不干净的东西，就给<strong>三天水与饭食</strong>，然后<strong>流放雾海之外</strong>。他敌视过左世，因为左世想离岛。</p>
 <p>他死后一直在做一件事：<strong>点雷石</strong>。逢岳之野那些雷石，一块一块点亮，想靠这个读到雷鸟的旨意。</p>
 <p>因为他心里有一个问题：</p>
 <blockquote><p>雷鸟大人…<strong>抛弃了我吗</strong>…</p></blockquote>
+<p><strong>一个一辈子替神执行规矩的人，死后最怕的是神不要他了。</strong></p>
 <hr>
 <h3>五、纯粹胡闹的一个</h3>
+<p><strong>蛎罗</strong>——岛上唯一一个笑着走的。</p>
 <p>他老婆<strong>阿雀</strong>已经死了。他编了一整套惨事骗旅行者，让你去挖坟——<strong>挖到一半他才哈哈大笑，说这是恶作剧。</strong></p>
 <p>为什么？因为阿雀生前喜欢看他胡闹。</p>
 <p>他走的时候说的是：</p>
 <blockquote><p>为了完成阿雀的愿望…我做的还不错吧？</p></blockquote>
+<p><strong>九个人里，只有他是玩着走的。</strong></p>
 <hr>
 <h3>六、船工</h3>
 <p>最后是<strong>船工</strong>。</p>
@@ -267,11 +306,13 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>人齐之后，他载着这一船人走，去的地方叫&quot;<strong>月之金屋</strong>&quot;。</p>
 <p>他对活人（也就是你）说过的唯一一句提醒是：</p>
 <blockquote><p>往月亮去的银璨璨的船呀，<strong>不是为你预备的</strong>哟…</p></blockquote>
+<p><strong>船开了。岛上就安静了。</strong></p>
 <hr>
 <h3>七、串世界观：这一段补上了哪几块砖</h3>
 <div class='tw'><table><thead><tr><th>锚点</th><th>为什么重要</th></tr></thead><tbody><tr><td><strong>亡魂卡住的原因不是&quot;怨&quot;，是&quot;没做完&quot;</strong></td><td>九个人没有一个是来报仇的，全都是有一件小事没办完</td></tr><tr><td><strong>&quot;信物&quot;是这个世界的通用语言</strong></td><td>海螺、护身符、香包、花、蘑菇——东西替人记事</td></tr><tr><td><strong>规矩的执行者也会怕</strong></td><td>知世一辈子替神执法，死后只想知道神还要不要他</td></tr><tr><td><strong>死亡在提瓦特不是终点，是&quot;待办&quot;</strong></td><td>船、金屋、渡魂——这是一套完整的死后流程</td></tr><tr><td><strong>有人只是想在走之前再玩一次</strong></td><td>蛎罗是这一篇唯一的笑点，也是最人性的一个</td></tr></tbody></table></div>
 <hr>
 <h3>这一天的总结</h3>
+<p><strong>鹤观的第四天，讲的是岛上九个走不掉的鬼：岻伽找哥哥藏在海螺里的&quot;宝藏&quot;，找到后说&quot;我一定会化成点点的光，回来寻找你的&quot;；伊部把未婚妻牧梨的护身符弄丢了，在海边一遍遍钓，最后真的钓了回来，说&quot;金的土地，梦的土地…我们会在睡梦中再见&quot;；木户和木奈要给记性坏掉的宇奈婆婆采&quot;雾海外的花&quot;，半夜跑出去，口袋永远是空的，只留下一个托船工转交的香包；阿部守着蘑菇园，跟宇奈打赌岛外有别的蘑菇，见到慕风蘑菇时问&quot;它们也凝结着人的记忆吗&quot;；宇奈等两个孙子，等得记不清脸，她的丈夫当年被&quot;先祖的船拒绝&quot;，她说&quot;银璨璨的柏树林…请你引我去那边吧&quot;；音乃只想有人陪她捉迷藏，躲了五次之后说&quot;再也不会孤单一个人了，真好呀&quot;；知世一辈子替神执行&quot;流放&quot;的规矩，死后一块一块点雷石，只想知道&quot;雷鸟大人…抛弃了我吗&quot;；蛎罗编惨事骗人挖坟，只为逗人一笑，因为阿雀生前爱看他胡闹，他笑着走，说&quot;为了完成阿雀的愿望…我做的还不错吧&quot;。最后是金色的船工，等人齐了，载着这一船人往&quot;月之金屋&quot;去——他说&quot;往月亮去的银璨璨的船呀，不是为你预备的哟&quot;。船开了，岛上安静了。</strong></p>
 <hr>
 <h2 id='d5'>第 5 天：把歌唱给那只鸟听</h2>
 <h3>一、三根羽毛</h3>
@@ -279,18 +320,24 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>它来自清籁岛<strong>天云峠</strong>那只雷音权现。带在身上，能<strong>看见过去</strong>——把羽毛举起来，眼前就会出现这段地方当年发生过的事。</p>
 <p>旅行者在岛上用了三根。三根羽毛给出三段记忆，其中两段，把整座岛相信了几千年的东西全部推翻了：</p>
 <div class='tw'><table><thead><tr><th>岛民相信的</th><th>羽毛给的答案</th></tr></thead><tbody><tr><td>雾是雷鸟布下的结界</td><td><strong>雾不是她放的</strong>——先有东西从天上掉下来，雾才涌出来</td></tr><tr><td>雷鸟要祭品</td><td><strong>她一直记得那个孩子</strong>——她记得阿瑠</td></tr></tbody></table></div>
+<p><strong>三千年，全岛拜错了。</strong></p>
 <p>而那只鸟，从头到尾没有解释过一次。它只是落在山上，等人唱歌。</p>
 <hr>
 <h3>二、一个外人算的账</h3>
 <p>把这笔账算清的，是一个写小说的外乡人。</p>
+<p><strong>墨田</strong>说的那句话，是整条任务线的判词：</p>
 <blockquote><p>祭司和阿瑠以为雷鸟青睐阿瑠，是想要特别的奉献，<strong>但雷鸟其实只是喜欢阿瑠</strong>。</p></blockquote>
+<p><strong>这座岛几千年的悲剧，一句话就说完了：</strong></p>
 <ul><li>神喜欢一个孩子；</li><li>大人把&quot;喜欢&quot;读成了&quot;要&quot;；</li><li>孩子信了，自己走上去；</li><li>神回来只看见血。</li></ul>
+<p><strong>没有任何一个环节是恶意的。</strong> 每一个环节都是&quot;为了大家好&quot;。</p>
 <hr>
 <h3>三、砸栖木是个笨办法</h3>
 <p>旅行者试过硬来。</p>
 <p>岛上有三处<strong>栖木</strong>，是祭典的关键。旅行者把它们破坏了，想让这场祭典办不成。</p>
 <p>结果更糟：</p>
 <ul><li>天上落下<strong>血色的雷暴</strong>；</li><li><strong>阿瑠发了火</strong>。</li></ul>
+<p><strong>因为循环不是靠破坏能解的。</strong> 你把祭典砸了，雷暴照样落下，第二天一切重来——只是这一次，连那点&quot;仪式&quot;都不剩了。</p>
+<p><strong>硬来，只是让同一个下午更难看一点。</strong></p>
 <hr>
 <h3>四、真正的解法：履约</h3>
 <p>回头去看那句诅咒：</p>
@@ -301,6 +348,8 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <ol><li><strong>羽毛承载着雷鸟的力量</strong>，可以维系阿瑠离开鹤观之后的存在；</li><li>带他去<strong>清籁岛的天云峠</strong>——那是雷鸟最后待过的地方；</li><li>他<strong>唱歌</strong>；</li><li>羽毛送回<strong>菅名山的祭坛</strong>。</li></ol>
 <p>然后，事情就成了：</p>
 <ul><li><strong>栖木复苏</strong>；</li><li><strong>雾散了</strong>；</li><li><strong>循环停了</strong>。</li></ul>
+<p><strong>几千年的劫难，解在一支歌上。</strong></p>
+<p><strong>因为诅咒要的从来不是赔偿，是履约。</strong></p>
 <hr>
 <h3>五、那只鸟的下场</h3>
 <p>雷鸟后来的事，记在稻妻的别处。</p>
@@ -308,28 +357,37 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 <p>它死后留下的东西，叫<strong>雷音权现</strong>——官方的定义是&quot;<strong>异常雷元素生命</strong>&quot;，由<strong>纯粹的悔恨</strong>驱动。菅名山祭坛有一只，天云峠也有一只。</p>
 <p>（这里要小心：<strong>官方没有说雷音权现就是雷鸟本体</strong>，只说它是&quot;由悔恨驱动&quot;的东西。岛上那只和雷鸟有关，是角色的推测。）</p>
 <p>它留下的力量太大，所以后来建了<strong>浅濑神社</strong>压着。清籁岛的雷暴、越石村的废弃、阿釜一家的迁徙——都是这件事的余波。</p>
+<p><strong>一只鸟死了，一座岛还替它疼了几百年。</strong></p>
 <hr>
 <h3>六、留下来的人</h3>
+<p><strong>阿瑠</strong>没有&quot;死&quot;这个说法。</p>
 <p>他说自己留在菅名山&quot;<strong>休息</strong>&quot;，还说<strong>自己有一部分在羽毛里</strong>，请旅行者把羽毛带走——带着他去别的地方。</p>
+<p><strong>他最后做的事，是让一个外乡人把他的歌带出这座岛。</strong></p>
+<p><strong>墨田</strong>封了笔，说要去旅行：</p>
 <blockquote><p>我要生活、学习、旅行、冒险，从中提炼故事。</p></blockquote>
 <p>他邀<strong>阿釜</strong>同行。阿釜是鹤观遗民的后代——他的祖先，当年就是因为献祭了阿瑠才逃出去的。</p>
+<p><strong>冒险家罗尔德</strong>的日志里留着一句：</p>
 <blockquote><p>希望那孩子能收到。</p></blockquote>
 <hr>
 <h3>七、串世界观：这一段补上了哪几块砖</h3>
 <div class='tw'><table><thead><tr><th>锚点</th><th>为什么重要</th></tr></thead><tbody><tr><td><strong>神迹可以被证伪</strong></td><td>羽毛一照，三千年的&quot;结界&quot;变成一次坠物事故</td></tr><tr><td><strong>诅咒是合同，不是情绪</strong></td><td>&quot;直到我再度听见&quot;——条件成立，劫难就解</td></tr><tr><td><strong>解咒靠履约，不靠战斗</strong></td><td>破坏栖木只会引来血色雷暴；唱歌才行</td></tr><tr><td><strong>记忆可以寄存在物件上</strong></td><td>羽毛能看见过去，也能让人&quot;部分地&quot;留在世上</td></tr><tr><td><strong>外人有时比本地人更适合收尾</strong></td><td>墨田算清了账，旅行者带走了歌</td></tr></tbody></table></div>
 <hr>
 <h3>这一篇的总结</h3>
+<p><strong>《鹤观》五天讲完，其实讲的是一个&quot;读错了&quot;的故事：这座岛在鸣神岛南面，终年浓雾遮住日月，岛民按雷声计年，外人进不来，因为他们相信雾是雷鸟布下的保护结界；可雾其实是一次坠物之后才涌出来的，雷鸟只是能驱雾、也懒得管。岛民把这份&quot;不管&quot;读成了庇护，又把庇护读成了&quot;它要我们的东西&quot;，于是萨满—祭司一脉年年以活人献祭，&quot;如往年一样&quot;，而雷鸟从来没领过情。后来岛上来了一个孩子，叫阿瑠，他不怕那只鸟，还用只有祭司才会的石根文字给它取了名字——「菅名卡帕奇莉」，意思是&quot;雷霆的大鹫&quot;；她要的从来不是血，是这个孩子唱歌给她听。可大人们看见&quot;神亲近他&quot;，就认定&quot;神要他&quot;，阿瑠自己也信了，他以为&quot;我这样的孩子能令雷电平息&quot;，于是祭典那天，他父亲亲手把他推上祭坛。雷鸟回来只看见血，它不知道发生了什么——&quot;雷鸟从未明晓&quot;——于是毁掉整座岛，下了一个有条件的诅咒：直到我再度听见那个阿瑠的歌声，这片土地都将遭受永远的劫难。岛从此卡在最后那场祭典里反复重播：村民只是&quot;现象的回放&quot;，看不见外来者；九个亡魂看得见人、走不掉，各自守着一件没做完的小事；只有阿瑠清醒，记得几千遍同一场祭典，问他几岁，他说&quot;几千吧，具体记不清&quot;。最后解开这一切的不是战斗，是履约——旅行者用羽毛把阿瑠带到清籁的天云峠唱歌，羽毛送回菅名山祭坛，栖木复苏、雾散、循环终止。而那只要听歌的鸟，早就在天云峠被雷神斩了，只留下一只由纯粹悔恨驱动的雷音权现。</strong> 这个故事最狠的一处，是它把&quot;信仰&quot;整个掀开给你看：<strong>没有神谕，没有显灵，只有一个人在雾里猜错了意思，然后所有人在这个错上活了几千年。</strong> 真正把这座岛救出来的，不是更强的力量，是<strong>一个外乡人把账算对了，然后按那句诅咒的字面意思，唱了一首歌</strong>。</p>
 <hr>
 <details><summary>考据与出处</summary><ul><li><strong>鹤观的地理、隔绝、以雷声计年、&quot;雾不接纳外人&quot;</strong>：《稻妻·地理》与《要求特别多的作家》对白。</li><li><strong>雾的来历</strong>（&quot;天上落下的奇怪物体&quot;→天空变清→雾涌出）：雷鸟的记忆，《日轮与菅名山》。<strong>&quot;那是寒天之钉&quot;是社区推断，不是原文。</strong></li><li><strong>知比山六幅壁画</strong>（日月星辰、无雷鸟）：《健忘大王历险记》与过场提示。</li><li><strong>雷鸟的定性</strong>（&quot;雷鸟终究是魔物，人的崇拜于之有若敝屣&quot;）：《如雷的盛怒·理之冠》。</li><li><strong>萨满—祭司世袭、掌石根文字</strong>：《如雷的盛怒》与任务对白。</li><li><strong>血祭原文</strong>（&quot;蒙昧的部落…以血祭祈求护佑&quot;&quot;在新一年来临的祭典上，萨满以无辜者的鲜血唤来了雷之魔鸟…如往年一样&quot;）：《如雷的盛怒·生之花》。</li><li><strong>栖木供奉的真实作用（用羽毛净化异物）</strong>：任务文本。</li></ul>
 <ul><li><strong>阿瑠在逢岳之野遇见雷鸟、用石根文字取名「菅名卡帕奇莉」（意为雷霆的大鹫）</strong>：《日轮与菅名山》的羽毛记忆与任务对白。</li><li><strong>雷鸟的羽毛是木簧笛的原型</strong>：任务对白与道具说明。</li><li><strong>「我这样的孩子能令雷电平息」、自愿献祭（少年以自己的牺牲为奉献，自愿接受骨血分离的摧残）、「雷鸟从未明晓」</strong>：《如雷的盛怒·时之沙》。</li><li><strong>雷鸟毁岛与那句条件式诅咒（直到我再度听见那个「阿瑠」的歌声…）</strong>：《雾海与树之祭》《日轮与菅名山》。</li></ul>
 <ul><li><strong>「异常的速度回放」（墨田）、「最后一次祭典…再次循环」（阿釜）、「我会重新醒来」（阿瑠）</strong>：《倾听木簧笛的八音曲》《雾海与树之祭》。</li><li><strong>村民 = 「现象的回放」、看不见外来者</strong>：同上。</li><li><strong>亡魂体系（9 位 + 船工）、「船要等人齐」、「月之金屋」</strong>：《摆渡人》隐藏线。</li><li><strong>外来者记忆被雾冲淡</strong>：《要求特别多的作家》《倾听木簧笛的八音曲》。</li><li><strong>阿瑠按雷声计年、「几千吧！具体记不清」</strong>：《要求特别多的作家》。</li></ul>
 <ul><li><strong>九位亡魂的委托与结局（岻伽／知世／伊部／蛎罗／音乃／木户木奈／阿部／宇奈）、船工与「月之金屋」</strong>：《摆渡人》隐藏线（鹤观第四天后解锁）。</li><li><strong>知世生前的主张（「三天水与饭食，流放雾海之外」）、宇奈丈夫「先祖的船拒绝了他」、木户木奈托船工转交香包</strong>：同上对白。</li></ul>
 <ul><li><strong>「奇特的羽毛」能看见过去、来自天云峠的雷音权现</strong>：道具说明与任务对白。</li><li><strong>破坏栖木引来血色雷暴、阿瑠发火</strong>：《雾海与树之祭》。</li><li><strong>解法：羽毛维系阿瑠离岛 → 清籁天云峠唱歌 → 羽毛回菅名山祭坛 → 栖木复苏、雾散</strong>：《日轮与菅名山》。</li><li><strong>雷神在天云峠斩雷鸟、浅濑神社压制其遗留力量</strong>：过场提示与《稻妻·地理》。</li><li><strong>雷音权现 = 「异常雷元素生命」，由纯粹的悔恨驱动（官方未点名其为雷鸟本体）</strong>：《雷音权现》图鉴。</li><li><strong>阿瑠「留在菅名山休息」「一部分在羽毛里」、墨田封笔去旅行、罗尔德日志「希望那孩子能收到」</strong>：《日轮与菅名山》《健忘大王历险记》。</li></ul>
+<p><strong>我的推断</strong>：①&quot;技术是真的、解释是编的&quot;这张对照表是我整理的，官方没有这样分栏；②&quot;雷鸟只听见了海的声音&quot;是修辞；③&quot;第一次误读/第二次误读&quot;的分层是我的读法。</p>
+<p><strong>查不到 / 有争议</strong>：①雾的成因官方只写&quot;奇怪的物体&quot;，落地的是什么<strong>没有定论</strong>；②雷鸟的级别官方只称&quot;魔物&quot;，<strong>没说是魔神或眷属</strong>；③祭品制度的细节（人选规则、人数）官方未写，只写&quot;如往年一样&quot;；④鹤观毁灭的绝对年代只说&quot;数千年前&quot;。</p>
+<p><strong>资料源</strong>：BWIKI 原文（<code>_资料\004-鹤观\A-*</code> 4 个任务全文本、<code>B-*</code> 18 页人物、<code>C-*</code> 约 30 页设定）+ <code>资料卡.md</code>。</p>
 <hr></details>
 <details><summary>名字与彩蛋</summary><ul><li><strong>鹤观</strong>（つるみ）：日式地名，&quot;鹤&quot;与&quot;观&quot;；岛的形状与雾，让人想到&quot;只可远观&quot;。</li><li><strong>菅名卡帕奇莉</strong>：阿瑠用<strong>石根文字</strong>给它取的名字，注音是&quot;<strong>雷霆的大鹫</strong>&quot;。一个孩子给神命名——这件事在本作里很少见。</li><li><strong>石根文字</strong>：只有祭司一脉掌握。<strong>识字就是权力</strong>，这一篇的悲剧有一半建立在这上面。</li><li><strong>木簧笛</strong>：原型是雷鸟的羽毛。所以&quot;笛声&quot;从一开始就与那只鸟有关——第 5 天会用到这一点。</li></ul>
 <hr></details>
 <details><summary>现实对照</summary><p>这一篇最扎实的对照，是人类学里的<strong>&quot;替罪羊&quot;机制</strong>：一群人遇到解释不了的灾难（这里是雾、是雷暴），先把它归因于某个&quot;神在生气&quot;，再找一个人来承担这个怒气——<strong>献祭之后，灾难当然没有消失，但人们获得了&quot;我们做过点什么&quot;的安慰</strong>。</p>
-<p>另一件事更安静：<strong>&quot;如往年一样&quot;</strong>。任何制度活久了，都会长出自己的理由；等到没人记得最初为什么这么做，它反而变得最不可动摇。<strong>鹤观每年杀一个人，靠的不是恶意，是&quot;一直这样&quot;。</strong></p></details>
+<p>另一件事更安静：<strong>&quot;如往年一样&quot;</strong>。任何制度活久了，都会长出自己的理由；等到没人记得最初为什么这么做，它反而变得最不可动摇。<strong>鹤观每年杀一个人，靠的不是恶意，是&quot;一直这样&quot;。</strong></p></details><p style='margin-top:2rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.9rem'><a href='index.html'>← 全部篇目</a> · <a href='p004.html'>← 水仙十字</a> · <a href='p006.html'>神樱大祓 →</a></p>
 <div class="foot">提瓦特志 · 夜话</div>
 </div>
 <button id="upd">有新内容，点我刷新</button>
@@ -337,7 +395,8 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
 (function(){
   var base = null;
   function poll(){
-    fetch('/version',{cache:'no-store'}).then(function(r){return r.text()}).then(function(v){
+    if(document.visibilityState && document.visibilityState !== 'visible') return;
+    fetch('version.txt',{cache:'no-store'}).then(function(r){return r.text()}).then(function(v){
       v = (v||'').trim();
       if(!v) return;
       if(base === null){ base = v; return; }   // 首次只记基线，不弹
@@ -349,6 +408,7 @@ summary{cursor:pointer;font-weight:700;color:var(--accent)}
   }
   setTimeout(poll, 1500);
   setInterval(poll, 20000);
+  document.addEventListener('visibilitychange', function(){ if(!document.hidden) poll(); });
   var b = document.getElementById('upd');
   if(b){ b.onclick = function(){ location.reload(); }; }
 })();
